@@ -19,6 +19,8 @@ Read `references/source-map.md` first. Select all source bundles needed by the q
 - Clearing and risk: margin, positions, settlement, defaults, SPAN, clearing members, MTS/MTS WEB API, and OTC central clearing.
 - Change and testing: technical briefings, scheduled tests, mock opening, and version migration.
 
+After choosing a bundle, use `references/manual-index.md`, `references/topic-map.md`, and `references/manual-domain-matrix.md` to route into the 180-file corpus. Use `references/rule-cards.md` for source anchors, then read the full extracted text and original attachment. For architecture questions, also read `references/broker-exchange-integration.md`, `references/market-data-format-cards.md`, and `references/taifex-system-mind-map.md`. The QA and expert-exam files are audited coverage artifacts, not independent authority.
+
 ## Workflow
 
 1. Identify product, contract, actor, account, trading session, position lifecycle, clearing lifecycle, and interface.
@@ -54,6 +56,12 @@ Regenerate searchable text and the extraction report:
 
 ```bash
 uv run --with pypdf --with python-pptx --with openpyxl --with xlrd --with odfpy python scripts/extract_taifex_text.py
+```
+
+Rebuild all indexes, lifecycle guides, cards, QA, and audits:
+
+```bash
+uv run python scripts/rebuild_knowledge.py
 ```
 
 If Python/OpenSSL rejects the legacy certificate on `activity.taifex.com.tw`, rerun with `--insecure-legacy-hosts`. The flag is restricted in code to the explicit TAIFEX legacy-host allowlist; official-host checks and SHA-256 manifests remain enabled. Do not generalize it to arbitrary hosts.
