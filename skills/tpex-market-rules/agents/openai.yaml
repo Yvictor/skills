@@ -1,0 +1,4 @@
+interface:
+  display_name: "TPEx Market Rules"
+  short_description: "TPEx broker and market-system knowledge"
+  default_prompt: "Use $tpex-market-rules to answer a TPEx market rule or system question using official sources."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "TWSE Market Rules"
+  short_description: "TWSE market and broker manual knowledge"
+  default_prompt: "Use $twse-market-rules to answer a TWSE market rule question with official broker-manual sources."
+policy:
+  allow_implicit_invocation: true

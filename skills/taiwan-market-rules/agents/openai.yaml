@@ -1,0 +1,4 @@
+interface:
+  display_name: "Taiwan Market Rules"
+  short_description: "Route and compare TWSE, TPEx, and TAIFEX rules"
+  default_prompt: "Use $taiwan-market-rules to route or compare a Taiwan market rule question across TWSE, TPEx, and TAIFEX."

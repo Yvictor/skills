@@ -1,12 +1,12 @@
 ---
-name: taiwan-stock-rules
+name: twse-market-rules
 description: |
-  Taiwan stock market rules knowledge from Taiwan Stock Exchange broker operation manuals. Use when answering questions or building systems about TWSE/TPEX Taiwan equity trading rules, broker computer operation manuals, order types, trading sessions, odd-lot trading, after-hours fixed-price trading, block trading, margin trading, securities lending, day trading, account opening, settlement/default handling, ETF/ETN operations, warrants/ETF liquidity providers, market data/FIX/TCPIP specifications, and broker operational procedures.
+  Taiwan Stock Exchange (TWSE) centralized-market rules and broker-operation knowledge from official manuals. Use for listed securities, TWSE order and trading sessions, odd lots, after-hours and block trading, margin trading, securities lending, day trading, account opening, settlement/default handling, ETF/ETN and warrant operations, liquidity providers, FIX/TCP/IP, market data, and broker computer procedures. Do not use TPEx rules as substitutes for TWSE rules.
 ---
 
-# Taiwan Stock Rules
+# TWSE Market Rules
 
-Use this skill for Taiwan stock market rule and broker-operation questions that require TWSE manual knowledge. Start from the synthesized references, then verify exact details against extracted source text.
+Use this skill for Taiwan Stock Exchange centralized-market and broker-operation questions. Start from the synthesized references, then verify exact details against extracted source text.
 
 Primary source: https://dsp.twse.com.tw/brokerManual/list
 

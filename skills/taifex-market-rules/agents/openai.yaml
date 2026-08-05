@@ -1,0 +1,4 @@
+interface:
+  display_name: "TAIFEX Market Rules"
+  short_description: "TAIFEX trading, clearing, and protocol knowledge"
+  default_prompt: "Use $taifex-market-rules to answer a Taiwan futures market rule or technical-system question using official sources."

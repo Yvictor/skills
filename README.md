@@ -9,7 +9,10 @@ These skills capture hard-won patterns — the kind of things you learn after wa
 | Skill | Description |
 |-------|-------------|
 | [review-driven-development](skills/review-driven-development/) | Issue-to-merge workflow with iterative review cycles that produce merge-ready PRs |
-| [taiwan-stock-rules](skills/taiwan-stock-rules/) | TWSE broker operation manual knowledge for Taiwan stock market rules, trading workflows, and broker system procedures |
+| [taiwan-market-rules](skills/taiwan-market-rules/) | Routes and compares Taiwan market rules across TWSE, TPEx, and TAIFEX |
+| [twse-market-rules](skills/twse-market-rules/) | TWSE centralized-market and broker operation manual knowledge |
+| [tpex-market-rules](skills/tpex-market-rules/) | TPEx listed OTC, emerging, bond, protocol, and broker-system knowledge |
+| [taifex-market-rules](skills/taifex-market-rules/) | TAIFEX futures/options trading, clearing, market-data, and protocol knowledge |
 
 ### review-driven-development
 
