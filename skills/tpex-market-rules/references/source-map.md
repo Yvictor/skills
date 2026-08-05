@@ -22,3 +22,7 @@ Look for the current versions of 等價交易, 盤中及盤後零股, FIX 4.4, T
 - Record `exchange=TPEx`, system/category, title, version/update date, canonical page URL, attachment URL, retrieval date, and SHA-256 when files are bundled later.
 - Use official TPEx domains only for authoritative claims. Search results may locate a blocked page but must not replace the official source.
 - If the latest portal document and an older announcement differ, prefer the current portal version and mention the historical announcement only as change context.
+
+## Inventory policy
+
+`source-inventory.json` records every unique `/storage/` link from the eleven computer-information category pages. `selected=true` covers document formats and documentation archives. Executables, installers, live `.dat` feeds, and the site-wide privacy PDF remain visible with an exclusion reason but are not downloaded into the knowledge corpus.

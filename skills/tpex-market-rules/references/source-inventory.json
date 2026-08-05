@@ -1,0 +1,1282 @@
+[
+  {
+    "category": "regular-stock",
+    "title": "T30 檔案",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/mops/home/java/t30.dat",
+    "suffix": ".dat",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "regular-stock",
+    "title": "T48 檔案",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/tandem/T48",
+    "suffix": "",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "regular-stock",
+    "title": "T78 檔案",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/tandem/T78",
+    "suffix": "",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-等價交易電腦作業手冊.docx",
+    "updated": "2026-03-17",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-等價交易電腦作業手冊.docx?t=20260317",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "自營商營業處所議價電腦作業手冊.docx",
+    "updated": "2023-09-15",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-自營商營業處所議價電腦作業手冊.docx?t=20230915",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-盤中零股交易電腦作業手冊",
+    "updated": "2025-05-15",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-盤中零股交易電腦作業手冊.doc?t=20250515",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "FIX4.4電文規範作業手冊.docx",
+    "updated": "2025-05-15",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/FIX4.4電文規範作業手冊.docx?t=20250515",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "TPEx主機連線作業手冊",
+    "updated": "2026-03-17",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/TPEx主機連線作業手冊.doc?t=20260317",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-信用交易電腦作業手冊.doc",
+    "updated": "110.05.17",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-信用交易電腦作業手冊.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "當日全量備援電腦作業說明.docx",
+    "updated": "2026-03-17",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-當日全量備援電腦作業說明.docx?t=20260317",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "零股交易電腦作業手冊.doc",
+    "updated": "108.07.31",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-零股交易電腦作業手冊.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "盤後定價交易電腦作業手冊.doc",
+    "updated": "108.07.31",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-盤後定價交易電腦作業手冊.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "標借電腦作業手冊.docx",
+    "updated": "108.07.31",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-標借電腦作業手冊.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "標購電腦作業說明書.doc",
+    "updated": "108.07.31",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-標購電腦作業說明書.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "證金及借貸標購作業手冊.doc",
+    "updated": "108.07.31",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-證金及借貸標購作業手冊20190712.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "流動量提供者報價規則電腦作業手冊.doc",
+    "updated": "108.01.14",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-流動量提供者報價規則電腦作業手冊.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "錯帳及更正帳號電腦作業說明.doc",
+    "updated": "108.04.02",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-錯帳及更正帳號電腦作業說明.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-鉅額逐筆交易電腦作業手冊.doc",
+    "updated": "107.10.19",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-鉅額逐筆交易電腦作業手冊.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-綜合交易帳戶.doc",
+    "updated": "107.11.14",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-綜合交易帳戶.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票_現股當日沖銷交易電腦作業手冊.docx",
+    "updated": "109.10.14",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票_現股當日沖銷交易電腦作業手冊.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-定期定額業務電腦作業手冊.doc",
+    "updated": "107.11.14",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-定期定額業務電腦作業手冊.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-投資人開戶電腦作業說明.doc",
+    "updated": "107.11.02",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-投資人開戶電腦作業說明.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-補正借券電腦作業手冊.docx",
+    "updated": "113.09.29",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-補正借券電腦作業手冊.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃ETF轉換相關檔案格式與錯誤訊息.docx",
+    "updated": "2023-11-21",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃ETF轉換相關檔案格式與錯誤訊息.docx?t=20231121",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票證券行情資料檔格式.docx",
+    "updated": "2026-06-05",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/C09-C79行情快報.docx?t=20260605",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "C10-C80證券商營業額統計檔",
+    "updated": "109.07.21",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/C10-C80證券商營業額統計檔.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "C76鉅額成交彙總表.docx",
+    "updated": "109.07.21",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/C76鉅額成交彙總表.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "C77鉅額買賣明細表檔.docx",
+    "updated": "109.07.21",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/C77鉅額買賣明細表檔.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "T32_外幣計價暨非千股有價證券資料檔.docx",
+    "updated": "109.07.21",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/T32_外幣計價暨非千股有價證券資料檔.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "T89 證券緊急變更交易資訊檔.docx",
+    "updated": "112.06.06",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/T89 證券緊急變更交易資訊檔.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "CARCAS櫃買指數行情單.docx",
+    "updated": "2026-06-05",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/CARCAS櫃買指數行情單.docx?t=20260605",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "借貸款項融通擔保品額度分配檔T51.doc",
+    "updated": "108.10.21",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-借貸款項融通擔保品額度分配檔(T51).doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "T52不限用途款項借貸擔保品分配檔.docx",
+    "updated": "108.12.09",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/T52不限用途款項借貸擔保品分配檔.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "T46上櫃財務重點專區資料.docx",
+    "updated": "107.10.19",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/T46上櫃財務重點專區資料.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "T48除權息及上下櫃資訊檔.docx",
+    "updated": "107.10.19",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/T48除權息及上下櫃資訊檔.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "N01(BN1)-興櫃股票基本資料檔(20151019).doc",
+    "updated": "104.08.06",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/N01(BN1)-興櫃股票基本資料檔(20151019).doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "鏈結頁面名稱",
+    "updated": "96.11.27",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/T47授信機構所需停止過戶等資訊彙總表使用同意書.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "鏈結頁面名稱",
+    "updated": "96.04.17",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/OTC鉅額交割清單資料檔(T日交割)C53-960417.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "CAT_CAU證券商外幣證券轉換新臺幣帳戶申報作業.docx",
+    "updated": "2023-10-18",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/CAT_CAU證券商外幣證券轉換新臺幣帳戶申報作業.docx?t=20231018",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-鉅額配對交易電腦作業手冊.doc",
+    "updated": "107.04.12",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-鉅額配對交易電腦作業手冊.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "上櫃股票-普通違約及信用違約電腦作業說明.doc",
+    "updated": "2026-06-02",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-普通違約及信用違約電腦作業說明.doc?t=20260602",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "證金議借電腦作業手冊.doc",
+    "updated": "103.06.20",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-證金議借電腦作業手冊.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "第二成交回報通道及TCPIP網路擴充版成交回報作業手冊.doc",
+    "updated": "99.08.31",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票-第二成交回報通道及TCPIP網路擴充版成交991018.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "OTC遲延交割申報電腦作業手冊_20131113.doc",
+    "updated": "102.11.14",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/OTC遲延交割申報電腦作業手冊_20131113.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "鏈結頁面名稱",
+    "updated": "96.04.17",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/OTC遲延交割,綜合交易帳戶,券商電子式下單錯誤訊息代碼-960417.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "鏈結頁面名稱",
+    "updated": "91.10.01",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/OTC當日全量備援電腦作業說明v11.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "證券商借用櫃檯買賣中心端機申請書.doc",
+    "updated": "105.03.11",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/證券商借用櫃檯買賣中心端機申請書.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "regular-stock",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "emerging-stock",
+    "title": "四合一網路版：(TPEx)",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emerging.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/emerging_system/興櫃股票電腦議價點選系統終端設備連線及異動作業申請表(四合一網路版).docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-stock",
+    "title": "興櫃軟體操作手冊",
+    "updated": "2026-05-25",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emerging.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/emerging_system/EmgUserGuide.pdf?t=20260525",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-stock",
+    "title": "(1) 軟體安裝注意事項與常見問題：",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emerging.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/emerging_system/軟體安裝注意事項與常見問題.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-stock",
+    "title": "(3) 110/10 說明會興櫃軟體異動介紹投影片：",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emerging.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/emerging_system/興櫃宣導簡報.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-stock",
+    "title": "資訊系統連通異動申請表",
+    "updated": "2026-03-24",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emerging.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/01230204資訊系統連通異動申請表.doc?t=20260324",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-stock",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emerging.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "emerging-account-change",
+    "title": "EnvSetUpDoc.pdf",
+    "updated": "2024-11-05",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emg_account_change.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/emerging_system/Esbcorr/EnvSetUpDoc.pdf?t=20241105",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-account-change",
+    "title": "UserGuide.pdf",
+    "updated": "2024-11-11",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emg_account_change.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/emerging_system/Esbcorr/UserGuide.pdf?t=20241111",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-account-change",
+    "title": "LoginDoc.pdf",
+    "updated": "2026-05-25",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emg_account_change.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/emerging_system/Esbcorr/LoginDoc.pdf?t=20260525",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-account-change",
+    "title": "測試環境使用申請表.doc",
+    "updated": "2025-04-28",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emg_account_change.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/測試環境使用申請表.doc?t=20250428",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-account-change",
+    "title": "興櫃改帳平台功能操作手冊_部分功能異動手冊_黃金制度調整",
+    "updated": "2025-06-24",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emg_account_change.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/興櫃改帳平台功能操作手冊_部分功能異動手冊_黃金制度調整.pdf?t=20250624",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "emerging-account-change",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/emg_account_change.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "bond",
+    "title": "exe 版",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/System/InstallBOND500A.exe",
+    "suffix": ".exe",
+    "selected": false,
+    "selection_reason": "binary-or-live-data"
+  },
+  {
+    "category": "bond",
+    "title": "zip 版",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/System/InstallBOND500A.zip",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "bond",
+    "title": "Tran01/Tran06/Tran06e/Tran11 編輯器",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/ReTransactionReport_400.zip",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "bond",
+    "title": "Tran10/Tran10e/Tran10r 編輯器",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/Tran10Editor_500A.zip",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "bond",
+    "title": "exe 版",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/InstallBOND073.exe",
+    "suffix": ".exe",
+    "selected": false,
+    "selection_reason": "binary-or-live-data"
+  },
+  {
+    "category": "bond",
+    "title": "zip 版",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/InstallBOND073.zip",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "bond",
+    "title": "Tran01/Tran06/Tran06e/Tran11 編輯器",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/ReTransactionReport_065.zip",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "bond",
+    "title": "Tran10/Tran10e/Tran10r 編輯器",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/Tran10Editor_070A.zip",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "bond",
+    "title": "資訊系統連通異動申請表",
+    "updated": "2026-03-24",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/01230204資訊系統連通異動申請表.doc?t=20260324",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "bond",
+    "title": "Tran10R格式下載",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_download/%E5%AA%92%E9%AB%94%E6%A0%BC%E5%BC%8F/TRAN10R.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "bond",
+    "title": "InstallNewBOND400B.exe",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/System/InstallNewBOND400B.exe",
+    "suffix": ".exe",
+    "selected": false,
+    "selection_reason": "binary-or-live-data"
+  },
+  {
+    "category": "bond",
+    "title": "InstallNewBOND400B.zip",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/System/InstallNewBOND400B.zip",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "bond",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/bond.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "derivatives",
+    "title": "exe 版",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/System/InstallTADS200A.exe",
+    "suffix": ".exe",
+    "selected": false,
+    "selection_reason": "binary-or-live-data"
+  },
+  {
+    "category": "derivatives",
+    "title": "zip 版",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/System/InstallTADS200A.zip",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "derivatives",
+    "title": "exe 版",
+    "updated": "2025-12-09",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/InstallTADS018.exe?t=20251209",
+    "suffix": ".exe",
+    "selected": false,
+    "selection_reason": "binary-or-live-data"
+  },
+  {
+    "category": "derivatives",
+    "title": "zip版",
+    "updated": "2025-12-09",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/InstallTADS018.zip?t=20251209",
+    "suffix": ".zip",
+    "selected": false,
+    "selection_reason": "unsupported-or-application-archive"
+  },
+  {
+    "category": "derivatives",
+    "title": "軟體安裝注意事項與常見問題.pdf",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/軟體安裝注意事項與常見問題.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "derivatives",
+    "title": "衍生性金融商品交易系統操作手冊.pdf",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/衍生性金融商品交易系統操作手冊.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "derivatives",
+    "title": "宣導說明會投影片.pptx",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/宣導說明會投影片.pptx",
+    "suffix": ".pptx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "derivatives",
+    "title": "資訊系統連通異動申請表",
+    "updated": "2026-03-24",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/01230204資訊系統連通異動申請表.doc?t=20260324",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "derivatives",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tads.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "trade-repository",
+    "title": "ZIP",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://www.tpex.org.tw/storage/derivatives_system/UserGuide.zip",
+    "suffix": ".zip",
+    "selected": true,
+    "selection_reason": "documentation-archive"
+  },
+  {
+    "category": "trade-repository",
+    "title": "TRCertRelease.doc",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://www.tpex.org.tw/storage/derivatives_system/TRCertRelease.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "CBASO_Web_API申請單.doc",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/CBASO_Web_API申請單.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "申請函",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/店頭市場衍生性金融商品資訊申報系統終端設備連線及異動作業申請函.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "申請表",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/店頭市場衍生性金融商品資訊申報系統使用者代號申請表.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "TR_統一編號申請單.doc",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/TR_統一編號申請單.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "OBU及OSU國際債券成交申報tran06",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/OBU及OSU國際債券成交申報tran06-20130827版.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "OBU及OSU固定收益即時成交申報tran07",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/OBU及OSU固定收益即時成交申報tran07_20130827.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "SNT媒體檔案申報格式﹙結構型商品交易申報﹚",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/SNT媒體檔案申報格式.odt",
+    "suffix": ".odt",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "SNT媒體檔案申報格式﹙結構型商品交易申報﹚(2023年1月3日起適用)",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/SNT媒體檔案申報格式20230103.odt",
+    "suffix": ".odt",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "SNP媒體檔案申報格式﹙結構型商品最新參考市值申報﹚",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/new/SNP：結構型商品參考價格媒體格式.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "RPRS媒體檔案申報格式﹙轉換債及債券ETF附條件交易申報﹚(112年11月10日起適用)",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/RPRS轉換債券ETF附條件申報(112年11月10日起適用).doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "RPRS媒體檔案申報格式﹙轉換債及債券ETF附條件交易申報﹚(112年11月10日起適用)",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/RPRS轉換債券ETF附條件申報(112年11月10日起適用).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "EOT媒體檔案申報格式﹙股權衍生性商品交易申報﹚(2023年1月3日起適用)",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/EOT媒體檔案申報格式20230103.odt",
+    "suffix": ".odt",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "EOT媒體檔案申報格式﹙股權衍生性商品交易申報﹚(2024年12月23日起適用)",
+    "updated": "2024-05-30",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/EOT媒體檔案申報格式.odt?t=20240530",
+    "suffix": ".odt",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "EOTM媒體檔案申報格式﹙股權衍生性商品履約數量異動申報﹚(2024年12月23日起適用)",
+    "updated": "2024-05-30",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/EOTM媒體檔案申報格式.odt?t=20240530",
+    "suffix": ".odt",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "CFD媒體檔案申報格式﹙保證金或差價契約交易申報﹚",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/new/CFD.ods",
+    "suffix": ".ods",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "CFD媒體檔案申報格式﹙保證金或差價契約交易申報)(2022年3月1日起適用)",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/日申報媒體格式/new/CFD.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "tran03M 媒體檔案申報格式﹙公債庫存月申報﹚",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/月申報媒體格式/tran03M.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "CFDO媒體檔案申報格式﹙保證金或差價契約流通餘額申報﹚",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://www.tpex.org.tw/storage/derivatives_system/%E6%97%A5%E7%94%B3%E5%A0%B1%E5%AA%92%E9%AB%94%E6%A0%BC%E5%BC%8F/new/CFDO.xlsx",
+    "suffix": ".xlsx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "COA媒體檔案申報格式﹙衍生性商品流通餘額申報﹚",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/月申報媒體格式/COA月申報格式.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "(表A)金融機構代號一覽表",
+    "updated": "2026-04-06",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/附表/DPSP金融機構代號一覽表.ods?t=20260406",
+    "suffix": ".ods",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "(表B)國際貨幣代碼一覽表",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/附表/表B.xls",
+    "suffix": ".xls",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "(表C)境外結構型商品發行及保證機構代號一覽表",
+    "updated": "2026-06-25",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_trading/表C.ods?t=20260625",
+    "suffix": ".ods",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "測試環境使用申請表.doc",
+    "updated": "2025-04-28",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/測試環境使用申請表.doc?t=20250428",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "trade-repository",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "etf-rfq",
+    "title": "UserGuide.pdf",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/etfrfq.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/ETFRFQ/UserGuide.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "etf-rfq",
+    "title": "ETFRFQLoginDoc.pdf",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/etfrfq.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/bond_system/ETFRFQ/ETFRFQLoginDoc.pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "etf-rfq",
+    "title": "測試環境使用申請表.doc",
+    "updated": "2025-04-28",
+    "source_page": "https://dsp.tpex.org.tw/web/system/etfrfq.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/derivatives_system/測試環境使用申請表.doc?t=20250428",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "etf-rfq",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/etfrfq.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "market-data",
+    "title": "上櫃股票IP行情網路規格書(V.12.19 TCPIP)(115年12月07日生效)",
+    "updated": "115.06.09",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票IP行情網路規格書(V.12.19_TCPIP).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "上櫃股票IP行情網路規格書(V.12.18 TCPIP)(115年05月18日生效)",
+    "updated": "115.05.06",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/上櫃股票IP行情網路規格書(V.12.18_TCPIP).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "櫃檯買賣IP行情網路規格書(5.4p版)(115年12月07日生效)",
+    "updated": "115.06.09",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/櫃檯買賣IP行情網路規格書(5.4p版).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "櫃檯買賣IP行情網路規格書(5.4o版)(115年06月15日生效)",
+    "updated": "115.03.25",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/櫃檯買賣IP行情網路規格書(5.4o版).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "Main Board Stock IP Feed Specification (V.12.19 TCPIP)(Effective on December 07, 2026)",
+    "updated": "115.06.09",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/Main Board Stock IP Feed Specification(V.12.19_TCPIP).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "Main Board Stock IP Feed Specification (V.12.18 TCPIP)(Effective on May 18, 2026)",
+    "updated": "115.05.06",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/Main Board Stock IP Feed Specification(V.12.18_TCPIP).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "TPEx IP Feed Network Specifications(5.4p)(Effective on December 07, 2026)",
+    "updated": "115.06.09",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/TPEx IP Feed Network Specifications(5.4p).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "TPEx IP Feed Network Specifications(5.4o)(Effective on June 15, 2026)",
+    "updated": "115.03.25",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/TPEx IP Feed Network Specifications(5.4o).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "櫃檯買賣IP行情網路簡介",
+    "updated": "108.01.14",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/櫃檯買賣IP行情網路簡介(5.4).pdf",
+    "suffix": ".pdf",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "market-data",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/trainsmit.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "integration",
+    "title": "全天候交易測試申請及異動程序",
+    "updated": "106.11.24",
+    "source_page": "https://dsp.tpex.org.tw/web/system/integration.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/櫃買中心全天候測試線路申請及異動程序.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "integration",
+    "title": "交易暨行情傳輸網路線路申請及異動程序",
+    "updated": "109.02.03",
+    "source_page": "https://dsp.tpex.org.tw/web/system/integration.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/網路整合－櫃買中心交易暨行情傳輸網路線路申請及異動程序.doc",
+    "suffix": ".doc",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "integration",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/integration.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "co-location",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/co_location.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  },
+  {
+    "category": "promotion",
+    "title": "證券櫃檯買賣中心核心系統資訊架構標準",
+    "updated": "108.11.22",
+    "source_page": "https://dsp.tpex.org.tw/web/system/promotion.php",
+    "download_url": "https://dsp.tpex.org.tw/storage/regular_system/證券櫃檯買賣中心核心系統資訊架構標準.docx",
+    "suffix": ".docx",
+    "selected": true,
+    "selection_reason": "document-extension"
+  },
+  {
+    "category": "promotion",
+    "title": "個人資料管理政策聲明",
+    "updated": "",
+    "source_page": "https://dsp.tpex.org.tw/web/system/promotion.php",
+    "download_url": "https://www.tpex.org.tw/storage/publish/others/04000001個人資料管理政策聲明.pdf",
+    "suffix": ".pdf",
+    "selected": false,
+    "selection_reason": "site-global-or-live-data"
+  }
+]

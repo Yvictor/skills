@@ -19,6 +19,8 @@ Read `references/source-map.md` before researching or answering. Route by system
 - 衍生性商品: TPEx OTC or TPEx-operated systems; do not confuse them with TAIFEX contracts.
 - 行情與基礎設施: market-data transmission, information integration, backup, and co-location.
 
+Use `references/source-inventory.json` to audit every discovered storage link. After the corpus is downloaded, use `references/source-manifest.json` for file hashes and `references/manual-index.md` for extracted-text routing.
+
 ## Workflow
 
 1. Identify system, product, actor, account, lifecycle stage, and protocol.
@@ -34,3 +36,17 @@ Read `references/source-map.md` before researching or answering. Route by system
 - Distinguish business rules from protocol encodings. A field value does not by itself establish customer eligibility or settlement treatment.
 - State uncertainty when only an older announcement or attachment is available.
 - For legal, compliance, production connectivity, and live-trading decisions, verify the latest official publication and recommend confirmation with the relevant exchange or broker operations contact.
+
+## Maintenance
+
+Run from this skill directory. Refresh the official link inventory without downloading attachments:
+
+```bash
+uv run --with requests --with beautifulsoup4 python scripts/download_tpex_documents.py --inventory-only
+```
+
+Refresh the selected document corpus and manifest:
+
+```bash
+uv run --with requests --with beautifulsoup4 python scripts/download_tpex_documents.py
+```
