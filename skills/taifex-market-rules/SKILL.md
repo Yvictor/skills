@@ -35,3 +35,17 @@ Read `references/source-map.md` first. Select all source bundles needed by the q
 - Public specifications do not imply anonymous access to production or test systems; member credentials, network settings, sessions, and applications may be required.
 - Mark older MTS materials as historical unless the current TAIFEX page confirms them.
 - For legal, compliance, production connectivity, and live-trading decisions, verify the latest official publication and recommend confirmation with TAIFEX or the relevant futures/clearing member.
+
+## Maintenance
+
+Run from this skill directory. Refresh the official document inventory without downloading attachments:
+
+```bash
+uv run --with requests --with beautifulsoup4 python scripts/download_taifex_documents.py --inventory-only
+```
+
+Download the selected corpus and write SHA-256 manifests:
+
+```bash
+uv run --with requests --with beautifulsoup4 python scripts/download_taifex_documents.py
+```
