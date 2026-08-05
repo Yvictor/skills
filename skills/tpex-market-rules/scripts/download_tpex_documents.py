@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, quote, unquote, urljoin, urlparse, urlunparse
 
 import requests
+import urllib3
 from bs4 import BeautifulSoup
 
 BASE_URL = "https://dsp.tpex.org.tw"
@@ -165,6 +166,7 @@ def load_pages(session: requests.Session, pages_dir: Path | None) -> list[Invent
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--inventory-only", action="store_true")
+    parser.add_argument("--insecure", action="store_true", help="Disable TLS verification for TPEx's legacy certificate")
     parser.add_argument("--pages-dir", type=Path)
     parser.add_argument("--sleep", type=float, default=0.15)
     parser.add_argument("--output-dir", type=Path, default=SKILL_ROOT / "assets/source-files")
@@ -174,6 +176,9 @@ def main() -> int:
 
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
+    if args.insecure:
+        session.verify = False
+        urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
     inventory = load_pages(session, args.pages_dir)
     write_rows(args.inventory, [asdict(item) for item in inventory])
     selected = [item for item in inventory if item.selected]
