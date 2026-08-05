@@ -19,7 +19,9 @@ Read `references/source-map.md` before researching or answering. Route by system
 - 衍生性商品: TPEx OTC or TPEx-operated systems; do not confuse them with TAIFEX contracts.
 - 行情與基礎設施: market-data transmission, information integration, backup, and co-location.
 
-Use `references/source-inventory.json` to audit every discovered storage link. After the corpus is downloaded, use `references/source-manifest.json` for file hashes and `references/manual-index.md` for extracted-text routing.
+Use `references/source-inventory.json` to audit every discovered storage link. After the corpus is downloaded, use `references/source-manifest.json` for file hashes, `references/manual-index.md` and `references/topic-map.md` for source routing, `references/manual-domain-matrix.md` for whole-corpus ownership, and `references/rule-cards.md` for source-grounded retrieval anchors.
+
+For cross-layer system work, read `references/broker-exchange-integration.md`, `references/market-data-format-cards.md`, and `references/system-design-checklists.md`. Use `references/tpex-broker-mind-map.md` when a question spans several TPEx systems. `references/knowledge-qa-100.md` and `references/expert-self-exam.md` are audited coverage artifacts, not substitutes for current official text.
 
 ## Workflow
 
@@ -55,6 +57,12 @@ Regenerate searchable plain text and the extraction report:
 
 ```bash
 uv run --with pypdf --with python-pptx --with openpyxl --with xlrd --with odfpy python scripts/extract_tpex_text.py
+```
+
+Rebuild all indexes, guides, cards, QA, and audits:
+
+```bash
+uv run python scripts/rebuild_knowledge.py
 ```
 
 Use `--insecure` only for the official TPEx domains recorded by this skill. Python/OpenSSL currently rejects the site's legacy certificate because it lacks Subject Key Identifier, while the system TLS client accepts it. Keep SHA-256 hashes and official-domain checks enabled; never reuse this flag for arbitrary hosts.
