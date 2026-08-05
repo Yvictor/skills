@@ -1,0 +1,38 @@
+# 115上半年行情測試資料檔 — 2026上半年新制行情測試資料檔 Test market data for 2026H1.pdf
+
+- 交易所: TAIFEX
+- 分類: technical
+- 更新日期: 2026-06-04
+- 來源頁: https://www.taifex.com.tw/cht/8/techDocsDetails?idx=70
+- 原始 URL: https://www.taifex.com.tw/file/taifex/CHINESE/11/TechDocs/70/2026上半年新制行情測試資料檔 Test market data for 2026H1.pdf
+- 來源檔案: assets/source-files/006_technical_115上半年行情測試資料檔_2026上半年新制行情測試資料檔_Test_market_data_for_2026H1.pdf
+- SHA256: 71d83dad0bb38e50183df8601668c932f977b1c1d972651642de7dfe35a036ed
+- 抽取方式: pypdf
+
+---
+
+--- page 1 ---
+
+提供 2026 上半年新制⾏情測試資料檔以供測試 (Test market data for 2026H1)
+檔名格式如下
+檔案下載連結 (canned data download)
+MD_<yyyymmdd>.tgz 為⽇盤測試資料 (regular session canned data)
+MD_<yyyymmdd>_ah.tgz 為夜盤測試資料 (after-hour session canned data)
+⽇盤共有 11 個檔案，夜盤共有 8 個檔案 (There are a total of 11 files in the regular session data, and 8 files in the after-hours session data):
+檔案說明：
+File Name Description 描述
+Future512k.log.gz Futures market data 期貨⼀般⾏情測試資料
+Future512k_long.log.gzFutures market data(symbol format linked with TWSE stock ID) 期貨⼀般⾏情測試資料 ( ⻑格式 )
+Future512k_bt.log.gzFutures market data for block trade 期貨鉅額交易⾏情測試資料
+Future512k_bt_long.log.gzFutures market data for block trade(symbol format linked with TWSE
+stock ID) 期貨鉅額交易⾏情測試資料 ( ⻑格式 )
+flx_Future512k.log.gzFutures market data for flex(regular session only) 期貨 FLEX 交易⾏情測試資料 ( 僅於⽇盤檔案提供 )
+flx_Future512k_bt.log.gzFutures market data for flex block trade(regular session only)期貨鉅額 FLEX 交易⾏情測試資料 ( 僅於⽇盤檔案
+提供 )
+Option512k.log.gz Options market data 選擇權⼀般⾏情測試資料
+Option512k_long.log.gzOptions market data(symbol format linked with TWSE stock ID) 選擇權⼀般⾏情測試資料 ( ⻑格式 )
+Option512k_bt.log.gzOptions market data for block trade 選擇權鉅額交易⾏情測試資料
+Option512k_bt_long.log.gzOptions market data for block trade(symbol format linked with TWSE
+stock ID) 選擇權鉅額交易⾏情測試資料 ( ⻑格式 )
+flx_Option512k.log.gzOptions market data for flex(regular session only) 選擇權 FLEX 交易⾏情測試資料 ( 僅於⽇盤檔案提
+供 )

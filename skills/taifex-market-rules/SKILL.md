@@ -49,3 +49,11 @@ Download the selected corpus and write SHA-256 manifests:
 ```bash
 uv run --with requests --with beautifulsoup4 python scripts/download_taifex_documents.py
 ```
+
+Regenerate searchable text and the extraction report:
+
+```bash
+uv run --with pypdf --with python-pptx --with openpyxl --with xlrd --with odfpy python scripts/extract_taifex_text.py
+```
+
+If Python/OpenSSL rejects the legacy certificate on `activity.taifex.com.tw`, rerun with `--insecure-legacy-hosts`. The flag is restricted in code to the explicit TAIFEX legacy-host allowlist; official-host checks and SHA-256 manifests remain enabled. Do not generalize it to arbitrary hosts.

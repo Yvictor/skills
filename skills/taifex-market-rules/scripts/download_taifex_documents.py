@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
 
 import requests
+import urllib3
 from bs4 import BeautifulSoup
 
 
@@ -22,6 +23,7 @@ BASE = "https://www.taifex.com.tw"
 USER_AGENT = "taifex-market-rules-corpus/1.0 (+official-document-archiver)"
 DOCUMENT_SUFFIXES = {".pdf", ".doc", ".docx", ".odt", ".ods", ".xls", ".xlsx", ".ppt", ".pptx", ".txt", ".csv", ".zip"}
 OFFICIAL_HOSTS = {"www.taifex.com.tw", "taifex.com.tw", "report.taifex.com.tw", "activity.taifex.com.tw"}
+LEGACY_TLS_HOSTS = {"activity.taifex.com.tw"}
 DETAIL_LISTS = [
     ("technical", f"{BASE}/cht/8/techDocs", "techDocsDetails", "TechDocs"),
     ("change-briefing", f"{BASE}/cht/8/infoDocs", "infoDocsDetails", "InfoDocs"),
@@ -53,6 +55,14 @@ def fetch(session: requests.Session, url: str) -> BeautifulSoup:
     response = session.get(url, timeout=60)
     response.raise_for_status()
     return BeautifulSoup(response.content, "html.parser", from_encoding="utf-8")
+
+
+def download_response(session: requests.Session, url: str, allow_legacy_tls: bool) -> requests.Response:
+    host = (urlparse(url).hostname or "").lower()
+    verify = not (allow_legacy_tls and host in LEGACY_TLS_HOSTS)
+    response = session.get(url, timeout=120, verify=verify)
+    response.raise_for_status()
+    return response
 
 
 def suffix_for(url: str) -> str:
@@ -174,6 +184,7 @@ def write_rows(path: Path, rows: list[dict[str, object]]) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--inventory-only", action="store_true")
+    parser.add_argument("--insecure-legacy-hosts", action="store_true", help="Disable TLS verification only for the explicit legacy TAIFEX host allowlist")
     parser.add_argument("--sleep", type=float, default=0.1)
     parser.add_argument("--inventory", type=Path, default=ROOT / "references/source-inventory.json")
     parser.add_argument("--manifest", type=Path, default=ROOT / "references/source-manifest.json")
@@ -182,6 +193,8 @@ def main() -> int:
 
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
+    if args.insecure_legacy_hosts:
+        urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
     inventory = deduplicate(detail_items(session) + direct_items(session) + ccp_items(session))
     write_rows(args.inventory, [asdict(item) for item in inventory])
     selected = [item for item in inventory if item.selected]
@@ -192,11 +205,13 @@ def main() -> int:
     args.output_dir.mkdir(parents=True, exist_ok=True)
     manifest: list[dict[str, object]] = []
     for index, item in enumerate(selected, 1):
-        response = session.get(item.download_url, timeout=120)
-        response.raise_for_status()
         filename = f"{index:03d}_{safe_name(item.category)}_{safe_name(item.title)}{item.suffix}"
         path = args.output_dir / filename
-        path.write_bytes(response.content)
+        if path.exists() and path.stat().st_size:
+            print(f"{index:03d} reuse {filename}")
+        else:
+            response = download_response(session, item.download_url, args.insecure_legacy_hosts)
+            path.write_bytes(response.content)
         manifest.append({
             "index": str(index), "exchange": "TAIFEX", "category": item.category,
             "title": item.title, "updated": item.updated, "source_page": item.source_page,

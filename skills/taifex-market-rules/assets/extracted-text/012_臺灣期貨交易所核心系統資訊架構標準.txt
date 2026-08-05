@@ -1,0 +1,64 @@
+# 臺灣期貨交易所核心系統資訊架構標準
+
+- 交易所: TAIFEX
+- 分類: technical
+- 更新日期: 2025-08-19
+- 來源頁: https://www.taifex.com.tw/cht/8/techDocsDetails?idx=23
+- 原始 URL: https://www.taifex.com.tw/file/taifex/CHINESE/11/TechDocs/23/期交所核心系統資訊架構標準公告114.pdf
+- 來源檔案: assets/source-files/012_technical_臺灣期貨交易所核心系統資訊架構標準.pdf
+- SHA256: 4a05cbca3fa8164d541875b939aa56447104f305ae18aa3fb285eb65dcc62167
+- 抽取方式: pypdf
+
+---
+
+--- page 1 ---
+
+臺灣期貨交易所核心系統資訊架構標準 114.08
+一、 緣起與目標
+本公司依主管機關指示「研訂證券期貨市場一致性資訊架構標準」，業由
+證交所、櫃買中心、集保結算所及本公司共同辦理建立一致性資訊架構標
+準及整合性原則，收斂周邊單位資訊架構差異與奠定未來實質整合基礎，
+並依現況調查、參酌國際趨勢報告、研討會確認訂定出本公司未來核心系
+統資訊架構標準。
+二、 資訊架構標準說明
+本架構標準適用範圍包含期交所核心系統。
+適用之原則如下：
+(一)原則一
+凡涉及核心系統之新系統開發或新硬體設備採購，應採用本標準所訂
+定之標準項目。
+(二)原則二
+承上，如屬現行核心系統汰換或擴充，建議宜參考本標準所訂定之標
+準項目，仍可使用原有之規格。
+(三)原則三
+倘若有選用非本標準所訂定之項目，則須於專案規劃或採購簽案時，
+說明選用緣由。
+
+
+--- page 2 ---
+
+核心系統資訊架構標準總清單
+序號 標準項目 核心系統資訊架構標準
+1 程式語言 C、C++、C#、COBOL、Java、
+Perl、Python
+2 網頁及行動應用程式語言 Java、C、C++、C#、HTML5、
+JavaScript、PHP、Swift、Python
+3 作業系統 SUSE Linux、RedHat Linux、
+Windows
+4 資料庫
+IBM DB2、SAPSybase、Oracle、
+MSSQL、MySQL、SAP Sybase
+IQ、Teradata
+5 介面規格 IBM、ConfinityLLM (原IBM
+LLM)、Informatica
+6 伺服器 IBM、HPE、Fujitsu、Dell
+Technologies、Cisco
+7 儲存設備 Dell Technologies、NetApp、
+IBM、HPE、Hitachi Vantara
+8 Switch Cisco、Juniper、Mellanox
+(NVIDIA)
+9 雲端服務 Google、Microsoft、AWS
+10 虛擬化技術 VMware
+11 行動應用系統平台 iOS、Android
+12 交易前台傳輸協定標準 FIX4.4、TMP 電文格式
+13 行情傳輸協定標準 TMP 電文格式
+14 人工智慧 Google、OpenAI、Anthropic

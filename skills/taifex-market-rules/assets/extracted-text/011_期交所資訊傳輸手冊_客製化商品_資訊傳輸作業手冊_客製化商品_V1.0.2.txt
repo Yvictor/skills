@@ -1,0 +1,3511 @@
+# 期交所資訊傳輸手冊(客製化商品) — 資訊傳輸作業手冊(客製化商品)(V1.0.2)
+
+- 交易所: TAIFEX
+- 分類: technical
+- 更新日期: 2026-01-21
+- 來源頁: https://www.taifex.com.tw/cht/8/techDocsDetails?idx=68
+- 原始 URL: https://www.taifex.com.tw/file/taifex/CHINESE/11/TechDocs/68/資訊傳輸作業手冊(客製化商品)(V1.0.2).pdf
+- 來源檔案: assets/source-files/011_technical_期交所資訊傳輸手冊_客製化商品_資訊傳輸作業手冊_客製化商品_V1.0.2.pdf
+- SHA256: 8fd8279e9b119720da8c2a562178164a99b068b8b1c0fc2b6fb3ccf53f178e8a
+- 抽取方式: pypdf
+
+---
+
+--- page 1 ---
+
+
+臺灣期貨交易所
+
+客製化商品
+資訊傳輸作業手冊
+
+(行情資訊傳輸網路)
+
+
+版 權 所 有 ：臺灣期貨交易所
+版 本 1.0.2 (2023/10/17 更新)
+
+--- page 2 ---
+
+
+目錄
+壹、前言 ........................................... 3
+一、現行格式發展延革 ................................... 3
+二、傳輸資料說明 ....................................... 3
+貳、連線架構說明 ................................... 4
+一、連線需求 ........................................... 4
+二、架構圖 ............................................. 4
+參、資料格式說明 ................................... 5
+一、訊息流程及訊息格式 ................................. 5
+二、「揭示資訊」一覽表 ................................ 10
+三、訊息格式及欄位說明 ................................ 12
+MESSAGE ID：X000 ................................ 12
+MESSAGE ID：X010 ................................ 13
+MESSAGE ID：X011 ................................ 15
+MESSAGE ID：X012 ................................ 18
+MESSAGE ID：X020 ................................ 20
+MESSAGE ID：X021 ................................ 23
+MESSAGE ID：X030 ................................ 25
+MESSAGE ID：X050 ................................ 27
+
+--- page 3 ---
+
+MESSAGE ID：X060 ................................ 28
+MESSAGE ID：X070 ................................ 30
+MESSAGE ID：X071 ................................ 33
+MESSAGE ID：X072 ................................ 36
+MESSAGE ID：X074 ................................ 39
+MESSAGE ID：X080 ................................ 41
+MESSAGE ID：X100 ................................ 44
+MESSAGE ID：X140 ................................ 46
+MESSAGE ID：X150 ................................ 67
+MESSAGE ID：XB021 ............................... 69
+四、檢核碼(check-sum)產生說明 .......................... 71
+肆、Multicast Group 定義 ........................... 74
+附錄一 變動摘要 ................................... 75
+附錄二 電文格式提供一覽表 .......................... 76
+附錄三 PACK BCD 說明 ............................... 77
+附錄四 商品價格說明................................ 78
+附錄五 代號說明 ................................... 79
+
+
+--- page 4 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 3
+壹、前言
+一、現行格式發展延革
+臺灣期貨交易所於民國 112 年為推動客製化商品期貨及選擇權 ，考量降低期貨商
+與資訊廠商系統開發成本及技術門檻，以現行的行情傳輸格式作為基礎，結合客
+製化商品的交易規格及需求，提供市場客製化商品資訊傳輸作業手冊。
+
+二、傳輸資料說明
+客製化行情資訊傳輸基於現行的傳輸系統 ， 採行UDP/IP 通訊協定， 傳輸資料說明如
+下：
+(一) 隨著硬體基礎建設的進步，考量時間精準度需求增加，預先擴充時間戳記相關
+欄位至奈秒(nanosecond)。
+(二) 契約代號及商品代號符合客製化商品需求。
+(三) 以獨立 Multicast Group 提供逐筆交易的客製化商品期貨及選擇權行情，並提供
+申報制鉅額交易成交訊息。
+
+
+--- page 5 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 4
+貳、連線架構說明
+一、連線需求
+1、新四合一整合網路所需路由器可透過電信業者租用或是自備具 IGMP 功能並支援
+至少 10M 乙太網路傳輸 wan port 之路由器與「寬頻行情資訊傳輸網路」連接。
+2、各線路之傳輸採 UDP/IP multicast 之 Protocol。
+3、同一資訊用戶機房可視需要，使用一個或兩個 路由器分別連接專線至主機房及備
+援機房交易所端，以互為備援。
+
+二、架構圖
+
+四合一網路
+(CHT, FET, TWM)
+伺服器 伺服器
+主機房 備援機房
+期貨商或資訊廠商
+用戶
+期貨商或資訊廠商
+用戶
+
+--- page 6 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 5
+參、資料格式說明
+一、訊息流程及訊息格式
+
+項次 電文名稱與代號
+1 心跳訊息(X000)
+2 商品基本資料訊息(X010)
+3 契約基本資料訊息(X011)
+4 商品漲跌幅資訊(X012)
+5 成交價量揭示訊息(X020)
+6 盤中最高低價揭示訊息(X021)
+7 商品累計委託量訊息(X030)
+8 公告訊息(X050)
+9 現貨標的資訊揭示訊息(X060)
+10 收盤行情訊息(X070)
+11 收盤行情訊息含結算價(X071)
+12 收盤行情訊息(含結算價及未平倉合約數) (X072)
+13 未平倉合約數揭示訊息(X074)
+14 委託簿揭示訊息(X080)
+15 詢價揭示訊息(X100)
+16 系統訊息(X140)
+17 客製化商品申請資訊揭示(X150)
+18 申報制鉅額交易成交訊息(XB021)
+
+參考資料(Reference Data)傳輸起始時間說明：
+
+X010、X011、X012 一般交易時段傳輸時間每日 6：45 開始，並於 8：30 結束傳
+輸。
+
+(1) 心跳訊息 X000
+1.訊息發生情況：期交所週期性地對每一個 multicast group 送出心跳訊息，
+約每 30 秒傳送一次。
+2.訊息格式與內容: 訊息代號 X000。
+3.簽約資訊公司、期貨商(結算會員)應處理事項
+心跳僅作為資訊公司評估行情網路傳輸狀況參考資料，偵測到心跳訊息中
+斷傳送，可能代表行情傳輸網路發生連線異常或是系統異常，唯其他行情
+傳輸格式是否仍可正常傳送須視實際狀況而定。
+
+(2) 商品資本資料訊息 X010
+1. 訊息發生情況：盤前揭示，每一輪訊息間隔 60 秒，所有商品全部揭示。
+2. 訊息格式與內容: 訊息代號 X010。
+
+--- page 7 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 6
+3. 簽約資訊公司、期貨商(結算會員)應處理事項：
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予
+揭示。
+(2) 等待接收次一筆訊息。
+
+(3) 契約基本資料訊息 X011
+       1.訊息發生情況：盤前揭示，每一輪訊息間隔 60 秒，所有契約全部揭示。
+       2.訊息格式與內容: 訊息代號 X011。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並依據
+資料內容所代表意義，正確予以揭示。
+         (2) 等待接收次一筆訊息。
+
+(4) 商品漲跌幅資訊 X012
+1. 訊息發生情況：盤前揭示，每一輪訊息間隔 60 秒，所有商品全部揭示。
+2. 訊息格式與內容: 訊息代號 X012。
+3. 簽約資訊公司、期貨商(結算會員)應處理事項：
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予
+揭示。
+(2) 等待接收次一筆訊息。
+
+(5) 成交價量揭示訊息 X020
+1.訊息發生情況：每間隔約 125ms 揭示期間所有成交價量訊息。
+       2.訊息格式與內容: 訊息代號 X020。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+(2) 等待接收次一筆訊息。
+
+(6) 盤中最高低價揭示訊息 X021
+       1.訊息發生情況：期交所於盤中即時揭示異動之最高（低）價。
+       2.訊息格式與內容: 訊息代號 X021。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項：
+ (1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予
+揭示。
+ (2) 等待接收次一筆訊息。
+
+(7) 商品累計委託量訊息 X030
+
+--- page 8 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 7
+       1.訊息發生情況：
+         期交所累計並即時傳送現有委託累計資料。
+               盤前、盤中揭示，每次訊息間隔 5 秒,所有商品全部揭示。
+       2.訊息格式與內容: 訊息代號 X030。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項：
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+         (2) 等待接收次一筆訊息。
+
+(8) 公告訊息 X050
+       1.訊息發生情況：期交所公告訊息，每次訊息間隔依公告等級而定。
+       2.訊息格式與內容: 訊息代號 X050。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項：
+(1)參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+(2)等待接收次一筆訊息。
+
+(9) 現貨標的資訊揭示訊息 X060
+       1.訊息發生情況：除時間欄位外，於其他欄位內容有異動時揭示。
+       2.訊息格式與內容: 訊息代號 X060。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項：
+(1)參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+(2)等待接收次一筆訊息。
+
+(10) 收盤行情資料訊息 X070
+       1.訊息發生情況：
+         期交所於收盤後傳送各商品之收盤行情。
+               每一輪訊息間隔 180 秒,所有商品全部揭示。
+       2.訊息格式與內容: 訊息代號 X070。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+         (2) 等待接收次一筆訊息。
+
+(11) 收盤行情訊息(含結算價) X071
+       1.訊息發生情況：
+               期交所於結算價完成後傳送。
+
+--- page 9 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 8
+         每一輪訊息間隔 180 秒,所有商品全部揭示。
+       2.訊息格式與內容: 訊息代號 X071。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+(2) 等待接收次一筆訊息。
+
+(12) 收盤行情訊息(含結算價及未平倉合約數) X072
+       1.訊息發生情況：
+               期交所於收盤結帳後傳送。
+         每一輪訊息間隔 180 秒,所有商品全部揭示。
+       2.訊息格式與內容: 訊息代號 X072。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+         (2) 等待接收次一筆訊息。
+
+
+(13) 未平倉合約數揭示訊息 X074：
+       1.訊息發生情況：
+               期交所於未平倉合約數計算完成後傳送。
+         每一輪訊息間隔 180 秒,所有商品全部揭示。
+       2.訊息格式與內容: 訊息代號 X074。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+(2) 等待接收次一筆訊息。
+
+
+(14) 委託簿揭示訊息 X080：
+       1.訊息發生情況：
+         期交所於盤中傳送各商品之委託簿揭示訊息。
+每次訊息間隔約 125ms,只對商品之最佳五檔(含報價及委託)價量有異動的
+商品做揭示。
+       2.訊息格式與內容: 訊息代號 X080。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+
+--- page 10 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 9
+         (2) 等待接收次一筆訊息。
+
+(15) 詢價揭示訊息 X100
+       1.訊息發生情況：期交所於盤中即時傳送各期貨商詢價揭示訊息。
+       2.訊息格式與內容: 訊息代號 X100。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並予揭
+示。
+         (2) 等待接收次一筆訊息。
+
+(16) 系統訊息 X140
+       1.訊息發生情況：期交所於系統特殊狀況須通知期貨商時傳送此訊息。
+       2.訊息格式與內容: 訊息代號 X140。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並依據
+資料內容所代表意義，正確予以揭示。
+         (2) 等待接收次一筆訊息。
+
+(17) 客製化商品申請訊息 X150
+       1.訊息發生情況：期交所於期貨商申請客製化商品時傳送此訊息。
+       2.訊息格式與內容：訊息代號 X150。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並依據
+資料內容所代表意義，正確予以揭示。
+         (2) 等待接收次一筆訊息。
+
+(18) 申報制鉅額交易成交訊息 XB021
+       1.訊息發生情況：期交所於盤中即時揭示申報制鉅額交易成交訊息。
+       2.訊息格式與內容: 訊息代號 XB021。
+       3.簽約資訊公司、期貨商(結算會員)應處理事項
+(1) 參考"三、訊息格式與欄位說明" 的格式，正確地擷取每筆資料並依據
+資料內容所代表意義，正確予以揭示。
+         (2) 等待接收次一筆訊息。
+
+
+--- page 11 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 10
+二、「揭示資訊」一覽表
+期貨 TRANSMISSION-CODE
+1 2 3 7
+MESSAGE-KIND
+1
+X010 X020 X070
+商品基本資料訊息 成交價量揭示訊息 收盤行情資料訊息
+2
+X030 X080 X071
+商品委託量累計訊
+息 委託簿揭示訊息 收盤行情訊息含結
+算價
+3
+X011 X140 X072 XB021
+契約基本資料 系統訊息 行情訊息含結算價
+及未平倉合約數
+申報制鉅額交易成
+交訊息
+4
+X050 X100
+公告訊息 詢價揭示訊息
+5
+X060 X021 X074
+現貨標的資訊揭示 盤中最高低價揭示
+訊息 未平倉合約數揭示
+A
+X012
+商品漲跌幅資訊
+B
+X150
+客製化商品申請資
+訊揭示
+
+
+--- page 12 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 11
+選擇權 TRANSMISSION-CODE
+4 5 6
+        MESSAGE-KIND
+1
+X010
+商品基本資料訊息
+X020
+成交價量揭示訊息
+X070
+收盤行情資料訊息
+2 X030
+商品委託量累計訊息
+X080
+委託簿揭示訊息
+X071
+收盤行情訊息含結算價
+3
+X011
+契約基本資料
+X140
+系統訊息
+X072
+行情訊息含結算價及未平
+倉合約數
+4
+X050
+公告訊息
+X100
+詢價揭示訊息
+
+5
+X060
+現貨標的資訊揭示
+X021
+盤中最高低價揭示訊息
+X074
+未平倉合約數揭示
+A
+X012
+商品漲跌幅資訊
+
+B
+X150
+客製化商品申請資訊揭示
+
+
+每個
+Multicast Group TRANSMISSION-CODE
+0
+MESSAGE-KIND 0 X000
+心跳訊息
+
+
+--- page 13 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 12
+三、訊息格式及欄位說明
+MESSAGE ID：X000
+MESSAGE NAME：心跳訊息
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "0"：心跳訊息
+MESSAGE-KIND X(1) 1 "0"：心跳訊息
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時 、 分 、 秒 、3 位
+毫秒 、3 位微秒、
+3 位奈秒
+INFORMATION-SEQ 9(8) 4 X000 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ：為心跳訊息之傳送訊息流水號，每一個 multicast group 各自編號。
+
+CHECK-SUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+期交所週期性地對每一個 multicast group 送出心跳訊息，約每 30 秒傳送一次。
+
+
+--- page 14 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 13
+MESSAGE ID：X010
+MESSAGE NAME：商品基本資料訊息
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "1"：代表期貨
+"4"：代表選擇權
+之漲跌、參考價、委託
+量、成交量、公告、指數
+揭示
+
+MESSAGE-KIND X(1) 1 "1"：商品漲跌幅及基本
+資料訊息
+
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X010 之訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本:1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1,2…：股票期
+貨調整型
+A,B…：股票選
+擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：
+P；期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空
+白
+選擇權：履約
+
+--- page 15 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 14
+價格小數位數
+請參考 X011
+「選擇權商品
+代號之履約價
+格小數位數」
+欄位
+FILLER X(1) 1 空白
+REFERENCE-PRICE 9(9) 5 參考價
+PACK BCD
+參考附錄四
+DECIMAL-LOCATOR 9(1) 1 價格欄位小數位數
+PACK BCD
+參考附錄四
+BEGIN-DATE 9(8) 4 上市日期
+PACK BCD
+YYYYMMDD
+END-DATE 9(8) 4 下市日期
+PACK BCD
+YYYYMMDD
+FLOW-GROUP  9(2) 1 流程群組
+PACK BCD
+
+DELIVERY-DATE 9(8) 4 最後結算日
+PACK BCD
+YYYYMMDD
+DYNAMIC-BANDING X(1) 1 適用動態價格穩定：Y
+不適用動態價格穩定：N
+
+FCM-ABBREVIATION X(10) 10 申請期貨商簡稱
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ：為 X010 之傳送訊息流水序號，且依不同的市場（期貨或選擇權） 、
+電文版本序號各自編號，從 1 號開始累增。
+
+DECIMAL-LOCATOR：請依據此欄位提供之小數位數值解析該商品相關之價格欄位，詳細
+說明與範例見附錄四。
+
+目前期交所客製化商品開、收盤時間依 FLOW-GROUP 定義如下：
+FLOW-GROUP 開盤時間 收盤時間
+7 08:45 13:45
+8 08:45 13:30
+
+CHECK-SUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+
+--- page 16 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 15
+MESSAGE ID：X011
+MESSAGE NAME：契約基本資料
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "1"：代表期貨
+"4"：代表選擇權
+之漲跌、參考價、委託
+量、成交量、公告、指數
+揭示
+
+MESSAGE-KIND X(1) 1 "3"：契約基本資料
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X011 息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+
+BODY
+KIND-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE
+X(1) 1 契約版號 F：期貨
+O：選擇權
+1，2…：股票
+期貨調整型
+A，B…：股票
+選擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+NAME X(30) 30 契約名稱 契約中文名稱
+STOCK-ID X(6) 6 現貨股票代碼
+SUBTYPE X(1) 1 契約類別
+CONTRACT-SIZE 9(7)V9(4) 6 契約乘數
+PACK BCD
+
+STATUS-CODE X(1) 1 狀態碼 N：正常
+P：暫停交易
+U：即將上市
+
+--- page 17 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 16
+CURRENCY-TYPE X(1) 1 幣別
+DECIMAL-LOCATOR 9(1) 1 價格欄位小數位數 PACK
+BCD
+同 X010 商品價
+格小數位數
+STRIKE-PRICE-
+DECIMAL-LOCATOR
+9(1) 1 選擇權商品代號之履約價
+格小數位數
+PACK BCD
+期貨商品則值
+為 0
+ACCEPT-QUOTE-FLAG X(1) 1 是否可報價 Y：可報價
+N：不可報價
+BEGIN-DATE X(8) 8 上市日期 日期格式為
+YYYYMMDD
+僅適用股票類
+契約
+BLOCK-TRADE-FLAG X(1) 1 是否可鉅額交易 Y：可
+N：不可
+UNDERLYING-TYPE X(1) 1 現貨類別 E：ETF
+S：個股
+僅適用股票類
+契約
+MARKET-CLOSE-
+GROUP
+9(2) 1 商品收盤時間群組 PACK
+BCD
+
+END-SESSION X(1) 1 一般交易時段：0
+盤後交易時段：1
+
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+說明：
+1. X011 內容包含當日有效及即將上市契約。
+2. STOCK-ID 與 BEGIN-DATE 欄位僅適用於股票類契約，其他類契約則此二欄位值為空
+白。
+
+欄位說明：
+INFORMATION-SEQ： 為 X011 之傳送訊息流水序號，且依不同的市場 （期貨或選擇權） 、
+電文版本序號各自編號，從 1 號開始累增。
+
+KIND-ID：參考附錄五。
+
+SUBTYPE：
+I：指數類  R：利率類  B：債券類  C：商品類  S：股票類  E：匯率類
+
+
+--- page 18 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 17
+STATUS-CODE：
+N：正常
+P：暫停交易
+U：即將上市
+
+CURRENCY-TYPE：  台幣(1)、美元(2) 、歐元(3) 、日幣(4) 、英鎊(5) 、澳幣(6) 、
+港幣(7) 、人民幣(8)
+
+DECIMAL-LOCATOR： 請依據此欄位提供之小數位數值解析該契約類別商品相關之價
+格欄位，詳細說明與範例見附錄四。
+
+STRIKE-PRICE-DECIMAL-LOCATOR： 股票類選擇權商品不適用此欄位。股票類選擇權
+商品代碼之履約價格小數位數，請依 X010 各商
+品之 STRIKE-PRICE-DECIMAL-LOCATOR 欄位
+值為準。
+
+MARKET-CLOSE-GROUP：目前期交所定義各商品收盤時間群組如下：
+MARKET-CLOSE-GROUP 收盤時間
+7 13:45
+
+END-SESSION： 該契約最後交易截止時間所屬之交易時段：0 表一般交易時段，1 表盤後
+交易時段。
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+
+--- page 19 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 18
+MESSAGE ID：X012
+MESSAGE NAME：商品漲跌幅資訊
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "1"：代表期貨
+"4"：代表選擇權
+之漲跌、參考價、委託
+量、成交量、公告、指數
+揭示
+
+MESSAGE-KIND X(1) 1 "A"：商品漲跌幅資訊
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票
+期貨調整型
+A、B…：股票
+選擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期 (YYMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：
+P；期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空
+白
+選擇權：履約
+價格小數位數
+請參考 X011
+
+--- page 20 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 19
+「選擇權商品
+代號之履約價
+格小數位數」
+欄位
+FILLER X(1) 1 空白
+NO-RAISE-LIMIT-
+LEVELS
+9(2) 1 漲停總階
+PACK BCD
+
+RAISE-LIMIT-LIST OCCURS
+1-99
+6-594 依漲停總階數解析
+LIMIT-LEVEL 9(2) 1 階數
+PACK BCD
+
+RAISE-LIMIT-PRICE 9(9) 5 漲停價格
+PACK BCD
+參考附錄四
+NO-FALL-LIMIT-
+LEVELS
+9(2) 1 跌停總階數
+PACK BCD
+
+FALL-LIMIT-LIST OCCURS
+1-99
+6-594 依跌停總階數解析
+LIMIT-LEVEL 9(2) 1 階數
+PACK BCD
+
+FALL-LIMIT-PRICE 9(9) 5 跌停價格
+PACK BCD
+參考附錄四
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ： 為 X012 之傳送訊息流水序號，且依不同的市場 （期貨或選擇權） 、
+電文版本序號各自編號，從 1 號開始累增。
+
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+
+--- page 21 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 20
+MESSAGE ID：X020
+MESSAGE NAME：成交價量揭示
+FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "2"：代表期貨行情訊
+息
+"5"：代表選擇權行情
+訊息
+
+MESSAGE-KIND X(1) 1 "1"：成交價量揭示
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X020 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本:1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票
+期貨調整型
+A、B…：股票
+選擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：
+P；期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空
+白
+選擇權：履約
+價格小數位數
+請參考 X011
+
+--- page 22 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 21
+「選擇權商品
+代號之履約價
+格小數位數」
+欄位
+FILLER X(1) 1 空白
+MATCH-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3位微
+秒、3位奈秒
+SIGN X(1) 1 價格正負號
+FIRST-MATCH-PRICE 9(9) 5 第一成交價
+PACK BCD
+參考附錄四
+FIRST-MATCH-QNTY 9(8) 4 第一成交量
+PACK BCD
+
+MATCH-DISPLAY-ITEM X(1) 1 成交資料揭示項目註
+記（BIT MAP）
+
+MATCH-DATA OCCURS
+0-127
+0-1016 成交價量
+SIGN X(1) 1 價格正負號
+MATCH-PRICE 9(9) 5 成交價格
+PACK BCD
+參考附錄四
+MATCH-
+QUANTITY
+9(4) 2 成交數量
+PACK BCD
+
+MATCH-TOTAL-QTY 9(8) 4 累計成交數量
+PACK BCD
+
+MATCH-BUY-CNT 9(8) 4 累計買進成交筆數
+PACK BCD
+
+MATCH-SELL-CNT 9(8) 4 累計賣出成交筆數
+PACK BCD
+
+STATUS-CODE 9(2) 1 狀況標記
+00：正常狀況
+PACK BCD
+
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+SIGN：因複式商品成交價包含正負數，故以此欄位標識價格之正負。
+      ‘0':正號  ‘-':負號
+
+成交資料揭示項目註記：
+以各別 Bit 表示揭示項目（以二進位 BINARY 表示）
+Bit 7 ＝ 1  本次揭示第一個封包
+
+--- page 23 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 22
+0  延續上一封包
+Bit 6-0 ＝（範圍 0000000-1111111）：揭示成交價、成交量之傳送之個數
+
+INFORMATION-SEQ： 為 X020 之傳送訊息流水序號，且依不同的市場 （期貨或選擇權） 、
+電文版本序號各自編號，從 1 號開始累增。
+
+說明：
+每一封包中，除了第一成交價量之外，最多將有 70 個成交價量。
+此電文為變動長度，電文內容將可歸納為以下三種情況：
+(1)若為一筆委託，1 筆成交時
+MATCH-TIME，FIRST-MATCH-PRICE 及 FIRST-MATCH-QNTY 為該筆成
+交時間及成交價量，MATCH-DISPLAY-ITEM 之 Bit 7＝1，Bit 6-0=0000000。
+
+(2)若為一筆委託，67 筆成交時
+FIRST-MATCH-PRICE 及 FIRST-MATCH-QNTY 為第 1 筆的成交價量，
+MATCH-DISPLAY-ITEM 之 Bit 7＝1，Bit 6-0=1000010， 接著會有66 組的 MATCH-
+PRICE 及 MATCH-QUANTITY 存放第 2 筆至第 67 筆的成交價量。
+
+(3)若為一筆委託，100 筆成交時，則會拆為兩個封包
+第一個封包： FIRST-MATCH-PRICE 及 FIRST-MATCH-QNTY 為第 1 筆成
+交價量，MATCH-DISPLAY-ITEM 之 Bit 7＝1，Bit 6-0=1000110，接著會有 70 組
+的 MATCH-PRICE 及 MATCH-QUANTITY 存放第 2 筆至第 71 筆的成交價量。
+第二個封包： MATCH-TIME 與第一封包的 MATCH-TIME 相同； FIRST-
+MATCH-PRICE 及 FIRST-MATCH-QNTY 為第 72 筆成交價量，MATCH-
+DISPLAY-ITEM 之 Bit 7＝0，Bit 6-0=0011100。接著會有 28 組的 MATCH-PRICE
+及 MATCH-QUANTITY 存放第 73 筆至第 100 筆的成交價量。
+
+
+--- page 24 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 23
+MESSAGE ID：X021
+MESSAGE NAME：盤中最(高)低價揭示
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "2"：代表期貨
+"5"：代表選擇權
+
+MESSAGE-KIND X(1) 1 "5"：盤中最(高)低價
+INFORMATION-TIME 9(15) 8 資料時間  PACK BCD 時、分、秒、3
+位毫秒、3位微
+秒、3位奈秒
+INFORMATION-SEQ 9(8) 4 X021 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1，2…：股票
+期貨調整型
+A，B…：股票
+選擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：
+P；期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空
+白
+選擇權：履約
+價格小數位數
+請參考 X011
+「選擇權商品
+代號之履約價
+
+--- page 25 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 24
+格小數位數」
+欄位
+FILLER X(1) 1 空白
+SIGN X(1) 1 正負號
+DAY-HIGHT-PRICE 9(9) 5 當日最高成交價格
+PACK BCD
+參考附錄四
+SIGN X(1) 1 正負號
+DAY-LOW-PRICE 9(9) 5 當日最低成交價格
+PACK BCD
+參考附錄四
+SHOW-TIME
+9(15) 8 最後價格穿越時間
+PACK BCD
+時、分、秒、3位
+毫秒 、3位微秒、
+3位奈秒
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ： 為 X021 之傳送訊息流水序號，且依不同的市場 （期貨或選擇權） 、
+電文版本序號各自編號，從 1 號開始累增。
+
+SIGN： 因複式商品成交價包含正負數，故以此欄位標識價格之正負。
+‘0':正號  ‘-':負號
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+
+--- page 26 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 25
+MESSAGE ID：X030
+MESSAGE NAME：單一商品委託量累計
+     FIELD NAME FORM
+AT
+LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "1"：代表期貨
+"4"：代表選擇權
+
+MESSAGE-KIND X(1) 1 "2"： 商品委託量累計
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X030 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本:1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票期
+貨調整型
+A、B…： 股票選
+擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：P；
+期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空白
+選擇權：履約價
+格 小 數 位 數 請
+參考 X011「選
+擇 權 商 品 代 號
+之 履 約 價 格 小
+
+--- page 27 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 26
+數位數」欄位
+FILLER X(1) 1 空白
+BUY-ORDER 9(8) 4 買進累計委託筆數
+PACK BCD
+
+BUY-QUANTITY 9(8) 4 買進累計委託合約數
+PACK BCD
+
+SELL-ORDER 9(8) 4 賣出累計委託筆數
+PACK BCD
+
+SELL-QUANTITY 9(8) 4 賣出累計委託合約數
+PACK BCD
+
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ：為 X030 之傳送訊息流水序號，且依不同的市場（期貨或選擇權）、
+電文版本序號各自編號，從 1 號開始累增。
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+
+--- page 28 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 27
+MESSAGE ID：X050
+MESSAGE NAME：公告訊息
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 (ASCII 27)
+TRANSMISSION-
+CODE
+X(1) 1 "1"：代表期貨
+"4"：代表選擇權
+之行情訊息
+
+MESSAGE-KIND X(1) 1 "4"：公告訊息
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、
+3 位毫秒、3
+位微秒、3 位
+奈秒
+INFORMATION-SEQ 9(8) 4 X050 之 傳 送 訊 息 流 水 序 號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+PACK BCD
+目前版本:1
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY BUILTIN-KEY 9(4) 2 本 公 告 的 編 號 ( 鍵值 )PACK
+BCD
+
+BUILTIN-DATA X(80) 80 公告資料
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 (HEXACODE:OD OA)
+
+INFORMATION-SEQ：為 X050 之傳送訊息流水序號，且依不同的市場（期貨或選擇權）、
+電文版本序號各自編號，從 1 號開始累增。
+
+CHECKSUM： 請參考四、檢核碼 PROD-ID(check-sum)產生說明。
+
+
+--- page 29 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 28
+MESSAGE ID：X060
+MESSAGE NAME：現貨標的資訊
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 (ASCII 27)
+TRANSMISSION-CODE X(1) 1 "1"：代表期貨
+"4"：代表選擇權
+之行情訊息
+
+MESSAGE-KIND X(1) 1 "5"：現貨標的資訊
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒 、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X060 之傳送訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+
+BODY
+KIND-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE
+X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…： 股票期
+貨調整型
+A、B…：股票
+選擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X： 客製歐式現
+金交割
+STATUS-ITEM X(2) 2 狀態項目註記
+(BIT MAP)
+
+依據 STATUS-ITEM 衍生 VALUE、TIME、DATE 資料
+VALUE 9(7)V99999 6 價格
+PACK BCD
+
+TIME 9(15) 8 時間
+PACK BCD
+時、分、秒、3
+位毫秒 、3 位微
+秒、3 位奈秒
+DATE X(8) 8 日期 YYYYMMDD
+ CHECK-SUM X(1) 1 檢核碼
+
+--- page 30 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 29
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ： 為 X060 之傳送訊息流水序號，且依不同的市場（期貨或選擇
+權）、電文版本序號各自編號，從 1 號開始累增。
+
+CHECKSUM：請參考四、檢核碼(check-sum)產生說明。
+
+STATUS-ITEM：使用 bit 值 0 或 1 代表該資料是否存在，各資料並依 bit 0 至 15 之順序擺
+放
+Bit 6-15 = 0 保留
+Bit 5: DATE  日期 1:有 0:無
+Bit 4: TIME  時間 1:有 0:無，時間內容皆為 0 代表價格為參考價
+Bit 3: VALUE 定盤價 1:有 0:無
+Bit 2: VALUE 賣價 1:有 0:無
+Bit 1: VALUE 買價 1:有 0:無
+Bit 0: VALUE 成交價 1:有 0:無
+
+舉例說明：
+STATUS-ITEM Bit 0、1、2、4 值為 1，其餘 Bit 值為 0 代表要依序解譯
+VALUE 成交價 (Bit 0)
+VALUE 買價   (Bit 1)
+VALUE 賣價   (Bit 2)
+TIME  時間   (Bit 4)
+
+
+--- page 31 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 30
+MESSAGE ID：X070
+MESSAGE NAME：收盤行情資料訊息
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "3"：代表期貨
+"6"：代表選擇權
+之收盤資訊
+
+MESSAGE-KIND X(1) 1 "1"：行情單資料
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3位微
+秒、3位奈秒
+INFORMATION-SEQ 9(8) 4 X070 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本:1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票期
+貨調整型
+A、B…： 股票選
+擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：P；
+期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空白
+選擇權：履約價
+格 小 數 位 數 請
+參考 X011「選
+擇 權 商 品 代 號
+之 履 約 價 格 小
+數位數」欄位
+
+--- page 32 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 31
+FILLER X(1) 1 空白
+TERM-HIGH-PRICE 9(9) 5 該期最高價
+PACK BCD
+參考附錄四
+TERM-LOW-PRICE 9(9) 5 該期最低價
+PACK BCD
+參考附錄四
+HIGH-PRICE 9(9) 5 當盤最高價
+PACK BCD
+參考附錄四
+LOW-PRICE 9(9) 5 當盤最低價
+PACK BCD
+參考附錄四
+OPEN-PRICE 9(9) 5 開盤價
+PACK BCD
+參考附錄四
+BUY-PRICE 9(9) 5 最後買價
+PACK BCD
+參考附錄四
+SELL-PRICE 9(9) 5 最後賣價
+PACK BCD
+參考附錄四
+CLOSE-PRICE 9(9) 5 收盤價
+PACK BCD
+參考附錄四
+BO-COUNT-TAL 9(8) 4 委託買進總筆數
+PACK BCD
+
+BO-QNTY-TAL  9(8) 4 委託買進總口數
+PACK BCD
+
+SO-COUNT-TAL 9(8) 4 委託賣出總筆數
+PACK BCD
+
+SO-QNTY-TAL  9(8) 4 委託賣出總口數
+PACK BCD
+
+TOTAL-COUNT 9(8) 4 總成交筆數
+PACK BCD
+
+TOTAL-QNTY  9(8) 4 總成交量
+PACK BCD
+
+COMBINE-BO-
+COUNT-TAL
+9(8) 4 合併委託買進總筆數
+PACK BCD
+
+COMBINE-BO-
+QNTY-TAL
+9(8) 4 合併委託買進總口數
+PACK BCD
+
+COMBINE-SO-
+COUNT-TAL
+9(8) 4 合併委託賣出總筆數
+PACK BCD
+
+COMBINE-SO-
+QNTY-TAL
+9(8) 4 合併委託賣出總口數
+PACK BCD
+
+
+--- page 33 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 32
+COMBINE-TOTAL-
+QNTY
+9(8) 4 合併總成交量
+PACK BCD
+
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ： 為 X070 之傳送訊息流水序號，且依不同的市場（期貨或選擇
+權）、電文版本序號各自編號，從 1 號開始累增。
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum)產生說明。
+
+
+--- page 34 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 33
+MESSAGE ID：X071
+MESSAGE NAME：收盤行情資料訊息含結算價
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "3"：代表期貨
+"6"：代表選擇權
+之收盤資訊
+
+MESSAGE-KIND X(1) 1 "2"：行情單資料
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X071 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本:1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票期
+貨調整型
+A、B…： 股票選
+擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：P；
+期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空白
+選擇權：履約價
+格 小 數 位 數 請
+參考 X011「選
+擇 權 商 品 代 號
+之 履 約 價 格 小
+
+--- page 35 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 34
+數位數」欄位
+FILLER X(1) 1 空白
+TERM-HIGH-PRICE 9(9) 5 該期最高價
+PACK BCD
+參考附錄四
+TERM-LOW-PRICE 9(9) 5 該期最低價
+PACK BCD
+參考附錄四
+HIGH-PRICE 9(9) 5 當盤最高價
+PACK BCD
+參考附錄四
+LOW-PRICE 9(9) 5 當盤最低價
+PACK BCD
+參考附錄四
+OPEN-PRICE 9(9) 5 開盤價
+PACK BCD
+參考附錄四
+BUY-PRICE 9(9) 5 最後買價
+PACK BCD
+參考附錄四
+SELL-PRICE 9(9) 5 最後賣價
+PACK BCD
+參考附錄四
+CLOSE-PRICE 9(9) 5 收盤價
+PACK BCD
+參考附錄四
+BO-COUNT-TAL 9(8) 4 委託買進總筆數
+PACK BCD
+
+BO-QNTY-TAL  9(8) 4 委託買進總口數
+PACK BCD
+
+SO-COUNT-TAL 9(8) 4 委託賣出總筆數
+PACK BCD
+
+SO-QNTY-TAL  9(8) 4 委託賣出總口數
+PACK BCD
+
+TOTAL-COUNT 9(8) 4 總成交筆數
+PACK BCD
+
+TOTAL-QNTY  9(8) 4 總成交量
+PACK BCD
+
+COMBINE-BO-
+COUNT-TAL
+9(8) 4 合併委託買進總筆數
+PACK BCD
+
+COMBINE-BO-
+QNTY-TAL
+9(8) 4 合併委託買進總口數
+PACK BCD
+
+COMBINE-SO-
+COUNT-TAL
+9(8) 4 合併委託賣出總筆數
+PACK BCD
+
+COMBINE-SO- 9(8) 4 合併委託賣出總口數
+
+--- page 36 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 35
+QNTY-TAL PACK BCD
+COMBINE-TOTAL-
+QNTY
+9(8) 4 合併總成交量
+PACK BCD
+
+SETTLEMENT-PRICE 9(9) 5 結算價
+PACK BCD
+參考附錄四
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ： 為 X071 之傳送訊息流水序號，且依不同的市場（期貨或選擇
+權）、電文版本序號各自編號，從 1 號開始累增。
+
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum)產生說明。
+
+附註 ：最後結算日與最後交易日相同之商品 ， 最後交易日當日結算價欄位將傳送數值"0"，請
+資訊廠商收到此訊息時，針對到期商品當日結算價訊息以空白對外揭示。
+
+
+--- page 37 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 36
+MESSAGE ID：X072
+MESSAGE NAME：收盤行情資料訊息含結算價及未平倉合約數
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "3"：代表期貨
+"6"：代表選擇權
+之收盤資訊
+
+MESSAGE-KIND X(1) 1 "3"：行情單資料
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時 、 分 、 秒 、3 位
+毫秒 、3 位微秒、
+3 位奈秒
+INFORMATION-SEQ 9(8) 4 X072 訊 息 流 水 序 號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票期
+貨調整型
+A、B…： 股票選
+擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：P；
+期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空白
+選擇權：履約價
+格 小 數 位 數 請
+參考 X011「選
+擇 權 商 品 代 號
+之 履 約 價 格 小
+數位數」欄位
+
+--- page 38 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 37
+FILLER X(1) 1 空白
+TERM-HIGH-PRICE 9(9) 5 該期最高價
+PACK BCD
+參考附錄四
+TERM-LOW-PRICE 9(9) 5 該期最低價
+PACK BCD
+參考附錄四
+HIGH-PRICE 9(9) 5 當盤最高價
+PACK BCD
+參考附錄四
+LOW-PRICE 9(9) 5 當盤最低價
+PACK BCD
+參考附錄四
+OPEN-PRICE 9(9) 5 開盤價
+PACK BCD
+參考附錄四
+BUY-PRICE 9(9) 5 最後買價
+PACK BCD
+參考附錄四
+SELL-PRICE 9(9) 5 最後賣價
+PACK BCD
+參考附錄四
+CLOSE-PRICE 9(9) 5 收盤價
+PACK BCD
+參考附錄四
+BO-COUNT-TAL 9(8) 4 委託買進總筆數
+PACK BCD
+
+BO-QNTY-TAL  9(8) 4 委託買進總口數
+PACK BCD
+
+SO-COUNT-TAL 9(8) 4 委託賣出總筆數
+PACK BCD
+
+SO-QNTY-TAL  9(8) 4 委託賣出總口數
+PACK BCD
+
+TOTAL-COUNT 9(8) 4 總成交筆數
+PACK BCD
+
+TOTAL-QNTY  9(8) 4 總成交量
+PACK BCD
+
+COMBINE-BO-
+COUNT-TAL
+9(8) 4 合併委託買進總筆數
+PACK BCD
+
+COMBINE-BO-
+QNTY-TAL
+9(8) 4 合併委託買進總口數
+PACK BCD
+
+COMBINE-SO-
+COUNT-TAL
+9(8) 4 合併委託賣出總筆數
+PACK BCD
+
+COMBINE-SO-
+QNTY-TAL
+9(8) 4 合併委託賣出總口數
+PACK BCD
+
+
+--- page 39 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 38
+COMBINE-TOTAL-
+QNTY
+9(8) 4 合併總成交量
+PACK BCD
+
+SETTLEMENT-PRICE 9(9) 5 結算價
+PACK BCD
+參考附錄四
+OPEN-INTEREST 9(8) 4 未平倉合約數
+PACK BCD
+
+BLOCK-TRADE-QNTY 9(8) 4 鉅額交易總成交量
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ：為 X072 之傳送訊息流水序號，且依不同的市場（期貨或選擇權） 、
+電文版本序號各自編號，從 1 號開始累增。
+
+X072 之委託買進總筆數、委託買進總口數、委託賣出總筆數、委託賣出總口數、總成交筆
+數、總成交量、合併委託買進總筆數、合併委託買進總口數、合併委託賣出總筆數、合併
+委託賣出總口數、合併總成交量、未平倉合約數等 12 個欄位統計值，均包含將該交易日一
+般交易時段之普通及鉅額交易列入計算。
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum)產生說明。
+
+附註 ：最後結算日與最後交易日相同之商品 ， 最後交易日當日結算價欄位將傳送數值"0"，請
+資訊廠商收到此訊息時，針對到期商品當日結算價訊息以空白對外揭示。
+
+X070，X071，X072 開盤價說明：
+1. 開盤價為逐筆撮合該盤之最後撮合價位，此價位會落於該商品 X020 第一個封包內之某
+一價位。
+2. 該商品當日無成交價時，期貨開盤價等於開盤參考價且等於收盤價；選擇權開盤價等於
+零且等於收盤價。
+
+
+--- page 40 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 39
+MESSAGE ID：X074
+MESSAGE NAME：未平倉合約數揭示訊息
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "3"：代表期貨
+"6"：代表選擇權
+之收盤資訊
+
+MESSAGE-KIND X(1) 1 "5"：未平倉合約數揭示
+訊息
+
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3位微
+秒、3位奈秒
+INFORMATION-SEQ 9(8) 4 X074 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本:1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票期
+貨調整型
+A、B…： 股票選
+擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：P；
+期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空白
+選擇權：履約價
+格 小 數 位 數 請
+參考 X011「選
+擇 權 商 品 代 號
+之 履 約 價 格 小
+
+--- page 41 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 40
+數位數」欄位
+FILLER X(1) 1 空白
+OPEN-INTEREST 9(8) 4 未平倉合約數
+PACK BCD
+參考附錄四
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ： 為 X074 之傳送訊息流水序號，且依不同的市場（期貨或選擇
+權）、電文版本序號各自編號，從 1 號開始累增。
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum)產生說明。
+
+
+--- page 42 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 41
+MESSAGE ID：X080
+MESSAGE NAME：委託簿揭示訊息
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADE
+R
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "2"：代表期貨
+"5"：代表選擇權
+之行情訊息
+
+MESSAGE-KIND X(1) 1 "2"：委託簿揭示訊息
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、
+秒、3 位毫
+秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X080 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本:1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股
+票期貨調整
+型
+A、B…：股
+票選擇權調
+整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式
+現金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，
+Put：P；期
+貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨
+空白
+選擇權：履
+
+--- page 43 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 42
+約價格小數
+位數請參考
+X011「選擇
+權商品代號
+之履約價格
+小數位數」
+欄位
+FILLER X(1) 1 空白
+BUY-ORDER-BOOK OCCURS 5 50 買進最佳五檔價量
+PACK BCD
+
+SIGN X(1) 1 正負號
+BUY-PRICE 9(9) 5 最佳買進價格
+PACK BCD
+參考附錄四
+BUY-QUANTITY 9(8) 4 最佳買進價格數量
+PACK BCD
+
+SELL-ORDER-BOOK OCCURS 5 50 賣出最佳五檔價量
+PACK BCD
+
+SIGN X(1) 1 正負號
+SELL-PRICE 9(9) 5 最佳賣出價格
+PACK BCD
+參考附錄四
+SELL-QUANTITY 9(8) 4 最佳賣出價格數量
+PACK BCD
+
+DERIVED-FLAG
+9(2) 1 有無衍生委託單之旗標
+01：解析下面四個欄位
+00：不帶後面四個欄位
+
+FIRST-DERIVED-
+BUY-PRICE
+9(9) 5 衍生委託單第一檔買進價格
+PACK BCD
+參考附錄四
+FIRST-DERIVED-
+BUY- QUANTITY
+9(8) 4 衍生委託單第一檔買進價格
+數量
+PACK BCD
+
+FIRST-DERIVED-
+SELL-PRICE
+9(9) 5 衍生委託單第一檔賣出價格
+PACK BCD
+參考附錄四
+FIRST-DERIVED-
+SELL-QUANTITY
+9(8) 4 衍生委託單第一檔賣出價格
+數量
+PACK BCD
+
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+
+--- page 44 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 43
+INFORMATION-SEQ：為 X080 之傳送訊息流水序號，且依不同的市場（期貨或選擇權）、
+電文版本序號各自編號，從 1 號開始累增。
+
+SIGN：因複式商品成交價包含正負數，故以此欄位標識價格之正負。
+‘0':正號  ‘-':負號
+
+DERIVED-FLAG：有無衍生委託單之旗標 ， 代表下面是否有衍生委託單最佳一檔買賣價格 、
+數量。01：解析後面四個欄位  00：不帶後面四個欄位
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+
+--- page 45 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 44
+MESSAGE ID：X100
+MESSAGE NAME：詢價揭示訊息
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "2"：代表期貨
+"5"：代表選擇權
+之行情訊息
+
+MESSAGE-KIND X(1) 1 "4"：詢價揭示訊息
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X100 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+
+BODY PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票期
+貨調整型
+A、B…： 股票選
+擇權調整型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：P；
+期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨：期貨空白
+選擇權：履約價
+格 小 數 位 數 請
+參考 X011「選
+擇 權 商 品 代 號
+之 履 約 價 格 小
+
+--- page 46 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 45
+數位數」欄位
+FILLER X(1) 1 空白
+DISCLOSURE-TIME
+9(15) 8 詢價揭示時間
+PACK BCD
+時 、 分 、 秒 、3 位
+毫秒 、3 位微秒、
+3 位奈秒
+DURATION 9(3) 2 詢價持續時間 SSS (秒)
+PACK BCD
+
+INQUIRY-TYPE 9(1) 1 詢價類別
+PACK BCD
+1：一般詢價
+2：自動詢價
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ：為 X100 之傳送訊息流水序號，且依不同的市場（期貨或選擇權）、
+電文版本序號各自編號，從 1 號開始累增。
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+--- page 47 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 46
+MESSAGE ID：X140
+MESSAGE NAME：系統訊息
+FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-
+CODE
+X(1) 1 "2"：代表期貨行情訊息
+"5"：代表選擇權行情訊息
+
+MESSAGE-KIND X(1) 1 "3"：系統訊息
+INFORMATION-TIME 9(15) 8 資料時間  PACK BCD 時、分、
+秒、3 位毫
+秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X140 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度 PACK BCD
+BODY
+FUNCTION-CODE 9(4) 2 功能碼 PACK BCD
+依據不同的 FUNCTION-CODE 而衍生出接下來不同之欄位
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX : 0D 0A
+
+ 暫停交易狀況
+ 因交易系統故障時可能導致無法傳送任何資料，若許可，發生故障時以公告或
+X140 告知，待交易系統復原可繼續交易時，仍以公告或 X140 告知
+ 為避免發生故障時無法以公告與 X140 傳送出去，屆時依本公司中斷處理措施所
+訂，以媒體傳輸工具予以宣布
+
+下列情形發生時將發送 X140 暫停交易訊息：
+ 期交所交易系統故障暫停交易
+ 標的市場因故暫停交易，期交所相關商品配合暫停交易
+ 本公司系統故障部分商品提早收盤
+
+
+--- page 48 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 47
+1.  FUNCTION-CODE = 200
+發布暫停交易契約
+BODY
+FUNCTION-CODE 9(4) 2 200：暫停交易
+PACK BCD
+
+LIST-TYPE 9(2) 1 列表型別註記
+PACK BCD
+
+REASON 9(2) 1 暫停交易原因
+PACK BCD
+
+BREAK-TIME 9(6) 3 (預告)暫停交易時間
+PACK BCD
+HHMMSS
+BREAK-COUNT 9(2) 1 暫停交易契約筆數
+PACK BCD
+
+BREAK-ID-LIST OCCURS
+0-99
+0-495
+0-1980
+
+PDK-KIND-ID
+    或
+PROD-ID
+X(5)
+或
+X(20)
+5
+或
+20
+即將暫停契約
+或
+即將暫停商品
+參考附錄五
+欄位說明：
+(1) LIST-TYPE 列表型別註記：
+此欄位用以告知本訊息下面傳送之列表項目為何種型別。
+2：契約代號
+3：商品代號
+為節省傳輸頻寬，目前暫停交易僅以契約代號發布。
+(2) REASON 暫停交易原因：
+1：期交所因故暫停交易
+2：標的市場異常暫停交易或本公司系統故障部分商品提早收盤
+(3) BREAK-TIME (預告)暫停交易時間：
+此欄位為(預告)暫停交易的時間。
+(4) BREAK-COUNT 暫停交易列舉項目筆數：
+BREAK-ID 欄位所列舉項目數量。一筆訊息最多帶 99 個列舉項目，若超過 99 個需
+要通知時，將以多筆 X140 訊息分開傳送。
+(5) BREAK-ID-LIST 暫停交易契約/商品列表
+此欄位為循環群組，請依 BREAK-COUNT 欄位數值循環解析此欄位內列表項目。
+LIST-TYPE = 2 時代表傳送契約代號 PDK-KIND-ID
+LIST-TYPE = 3 時代表傳送商品代號 PROD-ID
+
+
+--- page 49 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 48
+2.  FUNCTION-CODE = 201
+發布恢復交易契約
+BODY
+FUNCTION-CODE 9(4) 2 201：恢復交易
+PACK BCD
+
+LIST-TYPE 9(2) 1 列表型別註記
+PACK BCD
+
+REASON 9(2) 1 原因
+PACK BCD
+
+START-TIME 9(6) 3 開始收單時間
+PACK BCD
+HHMMSS
+REOPEN-TIME 9(6) 3 重新開盤時間
+PACK BCD
+HHMMSS
+RESUME-COUNT 9(2) 1 恢復交易契約筆數
+PACK BCD
+
+RESUME-ID-LIST OCCURS
+0-99
+0-495
+0-1980
+
+PDK-KIND-ID
+    或
+PROD-ID
+X(5)
+或
+X(20)
+5
+或
+20
+即將恢復契約
+或
+即將恢復商品
+參考附錄
+五
+欄位說明：
+(1) LIST-TYPE 列表型別註記：
+此欄位用以告知本訊息下面傳送之列表項目為何種型別。
+2：契約代號
+3：商品代號
+(2) REASON 原因：
+1：期交所因故暫停交易
+2：標的市場異常暫停交易或本公司系統故障部分商品提早收盤
+(3) START-TIME 開始收單時間：
+此為預告恢復交易後開始收單的時間。
+(4) REOPEN-TIME 重新開盤時間：
+此為預告恢復交易後重新開盤的時間。
+(5) RESUME-COUNT 恢復交易契約筆數：
+RESUME-ID 欄位所列舉項目數量。一筆訊息最多帶 99 個列舉項目，若超過 99 個
+需要通知時，將以多筆 X140 訊息分開傳送。
+(6) RESUME-ID-LIST 恢復交易契約/商品列表
+此欄位為循環群組，請依 RESUME-COUNT 欄位數值循環解析此欄位內列表項
+目。
+LIST-TYPE = 2 時代表傳送契約代號 PDK-KIND-ID
+LIST-TYPE = 3 時代表傳送商品代號 PROD-ID
+
+
+--- page 50 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 49
+ 市場狀態通知
+ 於商品流程群組狀態轉換時，傳送該群組狀態轉換通知，各商品所屬流程群組定
+義請參照 X010。
+ 於暫停交易恢復後，傳送契約或商品狀態轉換通知。
+ FLEX 商品於收單階段僅開放刪單。
+
+各 FUNCTION-CODE 及其代表之狀態列舉如下：
+
+FUNCTION-CODE 狀態
+302 收單階段僅開放刪單
+304 開盤
+306 收盤/或此商品不再恢復交易
+
+1. 流程群組狀態轉換通知格式
+
+BODY
+FUNCTION-CODE 9(4) 2 302
+304
+306
+PACK BCD
+
+LIST-TYPE 9(2) 1 列表型別註記
+PACK BCD
+1
+REASON 9(2) 1 原因
+PACK BCD
+0
+FLOW-GROUP 9(2) 1 流程群組
+PACK BCD
+
+欄位說明：
+(1) LIST-TYPE 列表型別註記：
+此欄位用以告知本訊息下面傳送之列表項目為何種型別。
+1：群組代號
+(2) REASON 原因：
+流程群組狀態轉換 REASON 固定填 0
+0：正常
+(3) FLOW-GROUP 流程群組：
+請參照 X010 說明之 FLOW-GROUP 定義。
+
+2. 契約狀態轉換通知格式
+
+BODY
+FUNCTION-CODE 9(4) 2 PACK BCD
+302
+304
+
+LIST-TYPE 9(2) 1 PACK BCD
+列表型別註記
+2
+
+--- page 51 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 50
+REASON 9(2) 1 PACK BCD
+原因
+
+PDK-COUNT 9(2) 1 PACK BCD
+契約筆數
+
+PDK-KIND-ID-LIST OCCURS
+0-99
+0-495
+PDK-KIND-ID X(5) 5 契約代號 參考附錄五
+欄位說明：
+(1) LIST-TYPE 列表型別註記：
+此欄位用以告知本訊息下面傳送之列表項目為何種型別。
+2：契約代號
+(2) REASON：
+1：期交所因故暫停交易
+2：標的市場異常暫停交易或本公司系統故障部分商品提早收盤
+(3) PDK-COUNT：契約筆數
+PDK-KIND-ID 欄位所列舉項目數量。一筆訊息最多帶 99 個列舉項目，若超過 99
+個需要通知時，將以多筆 X140 訊息分開傳送。
+(4) PDK-KIND-ID-LIST 契約代號列表：
+此欄位為循環群組，請依 PDK-COUNT 欄位數值循環解析此欄位內列表項目。
+LIST-TYPE = 2 代表傳送契約代號 PDK-KIND-ID
+
+3. 商品狀態轉換通知格式
+
+BODY
+FUNCTION-CODE 9(4) 2 PACK BCD
+302
+304
+
+LIST-TYPE 9(2) 1 PACK BCD
+列表型別註記
+3
+REASON 9(2) 1 PACK BCD
+原因
+
+PROD-COUNT 9(2) 1 PACK BCD
+商品筆數
+
+PROD-ID-LIST OCCURS
+0-99
+0-1980
+PROD-ID X(20) 20 商品代號 參考附錄五
+欄位說明：
+(1) LIST-TYPE 列表型別註記：
+此欄位用以告知本訊息下面傳送之列表項目為何種型別。
+3：商品代號
+(2) REASON：
+1：期交所因故暫停交易
+
+--- page 52 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 51
+2：標的市場異常暫停交易或本公司系統故障部分商品提早收盤
+(3) PROD-COUNT：契約筆數
+PROD-ID 欄位所列舉項目數量。一筆訊息最多帶 99 個列舉項目，若超過 99 個需
+要通知時，將以多筆 X140 訊息分開傳送。
+(4) PROD-ID-LIST 契約代號：
+此欄位為循環群組，請依 PROD-COUNT 欄位數值循環解析此欄位內列表項目。
+LIST-TYPE = 3 代表傳送商品代號 PROD-ID
+
+4. 處理原則
+當契約發生暫停交易(X140:200)，直到收到恢復通知(X140:201)時始可恢復成可交易狀態。
+若暫停交易期間該契約所屬之流程群組已收盤或不再恢復交易(X140:306)的情形下：
+(1) 該契約所有商品皆已收盤或不再恢復交易，則期交所判斷後將不會送出契約恢復交易通
+知，該契約仍為收盤狀態。
+(2) 該契約部分商品尚未收盤，則期交所將送出契約恢復交易狀態，但已收盤之商品則仍應
+維持收盤狀態。
+
+5. 傳輸訊息範例
+範例一： (期交所因故暫停交易)
+(1) 暫停交易期間無跨越任何流程群組收盤
+以 MXFFX 為例，期交所交易系統於 9:30:00 因故暫停交易，系統修復後於 10:00:00 宣
+布恢復交易，且預計 10:15:00 開放刪單，10:30:00 恢復撮合。傳輸資料說明如下：
+時間 FUNCTION-CODE LIST-
+TYPE
+REASON BREAK-
+TIME
+START-
+TIME
+REOPEN-
+TIME
+群組/契約
+09:30:00 200 2 1 093000 N/A N/A MXFFX
+10:00:00 201 2 1 N/A 101500 103000 MXFFX
+10:15:00 302 2 1 N/A N/A N/A MXFFX
+10:30:00 304 2 1 N/A N/A N/A MXFFX
+
+(2) 暫停交易期間跨越某個流程群組收盤時間，且該契約有部分年月日已收盤
+以 MXFFX 為例，期交所交易系統於 12:00:00 因故暫停交易，修復後於 13:00:00 宣布
+恢復交易，且預計 13:10:00 開放刪單、13:25:00 恢復撮合。若當日 MXFFX231219 為最後
+交易日，該商品屬於群組 8，其收盤時間為 13:30:00，因開放刪單時間距到期年月日契約之
+收盤時間不足 25 分鐘，故群組 8 商品狀態將設為收盤，不予恢復交易。但因 MXFFX 仍有
+其他到期日商品交易至 13:45:00，故期交所將送出 MXFFX 契約恢復交易狀態。
+
+時間 FUNCTION-CODE LIST-
+TYPE
+REASON BREAK-
+TIME
+START-
+TIME
+REOPEN-
+TIME
+群組/契約
+12:00:00 200 2 1 120000 N/A N/A MXFFX
+
+--- page 53 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 52
+13:00:00 306 1 0 N/A N/A N/A 群組 8
+13:00:00 201 2 1 N/A 131000 132500 MXFFX
+13:10:00 302 2 1 N/A N/A N/A MXFFX
+13:25:00 304 2 1 N/A N/A N/A MXFFX
+
+此時 MXFFX 各年月日商品狀態應如下：
+商品代號 所屬流程群組 狀態
+MXFFX231219 8 收盤
+MXFFX231220 7 恢復交易
+MXFFX231221 7 恢復交易
+
+範例二： (證券市場資訊異常暫停交易或本公司系統故障部分商品提早收盤)
+期貨市場開盤前，若證券市場發生資訊異常暫停交易，相關之期貨暨選擇權契約將配
+合暫停交易。
+假設證券市場於 08:40:00 發生資訊異常，相關之期貨暨選擇權契約配合暫停交易，並且於
+09:55:00 宣布 10:00:00 恢復交易，傳輸資料說明如下：
+
+時間 FUNCTION-CODE LIST-
+TYPE
+REASON BREAK-
+TIME
+START-
+TIME
+REOPEN-
+TIME
+群組/契約
+08:30:00 302 1 0 N/A N/A N/A 群組 7,8
+08:40:00 200 2 2 084000 N/A N/A MXFFX
+08:45:00 304 1 0 N/A N/A N/A 群組 7,8
+09:55:00 201 2 2 N/A 100000 101500 MXFFX
+10:00:00 302 2 2 N/A N/A N/A MXFFX
+10:15:00 304 2 2 N/A N/A N/A MXFFX
+依照處理原則，因 MXFFX 契約處於暫停交易狀態，故即使流程群組於 8:45:00 進入開盤
+狀態，MXFFX 契約仍繼續維持暫停交易狀態，直到 10:15:00 才開始交易。
+
+--- page 54 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 53
+ 動態價格穩定措施
+ 於動態價格穩定狀態轉換時，傳送狀態轉換通知。
+
+各 FUNCTION-CODE 及其代表之狀態列舉如下：
+
+FUNCTION-
+CODE
+狀態
+400 暫停動態價格穩定
+401 恢復動態價格穩定
+402 調整動態價格穩定範圍
+403 預告暫停動態價格穩定
+404 預告恢復動態價格穩定
+405 預告調整動態價格穩定範圍
+
+
+--- page 55 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 54
+FUNCTION-CODE = 400
+FUNCTION-CODE = 403
+發布暫停動態價格穩定時以此訊息通知。
+
+
+BODY
+FUNCTION-CODE 9(4) 2 400:暫停動態價格穩定
+403:預告動態暫停價格穩定
+PACK BCD
+
+LIST-
+TYPE
+9(2) 1 暫停型別
+PACK BCD
+
+REASON 9(2) 1 暫停原因
+PACK BCD
+
+TIME 9(6) 3 暫停動態價格穩定時間
+PACK BCD
+HHMMSS
+COUNT 9(2) 1 暫停動態價格穩定契約或商品或契
+約代號日期列舉筆數
+PACK BCD
+
+ID-LIST OCCURS
+0-99
+0-297
+0-1980
+0-1287
+暫停動態價格穩定契約或商品或契
+約代號日期列表
+
+PDK-KIND-ID
+    或
+PROD-ID
+或
+PDK-
+KIND-ID-DATE
+X(5)
+或
+X(20)
+或
+X(13)
+5
+或
+20
+或
+13
+暫停動態價格穩定契約或商品或契
+約代號日期
+參考附錄
+五
+欄位說明：
+(1) LIST-TYPE 暫停型別：
+此欄位用以告知本訊息為何種暫停型別。
+0 : 全部商品暫停
+2：契約代號暫停
+3：商品代號暫停
+5：契約代號日期(客製化商品選擇權適用，ex: TXOOX20231219)
+(2) REASON 暫停原因：
+1：因應特殊市況
+2：動態價格穩定措施資訊異常
+3：因資訊異常基準價無法計算
+(3)TIME 暫停動態價格穩定時間：
+此欄位為暫停動態價格穩定的時間。
+
+--- page 56 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 55
+(4) COUNT 暫停動態價格穩定契約或商品或契約代號日期列舉筆數：
+ID-LIST 欄位所列舉項目數量。一筆訊息最多帶 99 個列舉項目，若超過 99 個需要
+通知時，將以多筆訊息分開傳送。LIST-TYPE = 0 時，COUNT 為 0。
+(5) ID-LIST 暫停動態價格穩定契約或商品或契約代號日期列表
+此欄位為循環群組，請依 COUNT 欄位數值循環解析此欄位內列表項目。
+LIST-TYPE = 0 時不傳送列表
+LIST-TYPE = 2 時代表傳送契約代號 PDK-KIND-ID
+LIST-TYPE = 3 時代表傳送商品代號 PROD-ID
+LIST-TYPE = 5 時代表傳送契約代號日期 PDK-KIND-ID-DATE
+
+
+--- page 57 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 56
+FUNCTION-CODE = 401
+FUNCTION-CODE = 404
+發布恢復動態價格穩定時以此訊息通知。
+
+
+BODY
+FUNCTION-CODE 9(4) 2 401：恢復動態價格穩定
+404 :預告恢復動態價格穩定
+PACK BCD
+
+LIST-TYPE 9(2) 1 恢復型別
+PACK BCD
+
+REASON 9(2) 1 恢復原因
+PACK BCD
+
+TIME 9(6) 3 恢復動態價格穩定時間
+PACK BCD
+HHMMSS
+COUNT 9(2) 1 PACK BCD
+恢復動態價格穩定契約或商品或契
+約代號日期列舉筆數
+
+ID-LIST OCCURS
+0-99
+0-297
+0-1980
+0-1287
+恢復動態價格穩定契約或商品或契
+約代號日期列表
+
+PDK-KIND-ID
+    或
+PROD-ID
+或
+PDK-
+KIND-ID-DATE
+X(5)
+或
+X(20)
+或
+X(13)
+5
+或
+20
+或
+13
+恢復動態價格穩定契約或商品或契
+約代號日期
+參考附錄
+五
+欄位說明：
+(1) LIST-TYPE 恢復型別：
+此欄位用以告知本訊息為何種恢復型別。
+0 : 全部商品恢復
+2：契約代號恢復
+3：商品代號恢復
+5：契約代號日期(客製化商品選擇權適用，ex: TXOOX20231219)
+(2) REASON 恢復原因：
+1：因應特殊市況
+2：動態價格穩定措施資訊異常
+3：因資訊異常基準價無法計算
+(3)TIME 恢復動態價格穩定時間：
+此欄位為恢復動態價格穩定的時間。
+
+--- page 58 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 57
+(4) COUNT 恢復動態價格穩定契約或商品或契約代號日期列舉筆數：
+ID-LIST 欄位所列舉項目數量。一筆訊息最多帶 99 個列舉項目，若超過 99 個需要
+通知時，將以多筆訊息分開傳送。LIST-TYPE = 0 時，COUNT 為 0。
+(5) ID-LIST 恢復動態價格穩定契約或商品或契約代號日期列表
+此欄位為循環群組，請依 COUNT 欄位數值循環解析此欄位內列表項目。
+LIST-TYPE = 0 時不傳送列表
+LIST-TYPE = 2 時代表傳送契約代號 PDK-KIND-ID
+LIST-TYPE = 3 時代表傳送商品代號 PROD-ID
+LIST-TYPE = 5 時代表傳送契約代號日期 PDK-KIND-ID-DATE
+
+
+--- page 59 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 58
+FUNCTION-CODE = 402
+FUNCTION-CODE = 405
+調整動態價格穩定範圍時以此訊息通知
+
+
+BODY
+FUNCTION-CODE 9(4) 2 PACK BCD
+402：調整動態價格穩定範圍
+405：預告調整動態價格穩定範圍
+
+LIST-TYPE 9(2) 1 PACK BCD
+調整型別
+
+TIME 9(6) 3 PACK BCD
+調整動態價格穩定時間
+HHMMSS
+RANGE 9V9 1 PACK BCD
+調整動態價格穩定範圍倍數
+
+SIDE-TYPE 9(2) 1 PACK BCD
+調整類型
+
+COUNT 9(2) 1 PACK BCD
+調整動態價格穩定契約或商品或契
+約代號日期列舉筆數
+
+ID-LIST OCCURS
+0-99
+0-297
+0-1980
+0-1287
+調整動態價格穩定契約或商品或契
+約代號日期列表
+
+PDK-KIND-ID
+    或
+PROD-ID
+    或
+PDK-KIND-ID-
+DATE
+X(5)
+或
+X(20)
+或
+X(13)
+5
+或
+20
+或
+13
+調整動態價格穩定契約或商品或契
+約代號代號日期
+參考附錄
+五
+欄位說明：
+(1)LIST-TYPE 調整型別：
+此欄位用以告知本訊息為何種調整型別。
+2：契約代號調整
+3：商品代號調整
+5：契約代號日期(客製化商品選擇權適用，ex: TXOOX20231219)
+(2)TIME 調整動態價格穩定時間：
+此欄位為調整動態價格穩定的時間。
+(3)RANGE 調整動態價格穩定範圍倍數
+調整動態價格穩定範圍至 N 倍，RANGE = N。
+(4)SIDE-TYPE 調整類型
+
+--- page 60 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 59
+0：上下限同時調整
+1：期貨調整買方；選擇權調整買權上限、賣權下限
+2：期貨調整賣方；選擇權調整買權下限、賣權上限
+(5)COUNT 調整動態價格穩定契約或商品或契約代號日期列舉筆數：
+ID-LIST 欄位所列舉項目數量。一筆訊息最多帶 99 個列舉項目，若超過 99 個需要
+通知時，將以多筆訊息分開傳送。
+(6)ID-LIST 調整動態價格穩定契約或商品或契約代號日期列表
+此欄位為循環群組，請依 COUNT 欄位數值循環解析此欄位內列表項目。
+LIST-TYPE = 2 時代表傳送契約代號 PDK-KIND-ID
+LIST-TYPE = 3 時代表傳送商品代號 PROD-ID
+LIST-TYPE = 5 時代表傳送契約代號日期 PDK-KIND-ID-DATE
+
+
+--- page 61 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 60
+處理原則：
+當不同原因暫停或恢復動態價格穩定機制適用規則如下：
+
+(1) 因應特殊市況暫停/恢復：期貨為契約代號或商品代號；選擇權為契約代號、契約
+代號日期或商品代號
+(2) 動態價格穩定措施資訊異常暫停/恢復：契約代號
+(3) 因資訊異常基準價無法計算暫停/恢復：期貨為商品代號；選擇權為契約代號日期
+
+當同一商品存在二種以上原因暫停動態價格穩定時，必須所有暫停原因恢復後，商品始恢
+復動態價格穩定措施。
+
+時間 事件 MXFFX231219 MXFFX231220 MXFFX231221
+08:50:00
+MXFFX231219 因資訊
+異常基準價無法計算
+暫停
+08:55:00
+MXFFX 因應特殊市況
+暫停
+暫停 暫停 暫停
+09:10:00
+MXFFX 因應特殊市況
+恢復
+暫停 恢復 恢復
+
+同一原因但不同 LIST-TYPE 之動態價格穩定狀態採最新狀態。
+
+時間 事件 MXFFX231219 MXFFX231220 MXFFX231221
+08:50:00
+MXFFX231219 因應
+特殊市況暫停
+暫停
+08:55:00
+MXFFX 因應特殊市
+況暫停
+暫停 暫停 暫停
+09:10:00
+MXFFX 因應特殊市
+況恢復
+恢復 恢復 恢復
+
+調整動態價格穩定範圍原則:
+ 不同 LIST-TYPE 之動態價格穩定價格範圍調整採最新狀態。
+ 不同 SIDE-TYPE 依據上限及下限分別採最新公告之範圍倍數。
+
+時間 事件
+MXFFX231219 MXFFX231220 MXFFX231221
+上限 下限 上限 下限 上限 下限
+08:50:0
+0
+MXFFX231219 調整上下限 2
+倍 2 2
+08:55:0 MXFFX 調整上下限 1 倍 1 1 1 1  1 1
+
+--- page 62 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 61
+0
+09:10:0
+0
+MXFFX 調整上限 2 倍 2 1 2 1  2 1
+
+傳輸訊息範例 ：
+項目 描述
+1-A 因應特殊市況，盤前預告暫停特定契約動態
+價格穩定，時間到達時發佈。
+1-B 因應特殊市況，暫停特定契約動態價格穩
+定，狀況解除後恢復。
+1-C 因應特殊市況，暫停特定商品動態價格穩
+定，狀況解除後恢復。
+1-D 因應特殊市況，暫停契約代號日期動態價格
+穩定，狀況解除後恢復。
+2-A 動態價格穩定措施資訊異常，暫停契約代號
+動態價格穩定，異常排除後恢復。
+3-A 因資訊異常基準價無法計算，暫停期貨特定
+商品動態價格穩定，異常排除後恢復。
+3-B 因資訊異常基準價無法計算，暫停選擇權契
+約代號日期動態價格穩定，異常排除後恢
+復。
+4-A 調整特定契約動態價格穩定範圍上下限
+(SIDE-TYPE=0)。
+4-B 調整特定契約動態價格穩定範圍上限(SIDE-
+TYPE=1)或下限(SIDE-TYPE=2)。
+
+1-A: 因應特殊市況，盤前預告暫停特定契約動態價格穩定，時間到達時發佈。
+假設期交所 08:20:00 預告 08:45:00 因應特殊市況暫停 MXFFX 契約動態價格穩定，
+08:45:00 發佈特殊市況 MXFFX 契約暫停動態價格穩定，傳輸資料說明如下:
+
+時間 FUNCTION-
+CODE
+LIST-TYPE REASON TIME 群組/契約
+08:20:00 403 2 1 084500 MXFFX
+08:30:00 302 1 0 N/A 群組 7,8
+08:45:00 400 2 1 084500 MXFFX
+08:45:00 304 1 0 N/A 群組 7,8
+
+
+--- page 63 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 62
+1-B: 因應特殊市況，暫停特定契約動態價格穩定，狀況解除後恢復。
+假設期交所 08:50:00 因應特殊市況暫停 MXFFX 契約動態價格穩定，09:00:00 解除 MXFFX
+特殊市況，恢復 MXFFX 動態價格穩定，恢復動態價格穩定，傳輸資料說明如下：
+
+時間 FUNCTION-
+CODE
+LIST-TYPE REASON TIME 群組/契約
+08:30:00 302 1 0 N/A 群組 7,8
+08:45:00 304 1 0 N/A 群組 7,8
+08:50:00 400 2 1 085000 MXFFX
+09:00:00 401 2 1 090000 MXFFX
+
+1-C: 因應特殊市況，暫停特定商品動態價格穩定，狀況解除後恢復。
+假設期交所 09:20:00 因應特殊市況暫停 MXFFX231219 動態價格穩定，09:30:00 解除
+MXFFX231219 特殊市況，恢復 MXFFX231219 動態價格穩定，傳輸資料說明如下：
+
+時間 FUNCTION-
+CODE
+LIST-TYPE REASON TIME 群組/商品
+08:30:00 302 1 0 N/A 群組 7,8
+08:45:00 304 1 0 N/A 群組 7,8
+09:20:00 400 3 1 092000 MXFFX231219
+09:30:00 401 3 1 093000 MXFFX231219
+
+1-D: 因應特殊市況，暫停契約代號日期動態價格穩定，狀況解除後恢復。
+假設期交所 09:20:00 因應特殊市況暫停 TXOOX20231219 動態價格穩定，09:30:00 解除
+TXOOX20231219 特殊市況，恢復 TXOOX20231219 動態價格穩定，傳輸資料說明如下：
+
+時間 FUNCTION-
+CODE
+LIST-TYPE REASON TIME 群組/契約代號日期
+08:30:00 302 1 0 N/A 群組 7,8
+08:45:00 304 1 0 N/A 群組 7,8
+09:20:00 400 4 1 092000 TXOOX20231219
+09:30:00 401 4 1 093000 TXOOX20231219
+
+2-A: 動態價格穩定措施資訊異常，暫停契約代號動態價格穩定，異常排除後恢復。
+假設期交所 10:20:00 動態價格穩定措施資訊異常暫停 MXFFX 契約動態價格穩定，10:30:00
+排除動態價格穩定措施資訊異常，恢復 MXFFX 契約動態價格穩定，傳輸資料說明如下：
+
+
+--- page 64 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 63
+時間 FUNCTION-
+CODE
+LIST-TYPE REASON TIME 群組/契約
+08:30:00 302 1 0 N/A 群組 7,8
+08:45:00 304 1 0 N/A 群組 7,8
+10:20:00 400 2 2 102000 MXFFX
+10:30:00 401 2 2 103000 MXFFX
+
+3-A: 因資訊異常基準價無法計算，暫停期貨特定商品動態價格穩定，異常排除後恢復。
+假設期交所 10:20:00 因資訊異常基準價無法計算暫停 MXFFX231219 動態價格穩定，
+10:30:00 排除資訊異常基準價無法計算，恢復 MXFFX231219 動態價格穩定，傳輸資料說
+明如下：
+
+時間 FUNCTION-CODE LIST-TYPE REASON TIME 群組/商品
+08:30:00 302 1 0 N/A 群組 7,8
+08:45:00 304 1 0 N/A 群組 7,8
+10:20:00 400 3 3 102000 MXFFX231219
+10:30:00 401 3 3 103000 MXFFX231219
+
+3-B: 因資訊異常基準價無法計算，暫停選擇權契約代號日期動態價格穩定，異常排除後恢
+復。
+假設期交所 10:20:00 因資訊異常基準價無法計算暫停 TXOOX20231219 動態價格穩定，
+10:30:00 排除 TXOOX20231219 資訊異常基準價無法計算，恢復 TXOOX20231219 動態價
+格穩定，傳輸資料說明如下：
+
+時間 FUNCTION-CODE LIST-TYPE REASON TIME 群組/契約
+08:30:00 302 1 0 N/A 群組 7,8
+08:45:00 304 1 0 N/A 群組 7,8
+10:20:00 400 4 3 102000 TXOOX20231219
+10:30:00 401 4 3 103000 TXOOX20231219
+
+4-A: 調整特定契約動態價格穩定範圍。
+假設期交所 09:20:00 調整 MXFFX 契約動態價格穩定範圍上下限至兩倍，傳輸資料說明如
+下:
+
+時間 FUNCTION-
+CODE
+LIST-TYPE REASON TIME RANGE SIDE-
+TYPE
+群組/契約
+08:30:00 302 1 0 N/A N/A N/A 群組 7,8
+
+--- page 65 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 64
+08:45:00 304 1 0 N/A N/A N/A 群組 7,8
+09:20:00 402 2 N/A 092000 2 0 MXFFX
+
+4-B: 調整特定契約動態價格穩定範圍上限(SIDE-TYPE=1)或下限(SIDE-TYPE=2)。
+假設期交所於 09:20:00 調整 MXFFX 契約動態價格穩定範圍上限至兩倍，傳輸資料說明如
+下:
+
+時間 FUNCTION-
+CODE
+LIST-
+TYPE
+REASON TIME RANGE SIDE-
+TYPE
+群組/契約
+08:30:00 302 1 0 N/A N/A N/A 群組 7,8
+08:45:00 304 1 0 N/A N/A N/A 群組 7,8
+09:20:00 402 2 N/A 092000 2 1 MXFFX
+
+範例：動態價格穩定措施進階情境
+
+(1) 交易系統於 8:45:00 因應特殊市況公告 MXFFX 契約代號暫停動態價格穩定，9:35:15 因
+動態價格穩定措施資訊異常公告 MXFFX 期貨契約暫停動態價格穩定。
+交易系統於 9:50:30 排除動態價格穩定措施資訊異常，公告 MXFFX 期貨契約恢復動態
+價格穩定，此時 MXFFX 契約代號尚未公告特殊市況恢復，故 MXFFX 契約代號仍暫停
+動態價格穩定。
+時間 FUNCTION-
+CODE
+ID
+LIST-
+TYPE
+REASON 說明 MXFFX231219(PROD)
+狀態
+MXFFX (PDK)
+狀態
+08:45:00 400 MXFFX 2 1
+MXFFX 因特殊
+市況暫停動態價
+格穩定措施
+暫停(因 MXFFX 特殊
+市況)
+暫停(因
+MXFFX 特殊
+市況)
+09:35:15 400 MXFFX 2 2
+MXFFX 期貨契
+約因動態價格穩
+定措施資訊異常
+暫停動態價格穩
+定措施
+暫停(因 MXFFX 特殊
+市況及 MXFFX 動態
+價格穩定措施資訊異
+常)
+暫停(因
+MXFFX 特殊
+市況及
+MXFFX 動態
+價格穩定措施
+資訊異常)
+09:50:30 401 MXFFX 2 2
+MXFFX 期貨契
+約因動態價格穩
+定措施資訊異常
+排除恢復動態價
+格穩定措施
+暫停(因 MXFFX 特殊
+市況)
+暫停(因
+MXFFX 特殊
+市況)
+
+
+--- page 66 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 65
+(2) 交易系統於 8:45:00 因應特殊市況公告 MXFFX 契約代號暫停動態價格穩定，9:35:15 因
+資訊異常基準價無法計算公告 MXFFX231219 商品代號暫停動態價格穩定。
+交易系統於 9:45:25 排除資訊異常基準價無法計算，公告 MXFFX231219 商品代號恢復
+動態價格穩定，此時 MXFFX 契約代號尚未公告特殊市況恢復，故 MXFFX 契約代號仍
+暫停動態價格穩定。
+時間 FUNCTION-
+CODE
+ID
+LIST-
+TYPE
+REASON 說明 MXF FX231219
+(PROD)狀態
+MXFFX(PDK)
+狀態
+08:45:00 400 MXFFX 2 1
+MXFFX 因特殊市況
+暫停動態價格穩定
+措施
+暫停(因 MXFFX
+特殊市況)
+暫停(因
+MXFFX 特殊
+市況)
+09:35:15 400 MXFFX231219 5 3
+MXFFX231219 因資
+訊異常基準價無法
+計算暫停動態價格
+穩定措施
+暫停(因 MXF
+FX231219 資訊
+異常基準價無法
+計算及 MXFFX
+特殊市況)
+暫停(因
+MXFFX 特殊
+市況))
+09:45:25 401 MXFFX231219 5 3
+MXFFX231219 排除
+資訊異常基準價無
+法計算，恢復動態
+價格穩定措施
+暫停(因 MXFFX
+特殊市況)
+暫停(因
+MXFFX 特殊
+市況)
+
+(3) 交易系統於 9:30:05 因應特殊市況公告 TXOOX231219P1080000 商品代號暫停動態價格
+穩定，9:40:30 因應特殊市況公告 TXOOX20231219 契約代號日期暫停動態價格穩定。
+交易系統於 9:50:16 排除特殊市況，公告 TXOOX20231219 契約代號日期恢復動態價格
+穩定，此時 TXOOX231219P1080000 亦恢復動態價格穩定。
+時間 FUNCTION-
+CODE
+ID
+LIST-
+TYPE
+REASON 說明 TXOOX231219P108
+0000 (PROD)狀態
+TXOOX20231
+219 (契約代號
+日期)狀態
+09:30:05 400
+TXOOX23121
+9P1080000
+3 1
+TXOOX231219P10
+80000 因特殊市況
+暫停動態價格穩定
+措施
+暫停(因
+TXOOX231219P108
+0000 特殊市況)
+
+09:40:30 400
+TXOOX20231
+219
+5 1
+TXOOX20231219
+因特殊市況暫停動
+態價格穩定措施
+暫停(因
+TXOOX20231219
+特殊市況)
+暫停(因
+TXOOX20231
+219 特殊市況)
+09:50:16 401
+TXOOX20231
+219
+5 1
+TXOOX20231219
+排除特殊市況恢復
+動態價格穩定措施
+恢復(因
+TXOOX20231219
+排除特殊市況)
+恢復(因
+TXOOX20231
+219 排除特殊
+市況)
+
+--- page 67 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 66
+
+(4) 交易系統於 08:30:00 調整 TXOOX 契約動態價格穩定範圍買權上限、賣權下限至 2
+倍，並於 08:50:00 調整 TXOOX20231219 買權下限、賣權上限至 3 倍。
+時間 FUNCTION-
+CODE
+ID
+LIST-
+TYPE
+RANGE
+SIDE-
+TYPE
+說明
+TXOOX231219
+買權
+上限
+買權
+下限
+賣權
+上限
+賣權
+下限
+08:30:00 402 TXOOX 2 2 1
+TXOOX 調整動態穩定價
+格範圍買權上限、賣權下
+限至 2 倍
+2 1 1 2
+08:50:00 402
+TXOOX
+2023121
+9
+5 3 3
+TXOOX20231219 調整動
+態穩定價格範圍買權下
+限、賣權上限至 2 倍
+3 3 3 3
+
+
+--- page 68 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 67
+MESSAGE ID：X150
+MESSAGE NAME：客製化商品申請揭示訊息
+     FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "1"：代表期貨
+"4"：代表選擇權
+
+MESSAGE-KIND X(1) 1 "B"：客製化商品申請資
+訊揭示訊息
+
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、3
+位毫秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 X150 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+
+BODY
+REQUEST-TYPE X(1) 1 執行類型 1：新增
+APPLICATION-TIME
+9(15) 8 申請時間
+PACK BCD
+時 、 分 、 秒 、3 位
+毫秒 、3 位微秒、
+3 位奈秒
+ROOT-SYMBOL X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+FCM-ABBREVIATION X(10) 10 申請期貨商簡稱
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式現
+金交割
+CONTRACT-DATE 9(8) 4 合約日期
+PACK BCD
+YYYYMMDD
+CALL-PUT-CODE X(1) 1 買賣權別 Call：C，Put：P；
+期貨空白
+STRIKE-PRICE 9(7) 4 履約價
+PACK BCD
+期貨：期貨空白
+選擇權：履約價
+格 小 數 位 數 請
+參考 X011「選
+擇 權 商 品 代 號
+
+--- page 69 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 68
+之 履 約 價 格 小
+數位數」欄位
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+欄位說明：
+INFORMATION-SEQ：為 X150 之傳送訊息流水序號，且依不同的市場（期貨或選擇權）、
+電文版本序號各自編號，從 1 號開始累增。
+
+CHECKSUM：請參考四、檢核碼 PROD-ID(check-sum) 產生說明。
+
+
+--- page 70 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 69
+MESSAGE ID：XB021
+MESSAGE NAME：申報制鉅額交易成交訊息
+FIELD NAME FORMAT LENG CONTENTS COMMENT
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "7"
+MESSAGE-KIND X(1) 1 "3"：申報制鉅額交
+易成交訊息
+
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、
+秒、3 位毫
+秒、3 位微
+秒、3 位奈秒
+INFORMATION-SEQ 9(8) 4 XB021 訊息流水序號
+PACK BCD
+
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+
+BODY DISPALY-ID 9(8) 4 揭示 ID
+PACK BCD
+
+MATCH-TIME 9(15) 8 資料時間
+PACK BCD
+時、分、秒、
+3 位毫秒 、3 位
+微秒、3 位奈
+秒
+LEG-COUNT 9(2) 1 商品筆數
+PACK BCD
+
+依據 LEG-COUNT 決定以下重複次數
+Repeat PROD-
+ID
+ROOT-
+SYMBOL
+X(3) 3 契約根代碼 如 MXF
+TYPE X(1) 1 契約版號 F：期貨
+O：選擇權
+1、2…：股票
+期貨調整型
+A、B…： 股票
+選擇權調整
+型
+EXPIRY-TYPE X(1) 1 契約型別 X：客製歐式
+現金交割
+
+--- page 71 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 70
+CONTRACT-
+DATE-6
+X(6) 6 契約日期
+(YYMMMDD)
+
+CALL-PUT-
+CODE
+X(1) 1 買賣權別 Call：C，Put：
+P；期貨空白
+STRIKE-PRICE 9(7) 7 履約價 期貨 ： 期貨空
+白
+選擇權 ： 履約
+價格小數位
+數請參考
+X011「選擇權
+商品代號之
+履約價格小
+數位數」 欄位
+FILLER X(1) 1 空白
+MATCH-PRICE 9(9) 5 成交價
+PACK BCD
+參考附錄四
+MATCH-QNTY 9(8) 4 成交量
+PACK BCD
+
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+說明：
+申報制鉅額交易一個申報可包含 1 至 10 筆商品成交，XB021 將完整揭示組合式商品鉅額交
+易成交資訊。
+
+欄位說明：
+DISPLAY-ID：期交所系統產生之識別碼，用以識別同一筆成交資料揭示，接收時請過濾重
+複 DISPLAY-ID 之訊息。
+LEG-COUNT：指出此鉅額成交資料包含幾個商品，請依據此欄位值解析下面所帶 LEG-
+COUNT 筆成交資料。
+
+
+--- page 72 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 71
+四、檢核碼(check-sum)產生說明
+     將第二個 byte 起至 check-sum 欄位前一個 byte , 每個 byte 中各
+       bit 之 XOR 值記錄至 check-sum 欄位。
+   以
+X100 訊息為例：
+     FIELD NAME FORMAT LENG CONTENTS
+HEADER
+ESC-CODE X(1) 1 ASCII 27
+TRANSMISSION-CODE X(1) 1 "2"：代表期貨
+"5"：代表選擇權
+之行情訊息
+MESSAGE-KIND X(1) 1 "4"：詢價揭示訊息
+INFORMATION-TIME 9(15) 8 資料時間
+PACK BCD
+INFORMATION-SEQ 9(8) 4 X100 訊息流水序號
+PACK BCD
+VERSION-NO 9(2) 1 電文版本序號
+目前版本：1
+PACK BCD
+BODY-LENGTH 9(4) 2 電文長度
+PACK BCD
+BODY
+PROD-
+ID
+ROOT-SYMBOL X(3) 3 契約根代碼
+TYPE X(1) 1 契約版號
+EXPIRY-TYPE X(1) 1 契約型別
+CONTRACT-
+DATE-6
+X(6) 6 契約日期(YYMMMDD)
+CALL-PUT-
+CODE
+X(1) 1 買賣權別
+STRIKE-PRICE 9(7) 7 履約價
+FILLER X(1) 1 空白
+DISCLOSURE-TIME 9(15) 8 詢價揭示時間
+PACK BCD
+DURATION-TIME 9(3) 2 詢價持續時間 SSS (秒)
+PACK BCD
+INQUIRY-TYPE 9(1) 1 詢價類別
+PACK BCD
+ CHECK-SUM X(1) 1 檢核碼
+TERMINAL-CODE X(2) 2 HEX：0D 0A
+
+--- page 73 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 72
+
+TRANSMISSION-CODE ="5"
+MESSAGE-KIND      ="4"
+INFORMATION-TIME  ="0x0 1 0x30 0x00 0x12 0x08 0x00 0x00 0x00" (經 PACK BCD 壓
+縮後)
+INFORMATION-SEQ   ="0x00  0x00 0x00 0x02" (經 PACK BCD 壓縮後)
+VERSION-NO = "0x01" (經 PACK BCD 壓縮後)
+BODY-LENGTH = "0x00 0x31" (經 PACK BCD 壓縮後)
+PROD-ID         =  "TXOOX231219P1080000□"
+DISCLOSURE-TIME   =  "0x01 0x30 0x00 0x12 0x08 0x00 0x00 0x00" (經 PACK BCD 壓
+縮後)"
+DURATION-TIME     =  "0x00 0x20"
+INQUIRY-TYPE = "0x01" (經 PACK BCD 壓縮後)
+----------------------------------------------------------------------
+合併後共 48 個 BYTE
+"54 0x01 0x30 0x00 0x12 0x08 0x00 0x00 0x00 0x00 0x00 0x00 0x02 0x01 0x00 0x31
+TXOOX231219P1080000□ 0x01 0x30 0x00 0x12 0x08 0x00 0x00 0x00 0x00 0x20 0x01"
+
+                  0 0 1 1 0 1 0 1 ---->  5
+                  0 0 1 1 0 1 0 0 ---->  4
+                  0 0 0 0 0 0 0 1 ---->  0x 01
+                  0 0 1 1 0 0 0 0 ---->  0x 30
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 1 0 0 1 0 ---->  0x 12
+                  0 0 0 0 1 0 0 0 ---->  0x 08
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 0 0 0 0 0 ---->  0x 00
+                  0 0 0 0 0 0 0 0 ---->  0x 00
+                  0 0 0 0 0 0 0 0 ---->  0x0 2
+                  0 0 0 0 0 0 0 1 ---->  0x 01
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 1 1 0 0 0 1 ---->  0x31
+                  0 1 0 1 0 1 0 0 ---->  T
+                  0 1 0 1 1 0 0 0 ---->  X
+                  0 1 0 0 1 1 1 1 ---->  O
+                  0 1 0 0 1 1 1 1 ---->  O
+                  0 1 0 1 1 0 0 0 ---->  X
+                  0 0 1 1 0 0 1 0 ---->  2
+                  0 0 1 1 0 0 1 1 ---->  3
+                  0 0 1 1 0 0 0 1 ---->  1
+                  0 0 1 1 0 0 1 0 ---->  2
+                  0 0 1 1 0 0 0 1 ---->  1
+                  0 0 1 1 1 0 0 1 ---->  9
+                  0 1 0 1 0 0 0 0 ---->  P
+                  0 0 1 1 0 0 0 1 ---->  1
+                  0 0 1 1 0 0 0 0 ---->  0
+                  0 0 1 1 1 0 0 0 ---->  8
+
+--- page 74 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 73
+                  0 0 1 1 0 0 0 0 ---->  0
+                  0 0 1 1 0 0 0 0 ---->  0
+                  0 0 1 1 0 0 0 0 ---->  0
+                  0 0 1 1 0 0 0 0 ---->  0
+                  0 0 1 0 0 0 0 0 ---->  □
+                  0 0 0 0 0 0 0 1 ---->  0x 01
+                  0 0 1 1 0 0 0 0 ---->  0x 30
+                  0 0 0 0 0 0 0 0 ---->  0x 00
+                  0 0 0 1 0 0 1 0 ---->  0x 12
+                  0 0 0 0 1 0 0 0 ---->  0x0 8
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 0 0 0 0 0 ---->  0x00
+                  0 0 0 0 0 0 1 0 ---->  0x02
+      XOR        0 0 0 0 0 0 0 1 ---->  0x01
+     --------------------------------------------------------
+CHECK-SUM      0 0 1 0 0 1 0 1
+
+將上述所有欄位中各 BYTE 之各 BIT 值作 XOR 運算
+
+
+--- page 75 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 74
+肆、Multicast Group 定義
+
+期交所使用不同 multicast 群組傳送資訊，目前傳輸之 multicast 群組定義如下表所示：
+一般交易時段
+Channel
+ID
+Multicast IP port 傳輸內容 備註
+1 225.0.30.32 3200 FLEX 一般交易選擇權資訊
+ 2 225.0.100.102 10200 FLEX 一般交易期貨資訊
+3 225.0.200.202 20200 FLEX 鉅額交易期貨盤中資訊 鉅額交易
+盤中資訊
+各 Multicast Group 所提供之電文格式詳見附錄二。
+
+
+--- page 76 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 75
+附錄一 變動摘要
+
+版本 日期 修改內容
+1.0.0 2023-06-21 初版
+1.0.1 2023-08-24 新增 X074 未平倉合約數揭示訊息
+1.0.2 2023-10-17 新增 X050 公告訊息
+
+--- page 77 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 76
+附錄二 電文格式提供一覽表
+
+客製化商品交易時段，各 Multicast Group 所提供之電文如下表所示：
+
+ Channel
+ID
+Channel
+ID
+Channel
+ID
+1 2 3
+X000 V V V
+X010 V V ─
+X011 V V ─
+X012 V V ─
+X020 V V ─
+X021 V V ─
+X030 V V ─
+X050 V V ─
+X060 V V ─
+X070 V V ─
+X071 V V ─
+X072 V V ─
+X080 V V ─
+X100 V V ─
+X140 V V ─
+X150 V V ─
+XB021 ─ ─ V
+
+【說明】'V' 表示有提供的電文格式；
+'─' 表示沒有提供的電文格式。
+
+
+--- page 78 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 77
+附錄三 PACK BCD 說明
+
+傳輸資料壓縮方式說明：
+資料採 PACK BCD 壓縮方式傳送︰
+PACK BCD 說明︰
+將原 ASCII 中之數字"0"到"9"中取各 BYTE 之後四個 BIT 來傳送，以"1"而言，
+其 BIT 值為 00110001，其 PACK BCD BIT值為 0001，以"5"而言，其 BIT 值為
+00110101，其 PACK BCD BIT 值為 0101。
+例如︰
+以格式 X020 之第一成交價為例︰
+第一成交價之資料格式為 9(9)
+假設該商品小數位數為三位(即 DECIMAL-LOCATOR = 3)
+第一成交價            =123.450
+原傳出之資料格式      =以 ASCII 表示為" 0 "  " 0 "  " 0 " " 1 "  " 2 "  " 3 "
+" 4 "  " 5 "  " 0 "
+(需傳送九個 BYTE)      = 以十六進位表示為
+     0x30 0x30 0x30 0x31 0x32 0x33 0x34 0x35 0x30
+ (共九個 BYTE)(由接收端自行解出整數及小數位數)
+經以 PACK BCD 壓縮後=以 PACK BCD 表示為 0x00 0x00 0x12 0x34 0x50
+ (只需傳送五個 BYTE)：0000 0000 0000 0000 0001 0010 0011 0100 0101 0000
+ (共五個 BYTE)(由接收端自行解出整數及小數位數)
+
+
+--- page 79 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 78
+附錄四 商品價格說明
+
+價格欄位（委託價格、成交價格、結算價等）之小數位數請 參考 X010 訊息 DECIMAL-
+LOCATOR 價格欄位小數位數。
+
+實例說明：
+(1) 第一成交價格（FIRST-MATCH-PRICE）欄位格式為 9(9)，價格包含整數與小數部
+分，若商品為 MXFFX231212 且價格為 0x00 0x00 0x65 0x63 0x00，而 X010 中
+MXFFX231212 商品的 DECIMAL-LOCATOR 欄位值為 2 表示價格小數位數為 2，此成
+交價格最右 2 位表示小數部分（以此例為 00），所以此價格為 6563。
+
+(2) X080 中最佳買進價格（BUY-PRICE）欄位格式為 9(9)，價格包含整數與小數部分，若
+商品為 TXOOX231212P1700000 且價格為 0x00 0x00 0x07 0x32 0x30，而 X010 中
+TXOOX231212P1700000 商品的 DECIMAL-LOCATOR 欄位值為 3 表示價格小數位數
+為 3，此價格最右 3 位表示小數部分（以此例為 230），所以此價格為 73.23。
+
+
+--- page 80 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 79
+附錄五 代號說明
+商品代碼欄位（PROD-ID）為 20 碼。
+契約代碼欄位（PDK-KIND-ID）為 5 碼。
+
+ 商品代碼編碼方式
+商品代碼欄位由 7 個單元組成，說明如下：
+1. ROOT-SYMBOL：長度為 3 個字元，表契約根代碼。
+2. TYPE：長度為 1 個字元，表契約版號，如期貨、選擇權或其他。(F：期貨、O：選擇
+權、1、2…：股票期貨調整型、A、B…：股票選擇權調整型)
+3. EXPIRY-TYPE：長度為 1 個字元，表契約型別，如 X：客製化歐式現金交割。
+4. CONTRACT-DATE-6：長度為 6 個字元，表契約日期(YYMMMDD)。
+5. CALL-PUT-CODE：長度為 1 個字元，表買賣權別。(Call: C, Put: P, 期貨填空白)
+6. STRIKE-PRICE：長度為 7 個字元，表履約價。
+期貨：期貨空白
+選擇權：履約價格小數位數請參考 X011「選擇權商品代號之履約價格小數位數」欄位
+7. FILLER：長度為 1 個字元，目前留空白。
+
+ 契約代碼編碼方式
+契約代碼欄位由 3 個單元組成，說明如下：
+1. ROOT-SYMBOL：長度為 3 個字元，表契約根代碼。
+2. TYPE：長度為 1 個字元，表契約版號，如期貨、選擇權或其他。(F：期貨、O：選擇
+權、1,2,…：股票期貨調整型、A,B,…：股票選擇權調整型)
+3. EXPIRY-TYPE：長度為 1 個字元，表契約型別，如 X：客製歐式現金交割。
+
+實例說明：
+1. 客製臺指選擇權 2022/12/9 到期契約，賣權履約價 10800，商品代號為
+TXOOX221209P1080000。
+ROOT-
+SYMBOL
+TYPE EXPIRY
+-TYPE
+CONTRACT-
+DATE-6
+CALL-PUT-
+CODE
+STRIKE-PRICE FILLER
+T X O O X 2 2 1 2 0 9 P 1 0 8 0 0 0 0
+
+2. 客製小型臺指期貨 2022/12/9 到期契約，商品代號為 MXFFX221209         。
+ROOT-
+SYMBOL
+TYPE EXPIRY
+-TYPE
+CONTRACT-
+DATE-6
+CALL-PUT-
+CODE
+STRIKE-PRICE FILLER
+M X F F X 2 2 1 2 0 9
+
+
+--- page 81 ---
+
+臺灣期貨交易所 資訊傳輸作業手冊(客製化商品) V1.0.2
+Copyright ©  2023, TAIFEX 80
+3. 契約代碼 MXFFX 表客製小型臺指期貨。
+ROOT-SYMBOL TYPE EXPIRY-TYPE
+M X F F X

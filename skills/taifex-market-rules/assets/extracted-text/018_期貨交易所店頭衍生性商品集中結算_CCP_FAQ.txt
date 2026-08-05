@@ -1,0 +1,379 @@
+# 期貨交易所店頭衍生性商品集中結算(CCP)FAQ
+
+- 交易所: TAIFEX
+- 分類: technical
+- 更新日期: 2024-12-11
+- 來源頁: https://www.taifex.com.tw/cht/8/techDocsDetails?idx=59
+- 原始 URL: https://www.taifex.com.tw/file/taifex/CHINESE/11/TechDocs/59/期貨交易所店頭衍生性商品集中結算(CCP)FAQ_1131205.pdf
+- 來源檔案: assets/source-files/018_technical_期貨交易所店頭衍生性商品集中結算_CCP_FAQ.pdf
+- SHA256: 0399346363a93c745548c65611ee3361181dd7a693c7bfcb8aaaa4fafd46a539
+- 抽取方式: pypdf
+
+---
+
+--- page 1 ---
+
+第 1 頁
+期貨交易所店頭衍生性商品集中結算(CCP) FAQ
+製表單位：資訊作業部 113 年 12 月 5 日
+編號 問題描述 參考資料或處理方式
+1
+欲申請店頭衍生性商品集
+中結算連線服務，是否有
+相關程序參考？
+
+
+To apply for the   CCP
+connection service, is there
+any procedure for
+reference?
+可參考期貨交易所官網(www.taifex.com.tw)→期貨業專區→電腦技術文件
+下載區→技術文件→店頭衍生性商品集中結算電腦連線申請說明書暨電信
+公司專線申請書。
+
+
+You can refer to TAIFEX official website
+(https://www.taifex.com.tw/cht/index) → 期貨業專區 → 電腦技術文件下載
+區 →店頭衍生性商品集中結算電腦連線申請說明書暨電信公司專線申請
+書.
+2
+各家電信公司報修專線電
+話？
+
+
+What is the phone number
+for ISP supports?
+中華電信：02-23443118
+遠傳電信：02-77199138
+台灣固網：02-66062977
+
+Chunghwa Telecom: +886 2 2344 3118
+Far EasTone Telecommunications: +886 2 7719 9138
+Taiwan Fixed Network: +886 2 6606 2977
+3
+如何確認線路是否可與期
+貨交易所連通？
+
+How to confirm whether
+the line can be connected to
+TAIFEX?
+可全天候 ping 期交所 CCP ping server 以測試線路是否連通，ping server IP
+詳[附表 1]
+
+You can ping the CCP ping server of TAIFEX at any time to test whether the
+line is connected. The ping server IP is detailed in Appendix 1.
+4
+CCP 網路備援機制如何運
+作？
+
+
+How does the CCP network
+backup mechanism work?
+1. 針對每一家電信公司，期貨交易所板橋機房有二路專線至電信公司，
+台中備援機房有一路專線至電信公司，路由交換及容錯機制委由電信
+公司負責。
+2. 業者可選擇同一家電信公司不同線路做為備援，亦可選擇不同家電信
+公司線路做為電信公司備援。
+3. 若使用網際網路 VPN 進行連線，業者請自行確保線路可用性。
+
+1. For each ISP, the Banqiao server room of TAIFEX has two dedicated lines
+to the ISP, and the Taichung backup server room has one dedicated line to
+the ISP. The routing switching and fault tolerance mechanism are entrusted
+to the ISP.
+2. You can choose different lines from the same ISP as backup, or choose
+lines from different ISP as backup.
+3. You need to preserve the line availability, if you use the internet VPN to
+connect the CCP network.
+
+--- page 2 ---
+
+第 2 頁
+5
+連線設備需具備之功能？
+
+
+What are the requirements
+for your connection
+equipment?
+ 專線
+1. 需支援 BGP 功能。
+2. 可與電信公司租用或自行準備。
+ 網際網路(IPsec VPN)
+1. 需支援 BGP 功能。
+2. 須自行準備具 IPsec VPN 連線功能之設備。
+ 網際網路(SSL VPN)
+1. 需可安裝 SSL VPN 代理程式
+
+ Leased Line
+1. Must support BGP functionality.
+2. It can lease from ISP or use own appliance.
+ Internet (IPsec VPN)
+1. Must support BGP functionality.
+2. Must support IPsec VPN functionality.
+ Internet (SSL VPN)
+1. It need to install SSL VPN client application.
+6
+故障排除程序為何？
+
+
+What are the steps for
+troubleshooting?
+1. 確認路由器可由 BGP 協定收到期交所 CCP 網段。
+2. 檢查貴公司資安設備是否妥適設定。
+3. 檢查貴公司主機之路由表。
+4. 電話洽詢電信公司協助。
+5. 電話洽詢期交所協助。
+
+1. Confirm that the router can receive the TAIFEX CCP network segment
+from the BGP protocol.
+2. Check whether your company's information security equipment is properly
+set up.
+3. Check the routing table of your company's host.
+4. Call the ISP for assistance.
+5.  Call the TAIFEX for assistance.
+7.
+SFTP 報表產製時間為何?
+
+
+When are SFTP reports
+produced?
+1. 每日日終結帳作業完成後，產製結算相關報表(測試環境 17:00 後，正
+式環境 18:00 後)。
+2. 每日日終換日作業完成後，產製 日終保證金繳存相關通知報表(測試環
+境 19:00 後，正式環境 20:00 後)。
+3. 每日日內洗價作業完成後，產製 日內保證金繳存相關通知報表(測試及
+正式環境 12:00 後)。
+4. 各時段產製之報表清單請參考本公司官網>結算業務>店頭集中結算>公
+告>店頭衍生性商品集中結算系統 SFTP 報表服務規範。
+
+1. Clearing r eports : Af ter daily clearing  process(Test Environment: after
+17:00/Production Environment: after 18:00)
+
+--- page 3 ---
+
+第 3 頁
+ 2. End-of-day margin deposit notifications: After daily end of day process (Test
+Environment: after 19:00/Production Environment: after 20:00)
+3. Intraday margin deposit notifications: After daily intraday mark to market
+process (Test Environment and Production Environment: after 12:00)
+4. List of reports generated in every time period: Please refer to TAIFEX official
+website (https://www.taifex.com.tw/cht/index) > 結算業務 > 店頭集中結
+算 > 公告 > 店頭衍生性商品集中結算系統 SFTP 報表服務規範.
+8
+SFTP 報表服務該如何申
+請?有何限制?
+
+
+How to apply for the SFTP
+report service? What are the
+limitations?
+
+1. SFTP 報表服務需透過 Web Portal，以「前台管理者」身分登入後，於
+「使用者管理」功能項下的「SFTP 申請」頁面進行申請。
+2. 申請限制為一組帳號綁定一個 IP，會於登入時進行驗證。正式環境因
+為本公司與業者連線方式皆為專線，登入時之 IP 固定。若業者測試環
+境之網路環境，於登入時之 IP 位址會隨機浮動，請洽本公司資訊規劃
+部協助進行例外處理。
+3. SFTP 連線資訊請參考附表 2。
+4. 其他關於服務時間、密碼原則以及檔案產製路徑等規範，請參考本公
+司官網>結算業務>店頭集中結算>公告>SFTP 報表服務規範。
+
+1. The SFTP report service needs to apply through the Web Portal, by
+logging in as '前台管理者' and then going to the 'SFTP 申請' page under
+the '使用者管理' function item.
+2. The application limitation is that one account is bound to one IP, which
+will be verified at login. The Login IP of formal environment is fixed,
+because the connection method between TAIFEX and your company is a
+dedicated line. If the IP address of your test environment's network during
+login appear to be floating at random, please contact the department of
+system development to help you manage exceptions.
+3. Please refer to Appendix 2 for the SFTP connection information.
+4. For other information such as service time, password principle, and file
+production path, please refer to TAIFEX official website
+(https://www.taifex.com.tw/cht/index) > 結算業務 > 店頭集中結算 >
+公告 > SFTP 報表服務規範
+9
+如欲申請以網際網路方式
+連結 Web-Portal，需透過
+結算會員去申請嗎？
+
+
+有關結算會員客戶的連線申請流程如下：
+1. 店頭結算會員倘同意其客戶申請連線至本公司「店頭衍生性金融商
+品集中結算入口網站」，請先洽本公司資訊作業部取得裝訂之「店
+頭衍生性金融商品集中結算電腦連線契約（適用結算會員客戶）」
+後，由店頭結算會員檢附下列文件辦理簽約：
+(1) 結算會員、結算會員客戶用印之「店頭衍生性金融商品集中結
+算電腦連線契約（適用結算會員客戶）」1 式 3 份。
+(2) 申請函。
+2. 完成店頭衍生性金融商品集中結算電腦連線契約簽訂者，可自行選
+擇以專線、網際網路 IPSec VPN 或 SSL VPN 方式連線。
+
+--- page 4 ---
+
+第 4 頁
+
+Does the customer need to
+apply through a Clearing
+Member to connect to the
+Web-Portal via the internet?
+The application process for connecting customers of Clearing Members is as
+follows:
+1. If an OTC Clearing Member agrees to its customer applying for a
+connection to TAIFEX "OTC Derivatives Centralized Clearing Portal,"
+they must first contact TAIFEX IT Operations Department to obtain a
+bound copy of the "OTC Derivatives Centralized Clearing Computer
+Connection Agreement (Applicable to Clearing Member Customers)."
+The Clearing Member should prepare the documents below to complete
+the agreement process.
+(1) Three copies of the "OTC Derivatives Centralized Clearing
+Computer Connection Agreement (Applicable to Clearing
+Member Customers)" completed and stamped by both the
+Clearing Member and their customer.
+(2) An official application form.
+2. Those who have completed the signing of the OTC Derivatives
+Centralized Clearing Computer Connection Agreement can choose their
+preferred connection method, including leased line, Internet IPSec.
+VPN, or SSL VPN.
+10
+申請以網際網路方式連結
+Web-Portal，是否需要申
+請開防火牆？
+
+
+Is it necessary to request
+firewall configuration when
+applying for an internet
+connection to the Web-
+Portal?
+以網際網路連結 Web-Portal，有兩種連線方式，分別為：
+1. IPSec.：在 IPSec.模式中，除多了 Public IP 與 IPSec.參數做為 IPSec.
+連線使用之外，仍然會比照專線，配發 WAN IP 以及 LAN IP。
+2. SSL VPN：在 SSL VPN 模式中，則會配發 VPN 之連線帳號、密
+碼，供連線使用。
+3. 上述連線方式之設定過程中，依各連線使用者之公司內部資安規定，
+應該有機會遇到內部防火牆需要開通之需求狀況。
+4. 另一方面，申請者也需要至本公司申請相關防火牆設定開通。
+
+There are two connection methods for linking to the Web-Portal via the internet:
+1. IPSec: In IPSec mode, in addition to the Public IP and IPSec parameters
+required for the IPSec connection, a WAN IP and LAN IP will also be
+assigned, similar to the leased line configuration.
+2. SSL VPN: In SSL VPN mode, a VPN connection account and password
+will be provided for connection purposes.
+3. During the configuration process for the above connection methods, users
+may encounter internal firewall configuration requirements based on their
+company's internal cybersecurity policies.
+4. Additionally, applicants must request the relevant firewall settings to be
+configured and enabled by our company.
+
+--- page 5 ---
+
+第 5 頁
+11
+結算會員若改透過網際網
+路方式連結 Web-Portal，
+是否可以取消原本的地端
+CCP 專屬網路？
+
+If a Clearing Member
+switches to connecting to
+the Web-Portal via the
+internet, can the original
+on-premises CCP dedicated
+network be canceled?
+不建議，考量如下：專屬線路與專屬網路相較網際網路傳輸方式有較佳安
+全性與傳輸品質，可保障金融機構資訊與資產安全(如降低駭客入侵、傳輸
+中斷或品質不佳、資料外洩等疑慮)。
+
+
+It is not recommended, considering the following: leased lines and dedicated
+networks provide better security and transmission quality compared to internet-
+based transmission methods. This ensures the safety of financial institutions'
+information and assets by reducing risks such as hacking, transmission
+interruptions or poor quality, and data breaches.
+12
+網際網路方式連結 Web-
+Portal，是否有其他費用
+產生嗎？
+
+Are there any additional
+costs incurred when
+connecting to the Web-
+Portal via the internet?
+本次開放使用網際網路方式連結 Web-Portal，為新建試行之連線方式，後
+續將視連線家數及使用情形，進行成本預估與試算，再行研擬收費方式。
+
+
+The current implementation of connecting to the Web-Portal via the internet is a
+newly established trial connection method. The cost estimation and analysis will
+be conducted based on the number of connections and usage patterns, after
+which a fee structure will be determined.
+13
+網際網路方式連結 Web-
+Portal，可否透過網際網
+路方式連結 SFTP Server?
+登入是否需要自然人憑
+證?
+
+Connecting to the Web-
+Portal via the internet:
+Is it possible to connect to
+the SFTP Server through
+the internet?
+Is a Citizen Digital
+Certificate required for
+login?
+網際網路方式 Web-Portal 可提供網際網路連接 SFTP Server。原入口網站
+登入的方式沒有變，依然需要「經濟部工商憑證」或「證券暨期貨相關單
+位共用憑證 」。
+
+
+The Web-Portal accessed via the internet can provide an internet connection to
+the SFTP Server. The login method for the original portal remains unchanged,
+still requiring the "MOEA Business Certificate" or the "Securities and Futures
+Institutions Shared Certificate."
+
+
+--- page 6 ---
+
+第 6 頁
+  附表目錄
+[附表 1][ Appendix 1] CCP ping server IP 一覽表 ........................................................................................... 7
+[附表 2][ Appendix 2] CCP system IP 位址列表 .............................................................................................. 7
+
+
+--- page 7 ---
+
+第 7 頁
+[附表 1][ Appendix 1] CCP ping server IP 一覽表
+
+主服務
+Primary Server
+備援服務
+Secondary Server
+Ping server 192.168.231.231 192.168.236.236
+
+
+[附表 2][ Appendix 2] CCP system IP 位址列表
+正式環境 (Formal environment)
+系統與主機類型
+System
+主服務
+Primary Server
+備援服務
+Secondary Server
+https://ccpwebportal.taifex.com.tw https://192.168.231.131:443 https://192.168.236.131:443
+ccpsftp1.taifex.com.tw：22999 192.168.231.76:22999 192.168.236.76:22999
+ccpsftp2.taifex.com.tw：22999 192.168.231.77:22999 192.168.236.77:22999
+DNS
+192.168.231.66、
+192.168.231.67 192.168.236.66
+
+測試環境 (Test environment)
+系統與主機類型
+System
+主服務
+Primary Server
+https://ccpwebportal.bq888.taifex.com.tw 211.20.11.61:443
+ccpsftp.bq888.taifex.com.tw：22999 211.20.11.62:22999

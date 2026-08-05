@@ -1,0 +1,1857 @@
+# 114年3月26日說明會
+
+- 交易所: TAIFEX
+- 分類: otc-clearing
+- 更新日期: 
+- 來源頁: https://report.taifex.com.tw/file/taifex/event/cht/CCP/index.html
+- 原始 URL: https://report.taifex.com.tw/file/taifex/event/cht/CCP/files/20250326新臺幣IRS應集中結算宣導說明會.pdf
+- 來源檔案: assets/source-files/171_otc-clearing_114年3月26日說明會.pdf
+- SHA256: ae93c1d774c15f35fd7faf33ceed7571c59d77a52d931f548cc50afd6ddf46e5
+- 抽取方式: pypdf
+
+---
+
+--- page 1 ---
+
+0
+報告事項
+案由一
+新臺幣利率交換應集中結算法令遵循
+暨店頭集中結算機制介紹
+
+
+--- page 2 ---
+
+1
+報告事項
+一、新臺幣IRS應集中結算規範
+二、新臺幣IRS契約規格及交易提交
+三、結算作業及臨時假日處理措施
+四、店頭集中結算費率
+五、店頭集中結算加值服務
+大
+綱
+
+--- page 3 ---
+
+2
+一、新臺幣IRS應集中結算規範
+
+--- page 4 ---
+
+3
+2009 2014
+2012 現況
+G20匹茲堡高峰會議
+決議推動店頭衍生
+性商品集中結算
+巴塞爾銀行監理委員會
+(BCBS)規範集中結算交
+易，適用較低風險權數
+計算資本計提
+國際證券管理機構組織
+(IOSCO)發布應集中結
+算準則 歐盟、美國、日本、韓國及
+香港IRS及CDS從自願性至
+應集中結算
+金融海嘯後，國際推動店頭衍生性金融商品
+應集中結算
+
+
+--- page 5 ---
+
+4
+國際間應集中結算商品主要為IRS，並從自願
+性逐步推行至應集中結算
+美
+國
+自願性集中結算 應集中結算
+2009-CDS
+2010-IRS
+2012-NDF
+2013-IRS, CDS
+臺
+灣
+自願性集中結算 應集中結算
+2022-IRS
+2023-NDF 2025.07-IRS
+歐
+盟
+自願性集中結算 應集中結算
+1999-IRS
+2009-CDS
+2012-NDF
+2016-IRS
+2017-CDS
+日
+本
+自願性集中結算 應集中結算
+2011-CDS
+2012-IRS 2012-IRS, CDS
+香
+港
+自願性集中結算 應集中結算
+2013-IRS, NDF 2016-IRS
+韓
+國
+自願性集中結算 應集中結算
+2014-IRS 2014-IRS
+IRS為利率交換契約
+CDS為信用違約交換契約
+NDF為無本金交割遠期外匯契約
+
+--- page 6 ---
+
+5
+CCP
+降低交易對手信用風險
+• 透過完善保證金制度與風控機制，
+降低違約事件發生。
+• 交易雙方盡早提交集中結算，無需
+承擔交易對手風險。
+釋放交易額度
+釋放原先交易對手之交易額度，
+提升可承作交易量。
+降低資本計提成本
+• 交易曝險風險權數最低可降為 2%。
+• 依國際保險資本標準(ICS)規定，提
+交集中結算 ，交易曝險金額可全額
+扣除(預計2026年接軌國際ICS 2.0)。
+減輕保證金負擔
+國際UMR規範下 ，SIMM
+保證金較CCP保證金高。
+簡化結算流程
+簡化原先與不同交易對手間
+之結算作業，降低作業成本。
+參與集中結算之效益(1/2)
+
+--- page 7 ---
+
+6
+參與集中結算之效益(2/2)
+非集中結算(雙邊交易) 集中結算(CCP)
+信用價值調整
+(CVA)計提 依據交易對手信評計提 免計提
+風險權數 20%-150% 2%-4%
+保證金要求
+巴塞爾銀行監理委員會(BCBS)
+發布之UMR要求較高
+(至少涵蓋10個營業日)
+CCP要求較低(結算會員)
+• 自有結算帳戶:至少涵蓋5個營業日
+• 客戶結算帳戶:至少涵蓋7個營業日
+ 大幅降低保證金及資本計提
+
+--- page 8 ---
+
+7
+應集中結算法源
+期貨交易法第3條：符合主管機關應集中結算之期貨交易範圍
+者，應於其指定之期貨結算機構進行集中結算(2019年1月16日)
+金管會函：主管機關發布金管證期字第10803195266號令：指定
+期交所為應集中結算之非在期貨交易所進行期貨交易之結算機構
+(2019年6月24日)
+應集中結算公告：主管機關發布金管證期字第1140380894號公告，
+宣布應集中結算範圍與時程(2025年3月18日)
+新臺幣IRS應集中結算法源依據
+
+
+--- page 9 ---
+
+8
+主旨：訂定期貨交易法第三條第二項但書規定符合主管機關規定應集中結算之非在期貨交易
+所進行期貨交易範圍，並自中華民國一百十四年七月一日生效。
+依據：期貨交易法第三條第二項但書。
+公告事項：
+一、適用商品：臺灣期貨交易所股份有限公司受理集中結算之新臺幣利率交換契約。
+二、適用對象：交易雙方均為經本會核准從事衍生性金融商品交易或辦理衍生性金融
+商品業務之銀行(含外國銀行在臺分行)、證券商、票券金融公司、保險公司、信託業、
+槓桿交易商及其他經本會指定金融機構。
+三、有關集中結算相關事宜，依臺灣期貨交易所股份有限公司店頭衍生性金融商品集中結
+算業務規則及店頭衍生性金融商品集中結算業務施行辦法規定辦理。
+應集中結算 公告
+新臺幣IRS應集中結算公告
+
+
+--- page 10 ---
+
+9
+應集中結算公告常見問題
+Q1. 舊有交易是否被納入應集中結算範圍？
+A1. 否，僅針對114年7月1日起新承作之新臺幣IRS。
+Q2. 與非金融機構(如一般法人)承作之交易要被納入應集中結算範圍？
+A2. 否，規範應集中結算適用對象為金融機構間交易，不包括金融機構與
+一般法人間之交易。
+Q3. 是否有訂定最低結算門檻？
+A3. 否，無最低門檻，有承作新臺幣IRS即被納入應集中結算範圍。
+Q4. 若為利率交換選擇權(Swaption)履約後產生之新臺幣IRS，是否要納
+入應集中結算範圍？
+A4. 是，若Swaption係於114/7/1後交易，且履約後產生之新臺幣IRS符
+合應集中結算商品，該新臺幣IRS應於履約後次一營業日內提交集中結算。
+
+
+--- page 11 ---
+
+10
+期貨交易法第3條
+(前略)
+非在期貨交易所進行之期貨交易，基於金融、貨幣、外匯、公債等政策考量，得經主
+管機關於主管事項範圍內或中央銀行於掌理事項範圍內公告，不適用本法之規定。但
+符合主管機關規定應集中結算之期貨交易範圍者，應於其指定之期貨結算機構依本法
+規定進行集中結算。
+前項集中結算之期貨交易範圍涉及外匯事項者，應先會商中央銀行同意。
+期貨交易法第119條
+有下列情事之一者，處新臺幣十二萬元以上二百四十萬元以下罰鍰，並得命其限期改
+善；屆期未改善者，得按次處罰：
+三、違反第三條第二項但書，未依主管機關規定，於所指定之期貨結算機構進行集中
+結算，或期貨結算機構違反第五十五條準用第十八條規定。
+依前項規定應處罰鍰之行為，其情節輕微認以不處罰為適當者，得免予處罰。
+違反應集中結算之處置說明
+金融機構應避免未來從事交易時違反相關法令，可參考本公司官網提供
+之內部控制制度原則性規範，訂定相關內部作業程序。
+
+
+--- page 12 ---
+
+11
+建議訂定相關內部作業程序
+建立應集中結算檢核機制
+• 承作應集中結算交易前，確認
+已完成提交集中結算各項準備，
+如：資格申請、連線測試及提
+交平台權限設定等。
+• 每一營業日檢核屬應集中結算
+之交易，是否已於時限內完成
+提交。
+訂定提交標準作業程序
+• 與交易對手約定交易當日即提
+交集中結算。
+• 遇提交失敗應儘速重新提交。
+• 建立期交所、交易對手、客戶、
+提交平台及經紀商之專責窗口。
+客戶身分參與者注意事項
+• 客戶可視交易規模與GCM議定
+適當交易額度 ，並約定遇交易
+額度不足之處理措施 ，避免因
+交易限額導致無法提交。
+控管保證金維持率
+• 依交易需求控管超額保證金水位 。
+• 善用本公司提供之保證金試算服
+務， 降低因保證金不足影響提交
+情事。
+
+
+--- page 13 ---
+
+12
+二、新臺幣IRS契約規格及交易提交
+
+--- page 14 ---
+
+13
+新臺幣IRS應集中結算之適用商品
+項目 內容 項目 內容
+商品類型 固定對浮動之交換契約
+Fixed-to-floating VanillaIRS 浮動利率計息天數 Actual/360
+Actual/365(Fixed)
+計價幣別
+交割幣別 新臺幣 固定利率計息天數
+Actual/Actual
+Actual/365(Fixed)
+Actual/360
+30/360
+30E/360
+30E/360(ISDA)
+契約最短期間 3 個月 付款遞延天數 0
+契約最長剩餘期間 15 年 營業日原則 Following、Modified Following、Preceding
+浮動利率指標 TAIBOR
+月末調整原則
+Roll Convention
+標準型(Standard)
+調整至月底(End of Month, EOM)
+浮動利率天期 3 個月 若有預付款
+Upfront fee
+1. 每筆交易契約不得超過一期
+2. 幣別為TWD
+3. 款項收付日期為契約生效日至到期日之間
+利率付息頻率 3 個月 若有畸零天期
+Stub
+1. Stub僅為首期或末期，不得頭尾同時有
+2. Stub需小於6個月
+浮動利率重設頻率 3 個月 特殊情況 若swaption exercise後之IRS符合應集中結算規格，也
+須納入應集中結算。
+金融機構間有承做以下交易者，皆為應集中結算之範圍：
+若有此2項其中之
+一者，也是應集
+中結算範圍!
+透過TR提交者，請以IRS
+申報並提交(非IRS2)
+
+--- page 15 ---
+
+14
+新臺幣IRS應集中結算之提交集中結算時間
+項目 規劃內容
+本公司受理交
+易提交時間 • 期交所營業日上午9時至下午5時，除週六補班日外
+提交集中
+結算時限
+• 提交時限為交易日次一營業日下午5時前
+• 遇週六補班者，週五及週六之交易，因週六補班日不受理交
+易提交，可延至下一營業日下午5時前提交
+• 依歐盟MiFID II規範，非屬電子交易平台成交交易
+者，應於成交後30分鐘內提交CCP。
+• 惟經參考國際作法及我國實務，訂定提交時限為
+「交易日次一營業日17:00前」，以提供業者較充
+足之準備時間。
+• T日提交可免佔雙邊PSR額度及減輕作業負擔、遵
+循國際作法，期交所業於113年推出T日提交系統
+補助活動，促多數業者可於交易當日提交。
+
+--- page 16 ---
+
+15
+特殊情況一般情況 若新交易於2/19完成，
+最晚應於2/20下午5時前提交
+交易日2025/2/19 提交時限2025/2/20 17:00
+遇週六補班日[以2025/2/8(六)為例]，
+若新交易於2/7或2/8完成，
+最晚應於2/10下午5時前提交
+交易日2025/2/7或2/8 提交時限2025/2/10 17:00
+新臺幣IRS應集中結算之提交集中結算時間
+提交時限範例
+
+
+--- page 17 ---
+
+16
+結算會員 A 客戶 B新臺幣IRS交易
+交易提交平台
+1. 櫃買中心TR系統
+2. OSTTRA MarkitWire系統
+(1) 交易確認
+客戶B：指定結算會員(clearing broker)C結算
+(2) 交易雙方透過同一
+交易提交平台提交交易
+結算會員C
+(5) 檢核客戶保證金
+結算會員得以Web portal/官
+網保證金試算(What-if)功能
+計算新增交易之應繳保證金
+(6)結算會員接受/拒絕交易
+(4) 以簡訊、 E-mail及Web
+portal訊息通知結算會員
+(8)期交所接受/拒絕交易、更新結算狀態
+Request For Consent, RFC期交所結算系統
+(3)契約適格性及保證金適足性檢核
+(超額保證金高於期交所訂定之應繳保證金)
+(7) 保證金適足性檢核
+(即時逐筆檢核)
+新臺幣IRS新交易提交流程
+
+--- page 18 ---
+
+17
+新臺幣IRS提交常見問題
+Q1. 未來生效之交易(Forward Starting)是否納入應集中結算範圍？
+A1. 若交易提交生效日(Novation date)至契約到期日(Maturity Date)小於最
+長剩餘期間(15年)，則該筆交易納入應集中結算範圍。
+Q2.交易雙方提交集中結算後，原交易契約關係是否有發生改變？
+A2. 依期交所店頭業務規則第27條規定，原交易契約經約務更替(Novation)程
+序，由期交所與任一方結算會員各成立一結算契約；若交易一方為結算會員之
+客戶者，該客戶與其結算會員另成立一筆客戶結算契約。
+Q3. 若交易雙方於承作交易時有約定提前解約條款(Break Clause)，提交集中
+結算後還能雙方約定解約嗎？
+A3. 無論原先是否有約定提前解約條款，經期交所集中結算後，結算契約即依
+期交所店頭業務規則第29條規定，不得變更契約內容或提前終止。
+
+
+--- page 19 ---
+
+18
+三、結算作業及臨時假日處理措施
+
+--- page 20 ---
+
+19
+日終結帳報表
+產製
+19:00
+(預計)
+00:00
+隔日(T+1)
+當日(T)
+08:30
+保證金提領申
+請作業開始
+前日日終
+margin call
+通知
+保證金存入作
+業開始
+09:00
+交易契約提交
+集中結算開始
+11:00
+前日日終
+margin call繳
+存截止
+12:00
+日內margin
+call通知
+14:00
+ 16:00
+保證金存入作
+業截止
+日內評價曲線
+建構
+17:00
+日終評價曲線
+建構
+部位移轉申請
+開始
+部位互抵申請
+開始
+15:30
+日內margin
+call繳存截止
+18:00
+(預計)
+保證金提領申
+請作業截止
+17:30
+日終結帳作業
+開始
+交易契約提交
+集中結算截止
+結算款項收付
+結算帳戶新增/
+異動申請開始
+結算帳戶新增/
+異動申請截止
+上午11:00前申請者，當日中午12:00前撥入
+下午14:00前申請者，當日下午15:00前撥入
+每日作業時程
+產製當日SFTP
+報表
+結算會員及客戶可善用
+平日測試環境及假日正式環境，熟習交易提交等結算作業流程。
+於假日測試前
+5個營業日email申請表至CCP@taifex.com.tw (上半年假日測試時程：4/20、5/4、6/22)。
+
+--- page 21 ---
+
+20
+保證金不足
+繳存通知
+自有/客戶
+交易提交失敗
+人工RFC通知
+自動RFC額度
+不足通知
+現金存入生效 有價證券
+還本付息
+向TR申報異動
+交易對手失敗
+結算作業即時通知服務
+為控管作業時效，結算會員帳號管理者
+(Admin)可設定Email及簡訊即時通知。
+設定路徑：
+店頭結算系統入口網站(Web Portal)/使用者管理/通知清單管理。
+若有人員異動，請新增/刪除通知人員資訊
+
+
+--- page 22 ---
+
+21
+店頭集中結算業務遇臨時假日處理措施
+店頭集中結算業務遇臨時假日處理措施
+暫停營業
+基準 台北市政府宣布全日或上午半日停止上班
+新臺幣IRS
+調整原則
+• 依契約營業日原則調整定價日及利息收付日。
+• 各計息期間開始前2個營業日為定價日，惟首期定價日應不早於交易日。
+• 契約生效日(首期計息起日)不依營業日原則調整。
+臨時假日
+結帳作業
+• 計算遞延收付利息：實際款項收付日晚於依營業日原則調整後之收付日。
+• 重新計算次一營業日應收付款項，並於次一營業日上午8:30進行收付。
+「店頭衍生性金融商品集中結算業務遇天然災害之處理措施」詳見本公司官網公告
+「店頭集中結算契約遇臨時假日調整範例」詳見本公司店頭集中結算資訊專區>常見問題>Q55
+
+--- page 23 ---
+
+22
+四、店頭集中結算費率
+
+--- page 24 ---
+
+23
+店頭集中結算費率優惠措施
+連
+線
+處
+理
+費
+率
+結
+算
+手
+續
+費
+率
+IRS 契約剩餘期間 費率(元/百萬名目本金) 現行優惠方案
+登記
+費率
+0-3年(含) 8
+5折
+(延長至2025/12)
+3-6年(含) 12
+6-9年(含) 14
+9-12年(含) 16
+12-15年(含) 18
+維持
+費率 年維持費：10元/百萬名目本金
+• A機構提交新交易名目本金1億
+元，契約剩餘期間1年：
+登記費: 8*100*50%=400
+• A機構已結算契約之平均名目
+本金合計為50億元：
+年維持費10*5,000*50%=25,000註1：客戶費率為一般結算會員與客戶議定之
+註2：回溯結算契約登記費優惠免收
+收取方式 現行優惠方案
+費率 每一系統帳號
+新臺幣2,000元 以2個系統帳號之固定費率計費
+每月以4,000元計收
+(2024/2-2026/1)計費
+標準
+按月計收
+未達一個月者
+以一個月計算
+本公司依未經折扣之費率計費仍較
+國際CCP(HK OTC Clear)優惠
+本公司未來將適時評估
+調整收費方案
+
+--- page 25 ---
+
+24
+五、店頭集中結算加值服務
+
+--- page 26 ---
+
+25
+店頭集中結算加值服務
+• 協助業者免向TR
+申報交易對手異
+動為結算機構
+• 新臺幣IRS
+部位壓縮服務
+• 開放式網頁保證
+金模擬試算
+• 網際網路方式連
+結店頭結算系統
+入口網站(Web
+Portal)
+• 客戶辦理有價證券
+抵繳一階段作業
+系統優化 交易申報
+結算作業 進階服務
+詳細資料及公告詳見本公司「店頭集中結算資訊專區」
+
+--- page 27 ---
+
+26
+網際網路方式連結店頭結算系統入口網站
+申請與審核 配發IP或帳密 網路介接 連線測試 服務上線
+期交所
+ 資訊作業部 (總機：02-8071-8000)
+• 申請、審核與簽約：
+劉小姐，8071-8034，amyliu@taifex.com.tw
+• 配發IP、帳號密碼：
+楊先生，8071-8024，yangcy@taifex.com.tw
+• 網路介接與技術諮詢：
+童先生，8071-8063，pctung@taifex.com.tw
+陳先生，8071-8025，becker@taifex.com.tw
+結算會員與客戶可由網際網路連結本公司店頭結算系統入口網站
+(Web Portal)
+
+--- page 28 ---
+
+27
+開放式網頁保證金模擬試算
+為提升作業效率及便利性，不限於透過店頭結算系統才能進行保證金試算。
+
+
+--- page 29 ---
+
+28
+1. 透過TR系統申報+提交(維持現行作業不變)：
+2. 申請後，透過MarkitWire或TradeServ提交：
+3. 申報資料有誤時，本公司將通知金融機構補正：
+協助業者免向TR申報交易對手異動作業
+交易雙方
+承作新交易
+透過櫃買中心
+TR系統提交
+期交所
+店頭結算系統
+交易雙方
+承作新交易
+透過MarkitWire
+TradeServ提交
+期交所
+店頭結算系統
+期交所提供TR系
+統EVENT資訊
+免辦理
+EVENT申報
+本公司透過簡訊、Email、
+Web Portal通知金融機構
+金融機構應立即至
+Web Portal修改
+本公司將修正資
+料傳送TR系統
+業者僅需申報雙邊交易
+金融機構向本公司申請
+「免辦理申報交易對手異動為結算機構」作業。
+客戶應透過結算會員向本公司申請。
+有效減輕申報作業。
+
+
+--- page 30 ---
+
+29
+客戶辦理有價證券抵繳一階段作業
+期交所
+客戶
+ 結算會員
+CM
+ 繳存及通知
+ 提領及申請
+ 利息撥付
+客戶直接撥轉公債至期交所帳戶
+通知期交所客戶繳存資訊
+比對客戶繳存
+及CM申報資料
+一致後生效
+期交所
+結算會員
+CM
+客戶
+客戶向CM申請提領
+期交所檢核通過後，直接撥轉公債至指定之客戶帳戶
+期交所
+ 客戶期交所收到公債利息當日，撥轉利息扣除稅款後之淨額款項至
+指定之客戶帳戶
+以約定方式通知CM繳存
+代客戶向期交所申請提領
+為簡化撥轉流程、提升作業效率及降低撥轉成本，放寬會員經與客戶約定，客戶
+辦理有價證券繳存、提領及利息撥付得採一階段流程，無需透過會員居中撥轉。
+
+
+--- page 31 ---
+
+30
+新臺幣IRS部位壓縮服務
+• 選取預計參加壓縮之交易
+• 填寫風險資料
+• 部位壓縮同意回覆
+• 部位壓縮結果查詢
+金融機構透過參與部位壓縮，可降低整體名目本金餘額
+結算會員
+傳送參與壓縮
+帳戶之交易及
+風險資料
+提供部位壓
+縮執行建議
+服務架構
+結算客戶應透過其結算會員辦理
+於店頭結算系統入口
+網站(Web Portal)
+進行相關作業
+
+
+--- page 32 ---
+
+31
+各項服務窗口
+櫃買中心TR系統
+已與期交所店頭結算
+系統完成串接，業者
+可透過TR系統將交易
+提交至期交所進行集
+中結算。
+櫃買中心TR系統
+MarkitWire
+是國際間金融機構常
+用衍生性金融商品電
+子確認平台，廣泛應
+用於IRS等交易後處理。
+MarkitWire已與期交
+所完成串接，提供即
+時之交易確認至集中
+結算的流程。
+OSTTRA
+MarkitWire
+系統
+為協助業者盡速完成
+上線前準備，期交所
+就每一業者設置專責
+窗口(Account Officer,
+AO)，一對一深度服務
+協助業者完成上線前
+準備。
+期交所專人輔導業者
+完成上線準備
+(02)2369-5678 #8570-8575
+OTCClearing@taifex.com.tw
+(02)2366-5966 李小姐
+Kellie@tpex.org.tw
++81 03-6682-5792
+GuoXin Li(Tokyo)
+guoxin.li@osttra.com
++60 19 592 5589 Clinton
+Mak(Singapore)
+clinton.mak@osttra.com
+
+
+--- page 33 ---
+
+32
+店頭集中結算業務相關資訊
+店頭集中結算制度、法規、公告與常見問題
+期交所店頭集中結算資訊專區
+
+
+--- page 34 ---
+
+1
+櫃買中心TR系統
+傳輸CCP機制
+2025年3月26日
+
+--- page 35 ---
+
+2
+一、傳輸CCP流程簡介
+二、常見問題
+三、IRS交易新服務
+簡報大綱
+
+--- page 36 ---
+
+3
+一、傳輸CCP流程簡介
+
+--- page 37 ---
+
+4
+傳輸CCP流程
+➢ 3種傳輸CCP流程，交易雙方須擇同一種流程辦理：
+(均可於T日傳輸CCP)
+雙方申報TR 雙方成交確認 傳輸CCP
+Broker輸入
+交易 雙方成交確認 傳輸CCP
+雙方申報TR 傳輸CCP
+ IRS & NDF適用
+IRS適用
+IRS適用
+(另須申報TR)
+
+--- page 38 ---
+
+5
+流程圖1：雙方申報TR→傳輸CCP
+修改資料
+交易是否比對
+成功?
+是
+否
+是
+交易方A 交易方B
+申報TR資料
+傳送期交所(CCP)
+交易是否傳送
+至CCP?
+期交所接受或
+拒絕?
+資料是否需
+要修改?重新傳送
+是
+否
+拒絕
+接受
+TR自動變更交易對手為CCP
+IRS & NDF適用
+
+--- page 39 ---
+
+6
+流程圖2：雙方申報TR→雙方成交確認
+→傳輸CCP
+傳送期交所(CCP)
+期交所接受或
+拒絕?
+接受
+TR自動變更交易對手為CCP
+修改資料
+交易是否比對
+成功?
+是
+否
+是
+交易方A 交易方B
+申報TR資料
+否雙方核對資料
+正確並完成成
+交確認?公版確認書紀錄：
+1. 交易資訊
+2. 雙方交易申報人員與時間
+3. 雙方交易確認人員與時間
+交易是否傳送
+至CCP?
+產製公版成交確認書&下載成交確認書
+是
+資料是否
+需要修改?重新傳送
+拒絕
+否
+是
+下載附加CCP資訊之成交確認書
+完成成交確認
+IRS適用
+註：公版確認書範例下載路徑：
+櫃買市場業務宣導網站 > 證券商/
+金融機構/投信專區 > 衍生性商品
+交易資訊儲存庫專區 > 文件下載
+> 第31項QA
+
+--- page 40 ---
+
+7
+流程圖3：Broker輸入交易
+→雙方成交確認→傳輸CCP
+傳送期交所(CCP)
+期交所接受或
+拒絕?
+接受
+下載附加CCP資訊之成交確認書
+是
+交易方A 交易方B
+Broker申報資料
+否雙方核對資料
+正確並完成成
+交確認?公版確認書紀錄：
+1. 交易資訊
+2. Broker申報人員與時間
+3. 雙方交易確認人員與時間
+交易是否傳送
+至CCP?
+產製公版成交確認書&下載成交確認書
+是
+資料是否需
+要修改?重新傳送
+拒絕
+否
+是
+Broker
+註1：交易雙方另須完成TR申報
+註2：公版確認書範例下載路徑：
+櫃買市場業務宣導網站 > 證券商/
+金融機構/投信專區 > 衍生性商品
+交易資訊儲存庫專區 > 文件下載 >
+第31項QA
+回饋交易資料
+予交易方A
+Broker修改資料
+完成成交確認
+回饋交易資料
+予交易方B
+IRS適用
+
+--- page 41 ---
+
+8
+二、常見問題
+
+--- page 42 ---
+
+9
+Q1. 初次辦理成交確認或傳輸CCP前，
+須在TR系統進行哪些設定? (1/2)
+Ans：
+辦理成交確認及傳送CCP前，請「主管或帳號管理權限人員」
+先進行相關設定，項目如下：
+1. 成交確認資料維護：
+ 我方資料維護
+公司基本資料、一關/兩關制、結算資訊
+ 交易對手資料維護
+2. 機構資料維護：
+放行CCP設定(自動放行/手動放行)
+3. 使用者資料維護：
+成交確認人員權限 、傳送CCP人員權限
+IRS適用
+IRS & NDF適用
+IRS適用 IRS & NDF適用
+
+--- page 43 ---
+
+10
+Q1. 初次辦理成交確認或傳輸CCP前，
+須在TR系統進行哪些設定? (2/2)
+
+
+--- page 44 ---
+
+11
+Q2. TR IRS「交易確認及傳送交易至
+CCP」欄位應如何填報?
+Ans：
+1. 選擇「雙方申報TR→傳輸CCP」者，此欄填2。
+2. 選擇「雙方申報TR→雙方成交確認→傳輸CCP」者，此欄填1。
+3. 選擇「Broker輸入交易→雙方成交確認→傳輸CCP」者，
+因該筆交易已透過成交確認平台傳輸CCP，申報TR時此欄填4。
+4. 該筆交易「已透過其他提交平台傳輸CCP」者，此欄填4。
+5. 該筆交易「不傳輸CCP」者，此欄填4。
+第
+43
+欄
+交易確認及傳送交易至CCP
+1：於櫃買中心成交確認系統以「雙方申報確認」方式辦理交易確認；
+同意透過TR傳送交易至臺灣期貨交易所
+2：已透過其他方式完成交易確認；
+同意透過TR傳送交易至臺灣期貨交易所
+3：於櫃買中心成交確認系統以「雙方申報確認」方式辦理交易確認；
+不透過TR傳送交易至臺灣期貨交易所
+4：已透過其他方式完成交易確認；
+不透過TR傳送交易至臺灣期貨交易所
+IRS適用
+
+--- page 45 ---
+
+12
+Q3. TR NDF「傳送交易至CCP」欄位
+應如何填報?
+Ans：
+1. 選擇「雙方申報TR→傳輸CCP」者，此欄填2。
+2. 該筆交易「已透過其他提交平台傳輸CCP」者，此欄填4。
+3. 該筆交易「不傳輸CCP」者，此欄填4。
+NDF適用
+第
+24
+欄
+傳送交易至CCP
+2：已透過其他方式完成交易確認；
+同意透過TR傳送交易至臺灣期貨交易所
+4：已透過其他方式完成交易確認；
+不透過TR傳送交易至臺灣期貨交易所
+
+--- page 46 ---
+
+13
+Q4. 申報IRS或NDF，且經CCP接受後，
+須再報EVENT改交易對手為CCP嗎?
+Ans：
+如CCP為臺灣期貨交易所(代號：CCP0049)，申報IRS或NDF
+時，應先申報原始交易對手資訊(須比對)。
+◆ 交易如係透過TR申報後傳輸CCP (即IRS第43欄選1或2者，
+或NDF第24欄選2者)，CCP接受後，TR將自動變更交易對
+手為CCP，金融機構毋須再報EVENT改交易對手為CCP。
+◆ 交易如已透過其他提交平台傳輸CCP (IRS第43欄選4者，或
+NDF第24欄選4者)：
+ 金融機構如已向期交所申請「由期交所提供交易資訊予
+TR」者，不得再報EVENT改交易對手為CCP。
+ 金融機構如未向期交所申請「由期交所提供交易資訊予
+TR」者，須再申報EVENT改交易對手為CCP。
+IRS & NDF適用
+
+--- page 47 ---
+
+14
+Q5. 雙方欲「申報TR後傳輸CCP」，
+雙方可否於不同天申報TR/放行CCP?
+Ans：
+可以，惟TR系統會在雙方交易比對成功，且雙方均(設定自動
+放行或手動放行)CCP後，TR系統才會將此筆交易資訊傳輸至
+期交所CCP。
+◆ 先申報TR/放行CCP的一方須等待或通知交易對手辦理
+◆ 先申報TR/放行CCP的一方隔天無須再次申報或放行
+IRS & NDF適用
+
+--- page 48 ---
+
+15
+Q6. 已手動或自動放行CCP，為何
+「CCP結算狀態」欄位一直沒顯示接受?
+Ans：
+1. 請先確認傳輸CCP畫面的「傳輸狀態」欄位，如顯示「待傳
+輸」，表示交易對手尚未放行，請通知交易對手辦理。
+2. 如屬Backloading交易，提交CCP當日，CCP不會立即回覆
+接受，請於次一營業日再行確認。
+IRS & NDF適用
+
+
+--- page 49 ---
+
+16
+Q7. 週六補班日可否申報TR及放行CCP?
+Ans：
+可以，金融機構可於週六補班日於TR系統申報交易及放行
+CCP；惟因期交所週六補班日不受理交易提交，故交易將於次
+一營業日(自動)傳輸至期交所CCP，金融機構無須再次點選放
+行CCP。
+IRS & NDF適用
+
+--- page 50 ---
+
+17
+Q8. 金融機構以結算會員或客戶身分
+參與CCP，在TR申報作業上有何不同?
+Ans：
+金融機構(交易人)不論係以結算會員或客戶身分參與CCP，均
+係由金融機構(交易人)於TR系統辦理交易申報、成交確認及傳
+輸放行CCP作業。
+◆ 差異僅在「結算會員」欄位申報值
+◆ 一般結算會員(非該筆交易之交易人時)毋須在TR系統作業
+IRS & NDF適用
+
+--- page 51 ---
+
+18
+Q9. 交易透過TR傳輸CCP後，如被
+CCP拒絕，應如何處理?
+Ans：
+1. 如因「保證金不足」被拒絕：
+不足的一方補足保證金後，再通知交易對手，一同於「傳輸
+CCP」頁面重新放行即可(不須修改或刪除交易資料)。
+2. 如因「結算會員」或「結算帳戶ID」填錯被拒絕：
+填錯的一方逕於交易申報畫面(IRS或FXD)修改「結算會員」
+或「結算帳戶ID」欄位值後，再通知交易對手，一同於「傳
+輸CCP」頁面重新放行。
+3. 如因「交易條件」有誤被拒絕：
+雙方須一同刪除原交易(須比對)，再重新申報交易資料(須比
+對)及傳輸CCP。
+IRS & NDF適用
+
+--- page 52 ---
+
+19
+Q10. 如何透過TR辦理歷史交易傳輸CCP
+(Backloading)? (1/3)
+Ans：
+步驟1. 修改歷史交易，補填CCP相關欄位資訊：
+◆ 方式(1)單筆於畫面修改：
+於TR IRS申報畫面點選「查詢」>「非當日比對成功/免比對」，
+設定查詢條件(例如篩選某交易對手)，選擇交易後點選「修改」，
+單筆修正資料後「申報」。
+◆ 方式(2)整批匯入修改：
+製作IRS匯入檔(格式依現行IRS申報格式填妥全部欄位，名目本
+金金額須填目前餘額)，於TR IRS申報畫面「匯入檔案」>「匯入
+修改」後「申報」。
+IRS & NDF適用，以IRS為例
+
+--- page 53 ---
+
+20
+Q10. 如何透過TR辦理歷史交易傳輸CCP
+(Backloading)? (2/3)
+方式(1)
+單筆於畫面修改
+方式(2)
+整批匯入修改
+IRS & NDF適用，以IRS為例
+
+--- page 54 ---
+
+21
+Q10. 如何透過TR辦理歷史交易傳輸CCP
+(Backloading)? (3/3)
+Ans：
+步驟2. 申報後資料會暫存在「修改未成功(暫存資料)」，待與交
+易對手重新比對。
+步驟3. 系統重新比對交易雙方修改資料一致(比對成功)後，(視43
+欄選1或2)，傳送至「成交確認」或「IRS傳輸CCP」畫面。
+IRS & NDF適用，以IRS為例
+
+--- page 55 ---
+
+22
+Q11. 歷史交易傳輸CCP(Backloading)時，
+「畸零天期位置」等欄位應如何填報?
+Ans：
+請依原始(完整)契約期間及條件判斷填報。
+◆ 例如：交易日2023/02/13，生效日2023/02/15，到期日
+2026/03/15，原始(完整)契約期間有前端畸零1個月。
+今日2025/03/26欲提交CCP(Backloading)，「畸零天
+期位置」應填1(Short Initial)，並應填報「Initial
+Stub Rate」或「Stub Index Tenor 1 + Stub
+Index Tenor 2」資訊。
+IRS適用
+
+--- page 56 ---
+
+23
+Q12. Swaption 履約後產生之 IRS，
+應如何申報?
+Ans：
+自應集中結算實施日起，履約後之IRS(不論幣別)如符合陽春型
+IRS定義，請申報於IRS；履約後之IRS (不論幣別)如不符合陽
+春型IRS定義，請申報於IRS2。
+◆ 陽春型IRS定義請參考TR IRS2格式說明六。
+◆ 應集中結算實施日前，雙方可自行議定申報於IRS或IRS2；
+如該交易欲透過TR傳輸CCP，請申報於IRS。
+IRS適用
+
+--- page 57 ---
+
+24
+Q13.「TR測試系統」何時開放測試?
+Ans：
+TR測試系統目前持續開放供金融機構測試使用。
+1. 開放時間：每營業日9:00至17:00 (傳輸CCP至16:00)
+2. 測試網址：https://trtest.tpex.org.tw
+3. 瀏覽器：Microsoft Edge 或 Google Chrome
+4. 測試時須備妥工商憑證或證期共用憑證IC卡(擇一)
+5. 登入帳密：帳號一(帳號：tr001、密碼：tr001abc)
+帳號二(帳號：tr002、密碼：tr002abc)
+帳號三(帳號：tr003、密碼：tr003abc)
+
+--- page 58 ---
+
+25
+Ans：
+可於「櫃買市場業務宣導網站」https://dsp.tpex.org.tw/ 下載：
+1. 法規及公告：
+路徑：櫃買市場業務宣導網站首頁 > 證券商/金融機構/投信
+專區 > 衍生性商品交易資訊儲存庫專區 > 法令及相關公告
+2. TR申報格式、附表、常見問題集、宣導說明會投影片：
+路徑：櫃買市場業務宣導網站首頁 > 證券商/金融機構/
+投信專區 > 衍生性商品交易資訊儲存庫專區 > 文件下載
+Q14. TR格式、成交確認及傳輸CCP等
+相關資料如何取得? (1/2)
+
+
+--- page 59 ---
+
+26
+Q14. TR格式、成交確認及傳輸CCP等
+相關資料如何取得? (2/2)
+有關於TR系統辦理成交確認及傳輸CCP之詳細操作說明，請參考
+本中心111年2月「店頭衍生性金融商品成交確認及傳送CCP系統
+操作說明會」簡報內容。
+路徑：櫃買市場業務宣導網站首頁 > 證券商/金融機構/投信專區
+> 衍生性商品交易資訊儲存庫專區 > 文件下載
+
+--- page 60 ---
+
+27
+三、IRS交易新服務
+
+--- page 61 ---
+
+28
+緣由
+➢ 配合主管機關降低我國店頭衍生性金融商品市場
+整體曝險金額及交易對手違約風險之政策
+◆ 依金融監督管理委員會 114年3月18日金管證
+期字第1140380894號公告，新臺幣利率交換
+契約為應集中結算適用商品 ，自114年7月1日
+生效。
+◆ 本中心強化對市場之服務 ，提升金融機構作業
+效率、降低成本，促進交易提交集中結算之即
+時性。
+
+--- page 62 ---
+
+29
+櫃買中心衍生性商品交易系統(TADS)
+提供IRS交易新服務 (1/2)
+交易雙方於
+TADS系統
+報價&點選
+成交IRS交易
+ 交易即時傳送至CCP
+期交所CCP
+櫃買中心TR系統
+ (CCP接受後)
+交易資料 & 預設資料
+將同步傳送至TR系統
+待申報專區
+
+--- page 63 ---
+
+30
+櫃買中心衍生性商品交易系統(TADS)
+提供IRS交易新服務 (2/2)
+傳送CCP資料預設
+◆ 預設靜態資料
+✓ 結算會員
+✓ 結算帳戶ID
+CCP結果確認
+◆ 即時查詢T日及
+T+1日交易資訊
+及傳送CCP狀態
+◆ (CCP拒絕時)
+重送CCP功能
+傳送TR資料預設
+◆ 預設靜態資料
+✓ 交易商類別
+✓ 交易發生單位
+✓ 交易動機
+✓ 交易對手承作目的
+➢ TADS新功能/畫面：
+◆ 如需調整，可至TR系
+統待申報專區調整後
+申報TR。
+
+--- page 64 ---
+
+31
+感謝聆聽 • 敬請指教
+(TR業務) 李小姐
+Tel: 02-2366-5966
+Email: Kellie@tpex.org.tw
+櫃買中心 債券部 聯絡窗口
+(TADS業務) 謝小姐
+Tel: 02-2366-6147
+Email: louise@tpex.org.tw
+
+--- page 65 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset
+MarkitWire 店頭衍生性商品集中結算方案
+新臺幣利率交換契約
+Rates
+
+--- page 66 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset
+本次座會要點
+1 店頭衍生性商品集中結算方案 - MarkitWire
+2 新臺幣利率交換契約集中結算作業流程
+3 交易作業類型
+4 OSTTRA MarkitWire API
+5 上綫流程
+
+--- page 67 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+Solving for our clients in three core business areas
+Rates | FX | Credit | Repo | Equities | ETD | Bonds
+✔ 快速簡易連接您的交易對手，
+簡化作業流程 ✔ 優化資金分配，減少組合曝險✔ 運用共享分析工具來簡化對賬
+和管理保證金。
+交易後處理
+Post-Trade Processing
+交易生命周期服務
+Trade Lifecycle Services
+優化
+Optimisation
+
+
+--- page 68 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+OSTTRA Interest-Rate Swaps
+對帳
+透過我們逾2,000
+個場外交易對手
+網路，進行交易
+後組合對帳
+衍生性產品估值
+調整計算
+ 預測市場及交
+易對手曝險、
+您的淨額結算
+組合、衍生性
+產品估值調整
+和敏感度。
+壓縮
+減少名目總額曝險和交易數量，以降低
+操作成本和風險
+重新平衡交易對手
+重新平衡交易對手的曝險，以釋出資金，並降
+低交易對手信用風險標準化方法（SA-CCR）及
+初始保證金模型（IMM）相關資金成本
+減輕基差風險
+降低交易投資組合中的定價
+風險及執行風險
+交易生命周期服務
+優化
+抵押品結算
+透過SWIFT向託
+管機構或三方指
+示抵押品轉移
+保證金自動化
+審查保證金計算，
+更輕鬆地找出和交
+易對手的爭議根源
+初始保證金分析
+評估場外衍生品. 根
+據Schedule及
+SIMMTM等方法,計算
+及分析初始保證金
+保證金服務
+集中結算和申報
+確認
+同意交易資訊，以促進
+即時且準確的交易訂單
+
+該已確認交易的資訊和
+其相關周期事件會應用
+在其他系統
+分配
+透過我們的全球網路管理您
+的全套交易分配流程
+與您的所有中央對手方
+（CCP）建立清算連結並獲
+得交易透明度
+清算 申報
+自動化所有主要司法管轄區
+的交易報告
+交易後處理
+生命週期
+管理您的交易生命週期事件，包
+括更規、終止和企業活動
+現金流量確認
+針對所有資產類別及交易對手匹配
+並確認您的現金流量
+交易執行
+分析
+審查交易前保
+證金並進行風
+險分析
+信用處理
+數位化管理信用文
+件，並自動進行交
+易前限額檢查
+交易前處理
+4
+現金流管理
+跨資產類別和交
+易對手進行現金
+流的匹配、確認
+和淨額結算。
+結算協調
+使用外匯付款對付款（FX PvP）減少結
+算風險。透過SWIFT連接自動化擔保品
+調動和現金流。
+$ vs £
+
+--- page 69 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+店頭衍生性商品集中結算方案
+新臺幣利率交換契約
+TWD Interest Rate Swap
+新臺幣無本金交割遠期外匯
+契約
+TWD FX Non-Deliverable
+Forward
+新臺幣利率交換契約
+TWD Interest Rate Swap
+和
+新臺幣無本金交割遠期外匯契約
+TWD FX Non-Deliverable Forward
+OSTTRA MarkitWire 和
+CCP Sync (Rates) OSTTRA TradeServ OSTTRA
+Trade Manager
+
+--- page 70 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+OSTTRA - MarkitWire 系統簡介
+平台操作類型 線上／網路平台
+主要功能  簡化並加速交易確認和傳送至中央清算
+ 合規性 符合法規要求（如ISDA），可靠且穩定
+擴展性 具備靈活的擴展性，能支援多元化市場需求：產
+品，作業流程，結算所等。
+全球連結 已與全球主要對手方及集中結算機構接軌
+核心優勢 提供一站式交易後處理解決方案
+客戶效益 節省時間、降低風險、提升操作效率
+1,700+家
+金融機構
+22年
+運營經驗
+13家
+集中結算所
+處理超過 90%
+全球交易量
+
+
+--- page 71 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+MarkitWire Rates
+甲方
+（Party A)
+乙方
+（Party B)
+集中結算作業流程 （經由經紀商 / brokered deal）
+集中結算所
+(Clearing
+House)
+CCP Sync
+經紀商
+(Broker)
+提交新交易
+New Brokered Deal
+新交易通知
+(Incoming Brokered Deal)
+新交易通知
+(Incoming Brokered Deal)
+接受，確認
+該及放行新
+交易
+(Accept，
+Affirm &
+Release) 集中結算申請
+(Clearing Request)
+結算代理商
+(Clearing
+Broker)
+代
+理
+結
+算
+申
+請
+接
+受
+部位互抵通知
+部位轉移通知
+同步更新
+結算狀態更新
+接受，確認該
+及放行新交
+易
+(Accept，
+Affirm &
+Release)
+注：
+1. 需先設置經紀商與甲方和乙方之間Trading Permission
+2. 需先設置甲方和乙方之間的Clearing Permission；需先設置乙方（假設是非會員）和結算代理商的clearing permission
+3. 需先開通CCP Sync
+1 2
+3
+1.) 經紀商可通過MarkitWire提交交易給甲
+方和乙方來進行確認交易。
+4.) 若結算所進行 post-cleared-event，業
+者可以採用 CCP Sync 自動更新
+MarkitWire 交易資訊。
+3.) 若該交易填寫了集中結算資料
+，MarkitWire會立即向結算所申請集中結算。
+若無填寫，該交易仍是雙邊狀態。
+2.) 甲方和乙方可接受，確認和放行該交
+易。
+
+--- page 72 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+交易作業類型
+注： 以上是常规問到的作業類型，欲瞭解詳情，請參考我們的用戶指南或聯繫您的客戶關係管理代表。
+MW平臺 > 右上角問號鍵 > MarkitWire Help
+Documentation Portal:
+MarkitWire Trader User Guide.pdf
+MarkitWire End User User Guide.pdf
+新交易結算申請 (并行確認和結算申請） 會員集中結算 (Direct
+Clearing)
+代客集中結算 (Client
+Clearing)a b
+交易修改 - 單方 (Unilateral Amendment）
+和雙邊 (Bilateral Amendment）
+雙邊交易修改
+(Bilateral Trade Amendment)
+雙邊交易結算申請
+Bilateral Trade Clearing
+Request
+a b
+交易取消 (Withdrawn & Cancellation) 雙邊交易 - 包括非成功結算交易a
+交易變更 (Trade Novation) 雙邊交易變更 （丙方接替甲方來和乙方維持雙邊交易；包括 Single
+Sided）a
+同步結算後結果 （CCP Sync) 部位互抵
+(Position Netting)
+部位轉移
+(Portfolio transfer)a b
+02
+03
+04
+05
+01
+
+--- page 73 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+Dealer API
+(雙向)
+DealSink API
+(單向)
+業者 MarkitWire業者
+交易 / 風險
+管理系統
+業者 MarkitWire業者
+交易 / 風險
+管理系統
+Dealer API 支援雙向信息流。
+業者可以從自己的系統以API形式鏈到
+MarkitWire來提交交易并實時截取交易更新通
+知和反饋。
+信息格式是 SWML。
+DealSink API 支援單向信息流。
+業者需可以通過網頁端（GUI）來提交交易。
+後續的交易更新通知和反饋會以API形式傳
+輸回給甲方的系統。
+信息格式是 SWML。
+MarkitWire 系統串接
+STP
+(單向)
+業者 MarkitWire業者
+交易 / 風險
+管理系統
+STP
+STP支援單向信息流。
+甲方需通過網頁端（GUI）來提交交易。後續
+的交易更新通知和反饋會以STP形式傳輸
+回給甲方的系統。
+STP可以把 MarkitWire 的 SWML 格式轉
+去甲方指定的格式如 FIX， CSV等后再傳
+輸回給甲方的系統。
+注： 欲瞭解詳情，請參考我們的 API 指南或聯繫您的客戶關係管理代表。
+Documentation Portal
+MarkitWire API Dealer Cookbook
+MarkitWire API DealSink Cookbook
+MarkitWire可與業者的系統進行串接。這有助於業者的前中後臺的日常運營且擴大業務規模，持續營運計劃等。
+
+--- page 74 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+如有任何疑問，請參考自助資
+料頁面或聯繫客服：
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+確保貴公司的 MarkitWire 系統管理者
+（MarkitWire Admin 和 DMS Admin）已
+被登記在我司系統，并確保時常更新。
+確保貴公司和經紀商，交易對手，中央結
+算所和結算代理商相關的 permission 已
+設置好。
+確保貴公司的 MarkitWire 用戶熟悉如何操作
+MarkitWire界面，MarkitWire API，在
+MarkitWire設置的Internal Rule 和 Data
+Management System。
+確保貴公司的 MarkitWire 用戶的 IP
+Address 已被白名單和可以登錄到
+MarkitWire。
+MarkitWire 使用注意事項
+
+--- page 75 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+MarkitWire 和 DMS 鏈接
+UAT：用戶可以登錄 MarkitWire 和 DMS 的測試環境進行交易或管理測試。
+https://mw.uat.markit.com/
+https://uat-dms.markitserv.com/#/login
+Production:
+https://mw.markit.com/
+https://dms.markitserv.com/#/login
+MarkitWire Status Page: 用戶可以通過此網頁跟進 MarkitWire 和 DMS的系統狀態
+https://status.markit.com/
+如有任何疑問，請參考自助資
+料頁面或聯繫客服：
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+
+
+--- page 76 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+MarkitWire 交易和結算流程常見錯誤
+Broker 無法提交至 MarkitWire
+1.) 沒有設置 Broker 和 Trading Parties 之間的 Trading Permission
+Trading Parties 無法在 MarkitWire 進行交易確認和結算
+1.) 沒有設置 Trading Parties 之間的 Trading Permission
+2.) 沒有設置 Trading Parties 之間的 Clearing Permission
+3.) 交易資料不符合結算契約規格
+Clearing House 拒絕結算
+1.) 保證金不足
+2.) 交易資料不符合結算契約規格
+如有任何疑問，請參考自助資
+料頁面或聯繫客服：
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+
+
+--- page 77 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+結算重新提交方式
+1.) Trade Clearing Resubmission - 重新提交，無需修改；單方面提出。
+2.) Unilateral Amendment - 重新提交，無需修改；單方面提出。
+3.) Bilateral Amendment - 需修改交易才能重新提交；雙邊同意。
+注明：因每筆交易的重新提交原因有別於其他交易的可能性，如有不解的地
+方如需協助，請聯繫客服。
+如有任何疑問，請參考自助資
+料頁面或聯繫客服：
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+
+
+--- page 78 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+結算重新提交方式
+1.）Trade Clearing Resubmission
+如果無需修改交易資料來重新提
+交結算申請，可參考此方式。
+如有任何疑問，請參考自助資料
+頁面或聯繫客服：
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+
+
+--- page 79 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+結算重新提交方式
+2.）Unilateral Amendment
+如果無需修改交易資料來重新提
+交結算申請，可參考此方式。
+如有任何疑問，請參考自助資
+料頁面或聯繫客服：
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+
+
+--- page 80 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+結算重新提交方式
+3.） Bilateral Amendment
+如果需要修改交易資料來重新提
+交結算申請，可參考此方式。
+如有任何疑問，請參考自助資料頁面
+或聯繫客服：
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+
+
+--- page 81 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+如有任何疑問，請參考自助資
+料頁面或聯繫客服：
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+自助資料
+1. MarkitWire 用戶指引手冊
+2. OSTTRA 電子資料庫
+3. 加急處理聯繫方式
+4. Data Management System (DMS)
+
+
+--- page 82 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+獲取方式
+自助資料
+MarkitWire 用戶指引手冊
+1. 登錄 MarkitWire 頁面
+2. 按右上角的問號鍵
+3. 選 MarkitWire Help
+4. 選對應的用戶指引
+
+--- page 83 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+獲取方式
+1. 聯繫客戶獲取登錄賬戶和有
+關權限
+2. 提供您的 MarkitWire 用戶賬
+號以便建立電子資料庫賬號
+自助資料
+OSTTRA 電子資料庫 -  https://customer.selfservice.osttra.com/selfservice/s/login/
+
+
+--- page 84 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+獲取方式
+1. 登錄
+https://customer.selfservice.osttra.com/s
+elfservice/s/login
+2. 搜索對應的 MarkitWire 用戶指引
+自助資料
+MarkitWire 用戶指引手冊
+
+
+--- page 85 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+獲取方式
+1. 登錄
+https://customer.selfservice.osttra.co
+m/selfservice/s/login
+2. 選擇 OSTTRA Client Services
+Escalation Matrix
+自助資料
+加急處理聯繫方式 -
+https://customer.selfservice.osttra.com/selfservice/s/article/OSTTRA-Client-Services-Escalation-Matrix
+
+
+--- page 86 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+獲取方式
+1. 聯繫貴公司現任的 DMS Admin 來
+建立新任DMS Admin 賬號，或
+2. 聯繫客服并提供現任 DMS Admin
+的批准來建立新任 DMS Admin
+DMS 是一個自助平臺以便管理者自行控
+制現任用戶和MarkitWire及對手方的互
+動。用戶可通過此平臺快速建立用戶賬號
+，交易和結算關係等其他管理事宜。
+自助資料
+Data Management System (DMS) - https://dms.markitserv.com/
+DMS 用戶指引手冊在 “Documentation”
+
+
+--- page 87 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+上綫流程
+注冊
+Registration
+上綫準備
+Implementation
+培訓 / 測試
+Training/Testing
+投產 / 真實環境設置
+Production Setup
+上綫
+Go-Live
+第一階段 第二階段 第三階段 第四階段 第五階段
+簽署MarkitServ
+用戶協議
+啟動會議 進行MarkitWire培訓
+設置真實環境
+上綫前檢查
+注冊和開通
+Documentation賬號
+討論MarkitWire  功能和
+產品
+進行測試 確保安全連接 上綫通告
+下載和填寫 Data
+Gathering Sheet
+簽核Data Gathering
+Sheet
+用戶確認登錄 / 鏈接成
+功
+建立 Trading Permission
+和 Clearing Permission
+
+--- page 88 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+ The home of MarkitServ, Traiana, TriOptima & Reset
+謝謝您的時間
+問題環節
+
+--- page 89 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+如果有任何疑問，請參考以下聯繫方式：
+銷售和客戶管理 客户成功管理 客服
+亞太區代表：
+Clint Mak (麥嘉業）
+clint.mak@osttra.com　
++ 6964 3089
+團隊電郵：
+apacsales@osttra.com
+globalsales@osttra.com
+客服電郵
+markitwire-support@osttra.com
+客服熱綫
+Asia: +65 6922 4302
+Japan: +81 3 6262 1885
+UK/Europe: +44 (0)84 4994 7378
+US/Canada: +1 877 765 8737
+亞太區代表：
+GuoXin Li (李国昕)　
+guoxin.li@osttra.com
++81 03-6682-5792
+團隊電郵：
+customersucess@osttra.com
+
+
+--- page 90 ---
+
+The home of MarkitServ, Traiana, TriOptima & Reset© 2024 Osttra Group. All rights reserved.
+ The home of MarkitServ, Traiana, TriOptima & Reset
+The information in this presentation is confidential.  Any unauthorised use or distribution, without the express permission of
+OSTTRA Group Ltd or any of its subsidiaries and affiliates ("OSTTRA")  is prohibited. All logos and trademarks contained on
+this presentation are and remain the property of their respective owners. OSTTRA makes no warranty, express or implied, as
+to the accuracy, timeliness or completeness of the information, or as to the results to be attained by you or others from its use
+and shall not be in any way liable to any recipient for any inaccuracies or omissions. You hereby acknowledge that you have
+not relied upon any warranty, guaranty or representation made by OSTTRA. The information herein is not, and should not be
+construed as, an offer or solicitation to sell or buy any product, investment, security or any other financial instrument or to
+participate in any particular trading strategy.  Without limiting the foregoing, OSTTRA shall have no liability whatsoever to any
+recipient, whether in contract, in tort (including negligence, under warranty, under statute or otherwise, in respect of any loss
+or damage suffered by any recipient as a result of or in connection with any information provided, or any course of action
+determined, by it or any third party, whether or not based on any information provided. Your sole remedy for dissatisfaction
+with the information herein is to stop using it and this limitation of relief is a part of the bargain between the parties. You agree
+to indemnify, defend and hold harmless OSTTRA from and against any claim, action or demand, including, without limitation,
+reasonable legal fees, made by any third party against OSTTRA due to or arising out of your use of the information.
+TriOptima AB operates the following services: triResolve, triReduce, triBalance, triCalculate and RESET. TriOptima AB is
+regulated by the Swedish Financial Supervisory Authority for the reception and transmission of orders in relation to one or
+more financial instruments and for the execution of orders on behalf of clients.  TriOptima AB is registered with the U.S.
+National Futures Association as an introducing broker. TriOptima AB (UK Branch) is regulated by the Financial Conduct
+Authority for arranging deals in investments and dealing in investments as agent. TriOptima AB (Singapore Branch) is
+registered with the Monetary Authority of Singapore as an exempt OTC derivatives broker.
+TriOptima materials are directed to Eligible Counterparties and Professional Clients only and are not intended for
+Non-Professional Clients (as defined in the Swedish Securities Market Law (lag (2007:528) om värdepappersmarknaden)) or
+equivalent in a relevant jurisdiction.
+MarkitSERV Limited is regulated by the UK’s Financial Conduct Authority for making arrangements with a view to Trades in
+investments.
+Copyright © 2023 Osttra Group Ltd. All rights reserved.

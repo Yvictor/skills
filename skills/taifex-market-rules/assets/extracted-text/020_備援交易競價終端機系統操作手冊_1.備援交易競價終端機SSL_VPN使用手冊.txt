@@ -1,0 +1,59 @@
+# 備援交易競價終端機系統操作手冊 — 1.備援交易競價終端機SSL VPN使用手冊
+
+- 交易所: TAIFEX
+- 分類: technical
+- 更新日期: 2023-12-21
+- 來源頁: https://www.taifex.com.tw/cht/8/techDocsDetails?idx=20
+- 原始 URL: https://www.taifex.com.tw/file/taifex/CHINESE/11/TechDocs/20/1.備援交易競價終端機SSL VPN使用手冊.pdf
+- 來源檔案: assets/source-files/020_technical_備援交易競價終端機系統操作手冊_1.備援交易競價終端機SSL_VPN使用手冊.pdf
+- SHA256: d634d0f23e0241a815f88a090a97685be3ed63c71a09eed78c9bcba922f54023
+- 抽取方式: pypdf
+
+---
+
+--- page 1 ---
+
+臺灣期貨交易所備援交易競價終端機 SSL VPN 連線網址：
+https://sslvpn.taifex.com.tw
+於瀏覽器中輸入 https://sslvpn.taifex.com.tw 登入頁面如下圖：
+
+輸入「帳號」與「密碼」後按「登入」按鈕。
+完成登入後進入首頁如下圖：
+
+第一次啟動，會搜尋應用程式，請點擊「下載」安裝插件。
+
+
+--- page 2 ---
+
+
+--- page 3 ---
+
+請執行下載好的「PulseSecureAppLauncher.msi」，以安裝插件。
+
+看到以下畫面，表示安裝成功。
+
+完成後，點擊「此處」返回上一頁。
+
+
+--- page 4 ---
+
+點擊「開啟 Pulse Secure Application Launcher」
+
+點擊「是」允許下載/安裝。
+
+
+於終端機登入畫面輸入「使用者名稱」與「密碼」後按「確定」按鈕
+
+
+--- page 5 ---
+
+登入終端機後桌面如下圖：
+
+
+點選「日盤備援輸單 Regular」資料夾，選取「StartBkOrd_Regular」檔案；
+或「夜盤備援輸單 AfterHours」資料夾，選取「StartBkOrd_AfterHour」檔案。
+
+
+--- page 6 ---
+
+進入備援交易競價終端機系統，畫面如下圖：
