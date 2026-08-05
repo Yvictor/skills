@@ -7,7 +7,7 @@ description: Route, scope, and compare Taiwan market-rule questions across TWSE 
 
 Route every question to its owning market before interpreting terminology. Do not duplicate the exchange-specific corpora in this skill.
 
-Read `references/routing-matrix.md` for ambiguous terms and multi-market comparisons.
+Read `references/routing-matrix.md` for ambiguous terms, checked-in corpus routes, and multi-market comparisons. Use `references/cross-market-system-map.md` when the question crosses security order/settlement and derivatives position/margin/clearing models.
 
 ## Routing workflow
 
@@ -31,3 +31,11 @@ Read `references/routing-matrix.md` for ambiguous terms and multi-market compari
 ## Cross-market output
 
 Use a compact comparison table when two or more venues are involved. Include at least: venue, product/system, controlling source, terminology difference, and engineering consequence.
+
+## Maintenance
+
+After refreshing any child corpus, update snapshot counts and run:
+
+```bash
+uv run python scripts/audit_router.py
+```
