@@ -1,0 +1,34 @@
+# N01(BN1)-興櫃股票基本資料檔(20151019).doc
+
+- 交易所: TPEx
+- 分類: regular-stock
+- 更新日期: 104.08.06
+- 來源頁: https://dsp.tpex.org.tw/web/system/mainboard.php
+- 原始 URL: https://dsp.tpex.org.tw/storage/regular_system/N01(BN1)-興櫃股票基本資料檔(20151019).doc
+- 來源檔案: assets/source-files/033_regular-stock_N01_BN1_-興櫃股票基本資料檔_20151019.doc
+- SHA256: e8de158bdae3d4f2cb84359f576fa05e396d19caf3006d85d89bc5fe0204fabb
+- 抽取方式: textutil
+
+---
+
+中華民國證券櫃檯買賣中心
+系統名稱 :興櫃系統                                           頁次 :___-  1
+檔案名稱 :                                 中文名稱 : 興櫃股票基本資料檔(N01)
+檔案結構 :USF  檔案長度 :  22              TPEx -- N01 -> \TSEV -- BN1 -> 證券商
+階層碼/ 項目名稱
+屬性
+位置-長度
+項目說明
+備註
+02 B02-STOCK-NO
+X(06)
+   1-   6
+興櫃股票代號
+
+02 B02-STOCK-NAME
+X(16)
+   7-  16
+興櫃股票簡稱
+
+
+備註：

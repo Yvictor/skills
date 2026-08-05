@@ -361,7 +361,7 @@
   },
   {
     "category": "regular-stock",
-    "title": "鏈結頁面名稱",
+    "title": "T47授信機構所需停止過戶等資訊彙總表使用同意書",
     "updated": "96.11.27",
     "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
     "download_url": "https://dsp.tpex.org.tw/storage/regular_system/T47授信機構所需停止過戶等資訊彙總表使用同意書.doc",
@@ -371,7 +371,7 @@
   },
   {
     "category": "regular-stock",
-    "title": "鏈結頁面名稱",
+    "title": "OTC鉅額交割清單資料檔(T日交割)C53-960417",
     "updated": "96.04.17",
     "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
     "download_url": "https://dsp.tpex.org.tw/storage/regular_system/OTC鉅額交割清單資料檔(T日交割)C53-960417.doc",
@@ -441,7 +441,7 @@
   },
   {
     "category": "regular-stock",
-    "title": "鏈結頁面名稱",
+    "title": "OTC遲延交割,綜合交易帳戶,券商電子式下單錯誤訊息代碼-960417",
     "updated": "96.04.17",
     "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
     "download_url": "https://dsp.tpex.org.tw/storage/regular_system/OTC遲延交割,綜合交易帳戶,券商電子式下單錯誤訊息代碼-960417.doc",
@@ -451,7 +451,7 @@
   },
   {
     "category": "regular-stock",
-    "title": "鏈結頁面名稱",
+    "title": "OTC當日全量備援電腦作業說明v11",
     "updated": "91.10.01",
     "source_page": "https://dsp.tpex.org.tw/web/system/mainboard.php",
     "download_url": "https://dsp.tpex.org.tw/storage/regular_system/OTC當日全量備援電腦作業說明v11.doc",
@@ -821,7 +821,7 @@
   },
   {
     "category": "trade-repository",
-    "title": "ZIP",
+    "title": "UserGuide",
     "updated": "",
     "source_page": "https://dsp.tpex.org.tw/web/system/tr.php",
     "download_url": "https://www.tpex.org.tw/storage/derivatives_system/UserGuide.zip",

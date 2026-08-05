@@ -1,0 +1,83 @@
+# T32_外幣計價暨非千股有價證券資料檔.docx
+
+- 交易所: TPEx
+- 分類: regular-stock
+- 更新日期: 109.07.21
+- 來源頁: https://dsp.tpex.org.tw/web/system/mainboard.php
+- 原始 URL: https://dsp.tpex.org.tw/storage/regular_system/T32_外幣計價暨非千股有價證券資料檔.docx
+- 來源檔案: assets/source-files/026_regular-stock_T32_外幣計價暨非千股有價證券資料檔.docx
+- SHA256: 596f6caf784d32d3bdbe1cd3beb8d201de02da364cf4c5a7d795d0d422d36a7d
+- 抽取方式: textutil
+
+---
+
+22.檔案名稱︰外幣計價暨非千股(受益權單位)交易單位有價證券資料檔
+檔案長度︰				50        				檔案代號︰T32
+
+階層碼/項目名稱
+屬性
+位置-長度
+項目說明
+備註
+01 STOCK-NO
+X(6)
+ 1 -  6
+股票代號
+
+01 TRADE-UNIT
+9(5)
+ 7 -  5
+每一交易單位所含股數
+
+01 TRADE-CURRENCY
+X(3)
+12 -  3
+交易幣別代號碼
+
+01 CURRENCY-NAME
+X(12)
+15 - 12
+幣別名稱
+
+01 STOCK-TYPE
+X(1)
+27 -  1
+證券類別註記
+註3
+01 FILLER
+X(36)
+15 - 36
+空白
+
+說明︰
+註1.本檔案包含外幣計價暨非千股(受益權單位)交易單位有價證券
+註2.除外幣計價證券外之其它非千股(受益權單位)交易單位有價證券僅填入「股票代號」、「每一交易單位所含股數」，「交易幣別代碼」欄位為空白。
+
+幣別對應表如下：
+幣別代碼
+CNY
+JPY
+KRW
+USD
+CAD
+GBP
+EUR
+SEK
+AUD
+幣別中文
+人民幣
+日圓
+韓圜
+美元
+加拿大幣
+英鎊
+歐元
+瑞典克朗
+澳幣
+
+幣別代碼
+HKD
+SGD
+幣別中文
+港幣
+新加坡幣

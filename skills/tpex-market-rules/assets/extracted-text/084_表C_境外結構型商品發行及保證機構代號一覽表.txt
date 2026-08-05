@@ -1,0 +1,493 @@
+# (表C)境外結構型商品發行及保證機構代號一覽表
+
+- 交易所: TPEx
+- 分類: trade-repository
+- 更新日期: 2026-06-25
+- 來源頁: https://dsp.tpex.org.tw/web/system/tr.php
+- 原始 URL: https://dsp.tpex.org.tw/storage/derivatives_trading/表C.ods?t=20260625
+- 來源檔案: assets/source-files/084_trade-repository_表C_境外結構型商品發行及保證機構代號一覽表.ods
+- SHA256: 09b9580084f5c8e0008ea762f94f1f50d2ea2f56d5384b00a8d8d7995090e790
+- 抽取方式: odfpy
+
+---
+
+【表C】境外結構型商品發行及保證機構代號一覽表 115.06
+代號
+英文名稱
+簡稱
+E000001
+Abbey National Plc
+E000002
+Abbey National Treasury
+E000003
+Abbey National Treasury Service Plc
+E000004
+ABN AMRO Asset Management Ltd.
+E000005
+ABN AMRO Bank N.V.
+E000006
+ABN AMRO Bank N.V. (London Branch)
+E000007
+ABN AMRO Bank N.V. (New York Branch)
+E000008
+ABN AMRO FX Note II Ltd
+E000009
+ABN AMRO FX Note (Series 3) Ltd
+E000010
+ABN AMRO Holding NV
+E000011
+ABSolute II Synthetic CDO Ltd
+E000012
+ABSolute VI Ltd
+E000013
+AIG Financial Products Matched Funding
+E000014
+Alexandria Capital Plc
+E000015
+Allegro Investment Corp. S.A.
+E000016
+American Express Bank
+E000017
+American International Group Inc.
+E000018
+Andante
+E000019
+Aquamarine Finance Plc
+E000020
+Australia & New Zealand Bank
+E000021
+Bank of America
+E000022
+Bank of America, N.A. London Branch
+E000023
+Banque et Caisse d’Epargne de l’Etat
+E000024
+Banque Generale Du Luxembourg
+E000025
+Barclays Bank
+E000026
+Barclays Bank Plc
+E000027
+Bayerische Hypo-und Vereinsbank AG
+E000028
+Bear Stearns Co. Inc.
+E000029
+Bear Stearns Global Asset Holdings, Ltd.
+E000030
+Beryl Finance Ltd
+E000031
+Bnaq Caisse Epargne Etat（ BCEE）
+E000032
+BNP Paribas
+E000033
+BNP Paribas Issuance B.V.( formerly BNP Paribas Arbitrage Issuance B.V.)
+E000034
+BNP Paribas SA
+E000035
+Caisse des Dépôts et Consignation (CDC)
+E000036
+Calyon
+E000037
+Calyon Corporate and Investment Bank
+E000038
+Calyon Financial Products (Guernsey) Ltd
+E000039
+Calyon Paris
+E000040
+CDC IXIS（CDC Finance）
+E000041
+CIT Group Holdings
+E000042
+Citibank Global Markets Holdings Inc
+E000043
+Citibank International Plc
+E000044
+Citibank N.A.
+E000045
+Citigroup Global Markets Holdings Inc
+E000046
+Citigroup Global Markets Ltd
+E000047
+Citigroup Inc
+E000048
+Cloverie Plc
+E000049
+Commonwealth Bank of Australia
+E000050
+Credit Agricole Indosuez
+E000051
+Credit Agricole Indosuez Cheuvrux Securities Ltd
+E000052
+CCF（Credit Commercial de France）
+E000053
+Credit Lyonnais (CL)
+E000054
+Credit Lyonnais Bank
+E000055
+Credit Lyonnais Finance (Guernsey) Ltd
+E000056
+Credit Lyonnais Financial Products (Guernsey) Ltd.
+E000057
+Credit Suisse First Boston International
+E000058
+Credit Suisse First Boston International Holding AG
+E000059
+Credit Suisse First Boston Investment Products Asia Pacific Ltd
+E000060
+Credit Suisse First Boston USA
+E000061
+Credit Suisse First Boston, London Branch
+E000062
+Credit Suisse Group
+E000063
+Cross Staff Aquila (Series 2) Limited
+E000064
+Crown city limited
+E000065
+CSC International Consulting AB
+E000066
+DBS Bank
+E000067
+DBS Bank Ltd
+E000068
+DEPFA ACS Bank
+E000069
+Depfa Bank Plc
+E000070
+Deutsche Bank
+E000071
+Deutsche Bank A.G.
+E000072
+Deutsche Bank AG London Branch
+E000073
+Development Bank of Singapore
+E000074
+DEXIA Banque Internationale à Luxembourg, S.A
+E000075
+Dresdner Bank AG
+E000076
+Eksportfinans AS
+E000077
+Eksportfinans Norway
+E000078
+Fannie Mae
+E000079
+Federal Home Loan Bank
+E000080
+Fortis Bank
+E000081
+Freddie Mac
+E000082
+Goldman Sachs
+E000083
+Goldman Sachs Group, Inc.
+E000084
+Goldman Sachs International
+E000085
+Government National Mortgage
+E000086
+HBOS Plc
+E000087
+HBOS Treasury Service Plc.
+E000088
+Hongkong and Shanghai Banking Corporation Ltd
+E000089
+HSBC
+E000090
+HSBC Bank Plc
+E000091
+HSBC Bank USA
+E000092
+HSBC Holdings Plc
+E000093
+ING Bank
+E000094
+ING Bank N.V
+E000095
+IXIS Corporate & Investment Bank
+E000096
+J.P. Morgan & Co. Inc
+E000097
+J.P. Morgan Chase
+E000098
+J.P. Morgan Chase Bank
+E000099
+J.P. Morgan Chase Bank, N.A.
+E000100
+J.P. Morgan International Derivatives Ltd.
+E000101
+KBC Bank N.V.
+E000102
+KBC Financial Products International Ltd.
+E000103
+KBC IFIMA N.V.（KBC Internationale Financieringsmaatschappij NV）
+E000104
+KBC Investments Cayman Islands Limited
+E000105
+Landesbank Baden-Wuerttemberg
+E000106
+Lehman Brothers Holdings Plc
+E000107
+Lehman Brothers Inc
+E000108
+Lehman Brothers International Europe
+E000109
+Lehman Brothers Treasury Co B.V.
+E000110
+Lloyds TSB Bank Plc
+E000111
+Macquarie Bank Ltd, Sydney
+E000112
+Man AP Unison Series 1 Ltd
+E000113
+Man Global Strategies Diversifide Ltd
+E000114
+Man Investmants Ltd
+E000115
+Man Multi-Strategy Series 6 Ltd
+E000116
+Man RMF Multi-style Ltd
+E000117
+Merrill Lynch co. Inc.
+E000118
+Merrill Lynch Pierce Fenner & Smith Inc.
+E000119
+Merrill Lynch S.A.
+E000120
+Morgan St Dean Witter
+E000121
+Morgan Stanley
+E000122
+New Vision Investment Ltd
+E000123
+NIB Capital Bank N.V.
+E000124
+Nomura Singapore Ltd
+E000125
+Octagon
+E000126
+Old Mutual Plc
+E000127
+Prime Square CDO Ltd
+E000128
+Rabo Securities NV
+E000129
+Rabobank
+E000130
+Rabobank Nederland
+E000131
+Rampart Funding Ltd
+E000132
+Royal Bank of Scotland
+E000133
+Royal Bank of Scotland Plc
+E000134
+Salomon Smith Barney Holdings Inc
+E000135
+Saphir Funance Plc
+E000136
+Schroder Salomon Smith Barney
+E000137
+Signum Rated II Limited
+E000138
+Societe General Paris
+E000139
+Societe Generale
+E000140
+Société Générale Acceptance NV (SGA)
+E000141
+Societe Generale Asia Ltd
+E000142
+Toronto-Dominion Bank
+E000143
+Toronto-Dominion Bank London Branch
+E000144
+UBS
+E000145
+UBS AG, Jersey Branch
+E000146
+UBS AG, London Branch
+E000147
+UBS Securities Asia Limited
+E000148
+United Overseas Bank
+E000149
+United Overseas Bank Limited
+E000150
+Westlb AG
+E000151
+Salomon Brothers Management Company
+E000152
+Absolute V Ltd
+E000153
+Sea Cdo Ltd
+E000154
+Sun Funding Ltd
+E000155
+UBS AG
+E000156
+Credit Suisse
+E000157
+Prudential Finance UK Plc
+E000158
+Prudential Plc
+E000159
+Hypo-und Vereinsbank AG
+E000160
+Commerzbank International SA Luxembourg
+E000161
+Lehman Brothers Holdings Inc
+E000162
+Bank of Bermuda Ltd
+E000163
+Corsair No2 Ltd
+E000164
+Elva Funding Plc
+E000165
+Eirles Two Ltd
+E000166
+Credit Suisse International
+E000167
+ING Belgium International Finance SA
+E000168
+Bayerische Landesbank, Luxembourg
+E000169
+Absolute III Synthetic CDO Ltd
+E000170
+American Municipal Bond Assurance Corporation
+E000171
+ArrowPlus Ltd
+E000172
+Alcazar Finance
+E000173
+Fortis Luxembourg Finance SA
+E000174
+Commerzbank AG
+E000175
+IXIS Structured Products Limited
+E000176
+Hannover Rueckversicherung AG
+E000177
+Royal Bank of Canada
+E000178
+GVEC Resource IV
+E000179
+Man AP Enhanced Series 3 Ltd
+E000180
+Fubon Bank Hong Kong Ltd
+E000181
+Goldman Sachs Financial Products I Limited
+E000182
+Man Mgs Access Ltd
+E000183
+Svensk Exportkredit
+E000184
+HCC RE
+E000185
+Man AP Enhanced Series 4 Ltd
+E000186
+HSBC France
+E000187
+Shinsei Bank Ltd
+E000188
+Nomura Bank Internamtional Plc
+E000189
+Nomura Securities Co., Ltd
+E000190
+Swiss Reinsurance Co
+E000191
+Natixis
+E000192
+MAN AP SPECTRUM Ltd.
+E000193
+SG OPTION EUROPE
+E000194
+Talanx GROUP AG
+E000195
+J.P. Morgan Structured Products B.V.
+E000196
+Standard Chartered Bank
+E000197
+Exane BNP Paribas
+E000198
+Aegon Global institutional Markets Plc
+E000199
+The Export-Import Bank of Korea (kexim)
+E000200
+Credit Agricole CIB Finance (Guernsey) Limited
+E000201
+Credit Agricole CIB
+E000202
+Credit Suisse AG
+E000203
+RBS ASIA LIMITED
+E000204
+RBS FX Note II Limited
+E000205
+RBS N.V.
+E000206
+Aquairus + Investments Plc
+E000207
+SG Issuer
+E000208
+Credit Agricole CIB Financial Solutions
+E000209
+ANZ Bank (Taiwan) Limited
+E000210
+Australia & New Zealand Bank
+E000211
+Credit Agricole Corporate
+E000212
+Goldman Sachs (Asia) LLC
+E000213
+Morgan Stanley & Co. International Plc
+E000214
+Nomura International (Hong Kong)
+E000215
+Standard Chartered Bank (Principe)
+E000216
+Standard Chartered Bank (Singapore)
+E000217
+UBS AG, Taipei Branch
+E000218
+Goldman Sachs Finance Corp International Ltd.
+E000219
+Nomura International Funding Pte. Ltd.
+E000220
+Nomura Holdings, Inc.
+E000221
+The Goldman Sachs Group, Inc., Delaware, US
+E000222
+Serenade Investment Corporation SA
+E000223
+Natixis Structured Issuance SA
+E000224
+CSI FINANCIAL PRODUCTS
+E000225
+CITIC Securities International Company Limited
+E000226
+Credit Suisse AG, Singapore Branch
+E000227
+Yuanta International Investment (Hong Kong) Limited
+E000228
+Yuanta Securities Co. Ltd
+E000229
+SinoPac Securities (Asia) Limited
+E000230
+Cathay United Bank Co Ltd (Hong Kong)
+E000231
+Citigroup Global Markets Funding Luxembourg SCA
+E000232
+BANCO BILBAO VIZCAYA ARGENTARIA S.A.
+E000233
+BBVA Global Markets B.V.
+E000234
+E. SUN Commercial Bank, LTD., Hong Kong Branch
+E000235
+CTBC Bank Co., Ltd, Hong Kong Branch
+E000236
+CTBC Bank Co., Ltd.
+E000237
+Bank SinoPac Hong Kong Branch
+E000238
+Goldman Sachs Bank Europe SE

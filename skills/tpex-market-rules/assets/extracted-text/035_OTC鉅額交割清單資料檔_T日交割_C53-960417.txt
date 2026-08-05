@@ -1,0 +1,144 @@
+# OTC鉅額交割清單資料檔(T日交割)C53-960417
+
+- 交易所: TPEx
+- 分類: regular-stock
+- 更新日期: 96.04.17
+- 來源頁: https://dsp.tpex.org.tw/web/system/mainboard.php
+- 原始 URL: https://dsp.tpex.org.tw/storage/regular_system/OTC鉅額交割清單資料檔(T日交割)C53-960417.doc
+- 來源檔案: assets/source-files/035_regular-stock_OTC鉅額交割清單資料檔_T日交割_C53-960417.doc
+- SHA256: 50713ac86c3c9040d37d5e624009567b935cccd96f2760fb7175f57b4767882f
+- 抽取方式: textutil
+
+---
+
+證券櫃檯買賣中心
+
+鉅額交割清單資料查詢
+        MESSAGE ID︰F050
+        MESSAGE NAME︰要求鉅額交割清單資料查詢 (C53)
+FIELD NAME
+FORMAT
+CONTENTS
+CONTROL
+HEADER
+SUBSYSTEM-NAME
+9(2)
+92
+FUNCTION-CODE
+9(2)
+02
+MESSAGE-TYPE
+9(2)
+04
+MESSAGE-TIME
+9(6)
+
+STATUS-CODE
+9(2)
+00
+FILE
+TRANSFER
+HEADER
+SOURCE-ID
+X(4)
+證券商之ID
+DESTINATION-ID
+X(4)
+證交所之ID
+BODY-LENGHT
+9(4)
+7
+BODY
+FILE-CODE
+X(3)
+C53
+RQST-BRKID
+X(4)
+
+
+  說明:
+1. FILE-CODE       ︰”C53”表要求鉅額交割清單資料查詢。
+2. RQST-BRKID      ：填入所要求重傳資料之證券商代號
+(總分公司或自營商)。
+3. 此查詢為總分公司及自營商之作業。
+
+證券櫃檯買賣中心
+
+   檔案名稱：鉅額交割清單資料檔(T日交割)                頁次： 1 - 1
+   檔案結構：U                檔案長度：120            檔案代號：C53
+階層碼/ 項目名稱
+屬性
+位置-長度
+項目說明
+01 DATA.
+
+
+02 C53-BRKID
+X(04)
+  1-  4
+證券商代號
+02 C53-MTHDATE
+9(08)
+  5-  8
+成交日期
+02 C53-STKNO
+X(06)
+ 13-  6
+證券代號
+02 C53-BUY-ITEM
+
+
+03 C53-MTHSHR
+9(12)
+ 19- 12
+買進成交股數
+03 C53-MTHAMT
+9(14)
+ 31- 14
+買進成交金額
+03 C53-MTHCOUNT
+9(08)
+ 45-  8
+買進成交筆數
+03 C53-INTEREST
+9(08)
+ 53-  8
+買進補息值 (註一)
+02 C53-SELL-ITEM
+
+
+03 C53-MTHSHR
+9(12)
+ 61- 12
+賣出成交股數
+03 C53-MTHAMT
+9(14)
+ 73- 14
+賣出成交金額
+03 C53-MTHCOUNT
+9(08)
+ 87-  8
+賣出成交筆數
+03 C53-INTEREST
+9(08)
+ 95-  8
+賣出補息值 (註二)
+02 C53-TYPE
+X(01)
+103-  1
+交易類別 (註三)
+02 FILLER
+X(17)
+104- 17
+空白
+說明：
+註一、二： 當股票代號為債券時，為利息資料，否則為0。
+註三： ‘C’—逐筆、 ‘P’—配對。
+備註：
+本資料屬於鉅額交易(T日交割)成交資料。
+本作業於每日下午 2:00 起主動傳送至當日有鉅額交易之證券商主機。
+本作業開放至下午6:00，當日有鉅額交易之證券商亦可自行要求該檔案。
+此查詢為總分公司及自營商之作業。
+自96/05/28 起，檔案長度由100 BYTES改為120 BYTES。
+                成交股數欄由  10 BYTES改為  12 BYTES。
+                成交金額欄由  12 BYTES改為  14 BYTES。

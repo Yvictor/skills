@@ -114,6 +114,8 @@ def parse_page(html: str, category: str, source_page: str) -> list[InventoryItem
         if not title or title.startswith("下載"):
             title = normalize_text(anchor.get("title", "")) or normalize_text(anchor.get_text(" ", strip=True))
         title = re.sub(r"^(?:開啟新視窗，連結至：|下載(?:DOC|PDF|檔案)?\s*)", "", title).strip()
+        if title.lower() in {"鏈結頁面名稱", "zip", "doc", "pdf", "下載"}:
+            title = Path(unquote(parsed.path)).stem
         suffix = suffix_from_url(absolute)
         selected, reason = select_document(absolute, title, suffix)
         found.append(InventoryItem(category, title or Path(unquote(parsed.path)).name, row_update(row_text, absolute), source_page, absolute, suffix, selected, reason))
@@ -146,7 +148,7 @@ def write_rows(path: Path, rows: list[dict[str, object]]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     with path.with_suffix(".csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]) if rows else [])
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]) if rows else [], lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -190,7 +192,8 @@ def main() -> int:
     manifest: list[dict[str, object]] = []
     for index, item in enumerate(selected, start=1):
         content = request_bytes(session, item.download_url)
-        filename = f"{index:03d}_{safe_name(item.category)}_{safe_name(item.title)}{item.suffix}"
+        title_for_file = re.sub(r"\.(?:docx?|pdf|pptx|xlsx?|od[ts]|csv|txt|zip)$", "", item.title, flags=re.I)
+        filename = f"{index:03d}_{safe_name(item.category)}_{safe_name(title_for_file)}{item.suffix}"
         path = args.output_dir / filename
         path.write_bytes(content)
         manifest.append({"index": str(index), "exchange": "TPEx", "category": item.category, "title": item.title, "updated": item.updated, "source_page": item.source_page, "download_url": item.download_url, "file": path.relative_to(SKILL_ROOT).as_posix(), "bytes": str(path.stat().st_size), "sha256": sha256(path)})

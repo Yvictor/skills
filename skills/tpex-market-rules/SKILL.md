@@ -51,4 +51,10 @@ Refresh the selected document corpus and manifest:
 uv run --with requests --with beautifulsoup4 python scripts/download_tpex_documents.py --insecure
 ```
 
+Regenerate searchable plain text and the extraction report:
+
+```bash
+uv run --with pypdf --with python-pptx --with openpyxl --with xlrd --with odfpy python scripts/extract_tpex_text.py
+```
+
 Use `--insecure` only for the official TPEx domains recorded by this skill. Python/OpenSSL currently rejects the site's legacy certificate because it lacks Subject Key Identifier, while the system TLS client accepts it. Keep SHA-256 hashes and official-domain checks enabled; never reuse this flag for arbitrary hosts.

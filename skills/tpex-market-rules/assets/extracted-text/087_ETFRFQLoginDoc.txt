@@ -1,0 +1,50 @@
+# ETFRFQLoginDoc.pdf
+
+- 交易所: TPEx
+- 分類: etf-rfq
+- 更新日期: 
+- 來源頁: https://dsp.tpex.org.tw/web/system/etfrfq.php
+- 原始 URL: https://dsp.tpex.org.tw/storage/bond_system/ETFRFQ/ETFRFQLoginDoc.pdf
+- 來源檔案: assets/source-files/087_etf-rfq_ETFRFQLoginDoc.pdf
+- SHA256: 5d93a20617ba82d98de066fb9bc08e0455f5b0a8a4263ce2fc85793cd1cf7a86
+- 抽取方式: pypdf
+
+---
+
+--- page 1 ---
+
+網站登入操作手冊
+中華民國證券櫃檯買賣中心
+-上櫃指數股票型基金受益憑證ETF鉅額詢價平台(ETFRFQ)
+1
+
+
+--- page 2 ---
+
+一、登入操作說明：1. 開
+啟ETF鉅額詢價平台正式網址 : https://etfrfq.tpex.org.tw測試網址 : https://etfrfqtest.tpex.org.tw
+2. 帳號密碼輸入正確　點選「確定」
+3. 選取驗證碼接收方式( 簡訊、電子郵件 )，驗證碼將於1~2分鐘內傳送，請於5分鐘內完成驗證　　
+● 若要使用手機號碼收取驗證碼點選上方「簡訊傳送驗證碼」● 若要使用電子信箱收取驗碼點選下方「電子郵件傳送驗證碼」
+2
+
+
+--- page 3 ---
+
+簡訊收 取驗證碼畫面
+信箱收取畫面
+3
+
+
+--- page 4 ---
+
+4. 點選取得後，檢核前驗證碼( 如下圖：RPTN)與接收驗證碼一致後，輸入後六碼驗證碼。
+註一：驗證碼逾期，需從步驟1重新登入，再次收取驗證碼
+註二：驗證碼輸入錯誤，重新輸入接收到的驗證碼即可
+4
+
+
+--- page 5 ---
+
+5. 成功登入，進入首頁畫面
+5
