@@ -5,8 +5,8 @@
     "email": "yvictor3141@gmail.com"
   },
   "metadata": {
-    "description": "Development workflow skills for AI agents",
-    "version": "1.0.1"
+    "description": "Development workflow and Taiwan market-rule skills for AI agents",
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -14,6 +14,15 @@
       "description": "Development workflow skills including review-driven development for issue-to-merge lifecycle with iterative review cycles",
       "source": "./plugins/dev-workflow",
       "version": "1.0.1",
+      "author": {
+        "name": "Yvictor"
+      }
+    },
+    {
+      "name": "taiwan-market-rules",
+      "description": "Official-source Taiwan market rules for TWSE, TPEx, and TAIFEX, with cross-market routing",
+      "source": "./plugins/taiwan-market-rules",
+      "version": "1.0.0",
       "author": {
         "name": "Yvictor"
       }

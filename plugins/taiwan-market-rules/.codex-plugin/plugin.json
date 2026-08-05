@@ -1,0 +1,39 @@
+{
+  "name": "taiwan-market-rules",
+  "version": "1.0.0",
+  "description": "Official-source Taiwan market rules for TWSE, TPEx, and TAIFEX, with cross-market routing.",
+  "author": {
+    "name": "Yvictor",
+    "email": "yvictor3141@gmail.com"
+  },
+  "homepage": "https://github.com/Yvictor/skills",
+  "repository": "https://github.com/Yvictor/skills",
+  "license": "MIT",
+  "keywords": [
+    "taiwan-market",
+    "twse",
+    "tpex",
+    "taifex",
+    "securities",
+    "futures",
+    "market-rules",
+    "broker-systems"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Taiwan Market Rules",
+    "shortDescription": "Official TWSE, TPEx, and TAIFEX rule knowledge",
+    "longDescription": "Routes and answers Taiwan market-rule and broker-system questions using bundled official-source knowledge for TWSE, TPEx, and TAIFEX.",
+    "developerName": "Yvictor",
+    "category": "Finance",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://github.com/Yvictor/skills",
+    "defaultPrompt": [
+      "Compare a rule across TWSE, TPEx, and TAIFEX.",
+      "Explain this TWSE or TPEx broker-system rule.",
+      "Find the TAIFEX rule and its official source."
+    ]
+  }
+}

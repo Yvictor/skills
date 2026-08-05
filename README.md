@@ -9,10 +9,10 @@ These skills capture hard-won patterns — the kind of things you learn after wa
 | Skill | Description |
 |-------|-------------|
 | [review-driven-development](skills/review-driven-development/) | Issue-to-merge workflow with iterative review cycles that produce merge-ready PRs |
-| [taiwan-market-rules](skills/taiwan-market-rules/) | Routes and compares Taiwan market rules across TWSE, TPEx, and TAIFEX |
-| [twse-market-rules](skills/twse-market-rules/) | TWSE centralized-market and broker operation manual knowledge |
-| [tpex-market-rules](skills/tpex-market-rules/) | TPEx listed OTC, emerging, bond, protocol, and broker-system knowledge |
-| [taifex-market-rules](skills/taifex-market-rules/) | TAIFEX futures/options trading, clearing, market-data, and protocol knowledge |
+| [taiwan-market-rules](plugins/taiwan-market-rules/skills/taiwan-market-rules/) | Routes and compares Taiwan market rules across TWSE, TPEx, and TAIFEX |
+| [twse-market-rules](plugins/taiwan-market-rules/skills/twse-market-rules/) | TWSE centralized-market and broker operation manual knowledge |
+| [tpex-market-rules](plugins/taiwan-market-rules/skills/tpex-market-rules/) | TPEx listed OTC, emerging, bond, protocol, and broker-system knowledge |
+| [taifex-market-rules](plugins/taiwan-market-rules/skills/taifex-market-rules/) | TAIFEX futures/options trading, clearing, market-data, and protocol knowledge |
 
 ### review-driven-development
 
@@ -44,6 +44,7 @@ npx skills add yvictor/skills --all
 ```bash
 claude plugins marketplace add yvictor/skills
 claude plugins install dev-workflow@yvictor-skills
+claude plugins install taiwan-market-rules@yvictor-skills
 ```
 
 ### Codex (plugin)
@@ -51,11 +52,12 @@ claude plugins install dev-workflow@yvictor-skills
 ```bash
 codex plugin marketplace add yvictor/skills
 codex plugin add dev-workflow@yvictor-skills
+codex plugin add taiwan-market-rules@yvictor-skills
 ```
 
 ### Manual
 
 ```bash
 git clone https://github.com/Yvictor/skills.git
-cp -r skills/skills/<skill-name> ~/.your-agent/skills/
+cp -r skills/plugins/taiwan-market-rules/skills/<skill-name> ~/.your-agent/skills/
 ```

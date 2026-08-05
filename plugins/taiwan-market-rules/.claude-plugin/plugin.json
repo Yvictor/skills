@@ -1,0 +1,23 @@
+{
+  "name": "taiwan-market-rules",
+  "version": "1.0.0",
+  "description": "Official-source Taiwan market rules for TWSE, TPEx, and TAIFEX, with cross-market routing.",
+  "author": {
+    "name": "Yvictor",
+    "email": "yvictor3141@gmail.com"
+  },
+  "homepage": "https://github.com/Yvictor/skills",
+  "repository": "https://github.com/Yvictor/skills",
+  "license": "MIT",
+  "keywords": [
+    "taiwan-market",
+    "twse",
+    "tpex",
+    "taifex",
+    "securities",
+    "futures",
+    "market-rules",
+    "broker-systems"
+  ],
+  "skills": "./skills/"
+}
