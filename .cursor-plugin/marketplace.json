@@ -4,7 +4,7 @@
     "name": "Yvictor"
   },
   "metadata": {
-    "description": "Agent skills for development workflows and Taiwan market rules."
+    "description": "Agent skills for development workflows, Taiwan market rules, and social automation."
   },
   "plugins": [
     {
@@ -16,6 +16,11 @@
       "name": "taiwan-market-rules",
       "source": "plugins/taiwan-market-rules",
       "description": "Official-source Taiwan market rules for TWSE, TPEx, and TAIFEX, with cross-market routing."
+    },
+    {
+      "name": "hermes-tweet",
+      "source": "plugins/hermes-tweet",
+      "description": "Hermes Agent X/Twitter plugin guidance for Xquik automation with read-first workflows and approval-gated actions."
     }
   ]
 }

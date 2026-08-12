@@ -5,8 +5,8 @@
     "email": "yvictor3141@gmail.com"
   },
   "metadata": {
-    "description": "Development workflow and Taiwan market-rule skills for AI agents",
-    "version": "1.1.0"
+    "description": "Development workflow, Taiwan market-rule, and social automation skills for AI agents",
+    "version": "1.2.0"
   },
   "plugins": [
     {
@@ -25,6 +25,15 @@
       "version": "1.0.0",
       "author": {
         "name": "Yvictor"
+      }
+    },
+    {
+      "name": "hermes-tweet",
+      "description": "Hermes Agent X/Twitter plugin guidance for Xquik automation with read-first workflows and approval-gated actions",
+      "source": "./plugins/hermes-tweet",
+      "version": "0.1.11",
+      "author": {
+        "name": "Xquik"
       }
     }
   ]

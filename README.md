@@ -13,6 +13,7 @@ These skills capture hard-won patterns — the kind of things you learn after wa
 | [twse-market-rules](plugins/taiwan-market-rules/skills/twse-market-rules/) | TWSE centralized-market and broker operation manual knowledge |
 | [tpex-market-rules](plugins/taiwan-market-rules/skills/tpex-market-rules/) | TPEx listed OTC, emerging, bond, protocol, and broker-system knowledge |
 | [taifex-market-rules](plugins/taiwan-market-rules/skills/taifex-market-rules/) | TAIFEX futures/options trading, clearing, market-data, and protocol knowledge |
+| [hermes-tweet](plugins/hermes-tweet/skills/hermes-tweet/) | Hermes Agent X/Twitter plugin guidance for Xquik read-first workflows and approval-gated actions |
 
 ### review-driven-development
 
@@ -45,6 +46,7 @@ npx skills add yvictor/skills --all
 claude plugins marketplace add yvictor/skills
 claude plugins install dev-workflow@yvictor-skills
 claude plugins install taiwan-market-rules@yvictor-skills
+claude plugins install hermes-tweet@yvictor-skills
 ```
 
 ### Codex (plugin)
@@ -53,6 +55,7 @@ claude plugins install taiwan-market-rules@yvictor-skills
 codex plugin marketplace add yvictor/skills
 codex plugin add dev-workflow@yvictor-skills
 codex plugin add taiwan-market-rules@yvictor-skills
+codex plugin add hermes-tweet@yvictor-skills
 ```
 
 ### Manual
@@ -60,4 +63,5 @@ codex plugin add taiwan-market-rules@yvictor-skills
 ```bash
 git clone https://github.com/Yvictor/skills.git
 cp -r skills/plugins/taiwan-market-rules/skills/<skill-name> ~/.your-agent/skills/
+cp -r skills/plugins/hermes-tweet/skills/hermes-tweet ~/.your-agent/skills/
 ```
